@@ -1,0 +1,31 @@
+INFORMASI GARANSI & BANTUAN DASAR
+=================================
+
+GARANSI BANTUAN DASAR: 7 HARI sejak file produk diterima.
+
+CAKUPAN BANTUAN DASAR
+- File ZIP/source tidak dapat dibuka atau rusak pada saat diterima.
+- File utama yang seharusnya ada ternyata tidak lengkap.
+- Kendala awal pembuatan/import database.
+- Arahan konfigurasi dasar BASE_URL dan database.
+- Error awal instalasi pada source asli yang belum dimodifikasi, sepanjang lingkungan server memenuhi kebutuhan aplikasi.
+
+TIDAK TERMASUK
+- Pembuatan/custom fitur baru.
+- Redesign besar atau perubahan UI sesuai permintaan pribadi.
+- Jasa upload/deploy ke domain atau hosting kecuali dibeli terpisah.
+- Pembelian/penyediaan domain, hosting, SSL, email hosting, atau akun Midtrans.
+- Setting production layanan pihak ketiga yang membutuhkan akun/credential pembeli.
+- Perbaikan error yang muncul setelah source dimodifikasi pembeli/pihak lain.
+- Masalah akibat server yang tidak memenuhi requirement atau pembatasan provider hosting.
+- Migrasi dari aplikasi lain atau integrasi layanan di luar fitur bawaan.
+
+SEBELUM MENGHUBUNGI SUPPORT
+Mohon siapkan:
+- Screenshot error.
+- Langkah yang dilakukan sebelum error.
+- Versi PHP.
+- Jenis server: XAMPP/cPanel/dll.
+- Informasi apakah source masih original atau sudah dimodifikasi.
+
+Jangan mengirim password database, password email, Server Key Midtrans, APP_ENCRYPTION_KEY, atau credential sensitif melalui chat publik.

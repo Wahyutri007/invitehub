@@ -1,0 +1,35 @@
+DEMO MODE - ADANA WEDDING v6.1.1
+================================
+
+Demo Mode hanya diperlukan jika Anda ingin menyediakan website demo publik. Untuk website bisnis/production biasa, biarkan DEMO_MODE=false.
+
+ATUR .env
+- DEMO_MODE=true
+- Gunakan email demo milik Anda, bukan @example.com.
+- Password Admin Demo minimal 10 karakter.
+- Password User Demo minimal 10 karakter.
+- Kedua password wajib berbeda.
+- Jangan menggunakan teks CHANGE_THIS_* atau password contoh.
+
+FRESH INSTALL
+Jika DEMO_MODE=true dan konfigurasi demo valid sebelum fresh install, installer akan membuat akun User Demo dan Admin Demo.
+
+DATABASE SUDAH TERPASANG
+1. Login menggunakan Super Admin asli.
+2. Buka Super Admin > Demo Accounts.
+3. Klik Buat / Reset Akun Demo.
+4. Uji dari browser incognito.
+
+PERILAKU DEMO
+- Halaman login menampilkan tombol User Demo dan Admin Demo.
+- Tombol mengisi field email dan password secara otomatis.
+- Registrasi publik dinonaktifkan saat Demo Mode aktif.
+- Admin Demo dibatasi dari tindakan administrasi sensitif.
+- Super Admin asli tetap digunakan untuk pengelolaan aplikasi.
+
+KEAMANAN DEMO
+- Gunakan database khusus demo, bukan database pelanggan/production.
+- Gunakan Midtrans Sandbox.
+- Gunakan SMTP khusus demo atau mode log sesuai kebutuhan.
+- Reset/bersihkan data demo secara berkala.
+- Jangan menggunakan credential yang sama dengan akun production.

@@ -1,0 +1,3 @@
+Adana Wedding v6.1.1 - Laravel 12
+
+Deploy source Laravel, pertahankan .env dan public/uploads, lalu jalankan composer install dan php artisan migrate --force.

@@ -1,0 +1,76 @@
+TROUBLESHOOTING ADANA WEDDING v6.1.1
+====================================
+
+1. HALAMAN PUTIH / ERROR 500
+- Pastikan PHP kompatibel dan extension wajib aktif.
+- Untuk localhost sementara gunakan APP_ENV=local dan APP_DEBUG=true.
+- Untuk production gunakan APP_DEBUG=false.
+- Periksa error log PHP/hosting.
+
+2. DATABASE TIDAK TERHUBUNG
+- Pastikan DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASS benar.
+- Pastikan database sudah dibuat.
+- Pastikan user database memiliki privilege ke database.
+- Pada cPanel, nama database/user sering memiliki prefix akun hosting.
+
+3. INSTALL.PHP 404 / TIDAK TERSEDIA
+- Pastikan INSTALLER_ENABLED=true sementara.
+- Atau gunakan APP_ENV=local saat instalasi lokal.
+- Setelah instalasi selesai, wajib kembalikan INSTALLER_ENABLED=false.
+
+4. INSTALLER TERKUNCI
+Installer memang terkunci jika database sudah memiliki Super Admin. Gunakan database kosong untuk fresh install. Jangan menghapus data production tanpa backup.
+
+5. SELALU REDIRECT KE HTTPS DI LOCALHOST
+Set FORCE_HTTPS=false pada .env localhost.
+
+6. CSS/JS TIDAK MUNCUL ATAU URL SALAH
+- Periksa BASE_URL.
+- BASE_URL tidak boleh diakhiri slash berlebih.
+- Sesuaikan SESSION_COOKIE_PATH dengan lokasi folder.
+
+7. LOGIN TIDAK BERTAHAN / BENTROK DENGAN APLIKASI PHP LAIN
+- Pastikan SESSION_COOKIE_NAME tetap unik.
+- Pastikan SESSION_COOKIE_PATH sesuai folder aplikasi.
+- v6.1.1 memakai session isolation agar tidak mudah berbagi sesi dengan aplikasi lain.
+
+8. UPLOAD GAGAL
+- Pastikan file_uploads=On.
+- Periksa upload_max_filesize dan post_max_size.
+- Pastikan folder upload dapat ditulis oleh PHP/web server.
+- File wajib lolos validasi MIME aplikasi.
+
+9. EMAIL TIDAK TERKIRIM
+- Pastikan MAIL_ENABLED=true jika ingin kirim email sungguhan.
+- Untuk localhost gunakan MAIL_LOCAL_LOG_ONLY=true.
+- Untuk hosting, masukkan SMTP host, port, username, password, dan mode TLS/SSL yang benar.
+- Lihat Email Logs dari Super Admin.
+
+10. EMAIL SETTINGS TIDAK BISA DISIMPAN
+Commercial Package memakai rekomendasi MAIL_SETTINGS_SOURCE=hybrid sehingga SMTP dapat diatur dari dashboard. Jika Anda mengubahnya ke config, dashboard email akan terkunci dan konfigurasi harus diisi melalui .env.
+
+11. MIDTRANS TIDAK BERJALAN
+- Gunakan Sandbox saat testing.
+- Isi Merchant ID, Client Key, dan Server Key milik Anda.
+- Pastikan cURL dan OpenSSL aktif.
+- Production membutuhkan HTTPS.
+- Jangan membagikan Server Key.
+
+12. DEMO LOGIN TIDAK MUNCUL
+- DEMO_MODE harus true.
+- Email demo harus valid, berbeda, dan bukan example.com.
+- Password demo minimal 10 karakter, berbeda, dan bukan placeholder.
+- Provision/reset akun demo dari Admin Demo Accounts jika database sudah terpasang.
+
+13. 404 PADA PRETTY URL
+- Pastikan mod_rewrite aktif.
+- Pastikan AllowOverride mengizinkan .htaccess.
+- Jika menggunakan Nginx, buat rewrite rule yang setara.
+
+14. WHITE-LABEL BELUM BERUBAH DI BEBERAPA TEMPAT
+- Refresh browser/cache.
+- Periksa White-Label Center.
+- PWA manifest dapat tersimpan cache hingga sekitar satu jam; refresh/hapus cache browser bila nama PWA lama masih terlihat.
+
+15. SETELAH MENGUBAH APP_ENCRYPTION_KEY, SMTP/MIDTRANS PASSWORD TIDAK TERBACA
+APP_ENCRYPTION_KEY digunakan untuk enkripsi credential. Jangan mengganti key setelah credential terenkripsi disimpan. Jika terlanjur berubah, masukkan ulang credential menggunakan key yang baru.

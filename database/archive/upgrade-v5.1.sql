@@ -1,0 +1,21 @@
+CREATE TABLE IF NOT EXISTS landing_ads (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  placement VARCHAR(40) NOT NULL DEFAULT 'after_hero',
+  badge VARCHAR(100) DEFAULT NULL,
+  title VARCHAR(220) NOT NULL,
+  description TEXT DEFAULT NULL,
+  button_text VARCHAR(100) DEFAULT NULL,
+  target_url TEXT DEFAULT NULL,
+  image_url TEXT DEFAULT NULL,
+  background_color VARCHAR(20) NOT NULL DEFAULT '#2b1b12',
+  text_color VARCHAR(20) NOT NULL DEFAULT '#ffffff',
+  is_active TINYINT(1) NOT NULL DEFAULT 1,
+  is_dismissible TINYINT(1) NOT NULL DEFAULT 0,
+  start_at DATETIME DEFAULT NULL,
+  end_at DATETIME DEFAULT NULL,
+  sort_order INT NOT NULL DEFAULT 0,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  KEY idx_landing_ads_active (is_active, placement, sort_order),
+  KEY idx_landing_ads_period (start_at, end_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

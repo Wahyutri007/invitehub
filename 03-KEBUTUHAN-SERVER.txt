@@ -1,0 +1,37 @@
+KEBUTUHAN SERVER ADANA WEDDING v6.1.1
+=====================================
+
+REKOMENDASI
+- PHP 8.2+.
+- MySQL 5.7+ atau MariaDB 10.4+.
+- Apache + mod_rewrite untuk .htaccess bawaan.
+- HTTPS untuk production.
+
+EXTENSION PHP
+- PDO / PDO MySQL: wajib untuk database.
+- mbstring: diperlukan untuk pemrosesan string multibyte.
+- fileinfo: wajib untuk validasi MIME upload.
+- OpenSSL: wajib untuk enkripsi credential sensitif dan koneksi terkait.
+- JSON: digunakan aplikasi.
+- cURL: wajib untuk koneksi Midtrans/payment gateway.
+- GD: opsional pada v6.1.1, bermanfaat untuk pengolahan gambar bila dipakai environment Anda.
+
+UPLOAD
+Rekomendasi php.ini:
+file_uploads = On
+upload_max_filesize = 20M
+post_max_size = 100M
+max_file_uploads = 20
+memory_limit = 256M
+
+APACHE
+- mod_rewrite aktif.
+- AllowOverride All jika aplikasi berada pada Apache/shared hosting yang menggunakan .htaccess.
+
+HTTPS
+- Wajib untuk penggunaan production yang aman.
+- FORCE_HTTPS=true pada hosting yang SSL-nya sudah aktif.
+- Untuk localhost HTTP, gunakan FORCE_HTTPS=false.
+
+CATATAN NGINX
+Paket v6.1.1 menyediakan konfigurasi .htaccess untuk Apache. Jika menggunakan Nginx, rewrite dan proteksi file harus dikonversi ke konfigurasi Nginx oleh administrator server.

@@ -1,0 +1,201 @@
+/* Adana Cinematic Invitation v6.6 */
+(() => {
+  const parse = (value, fallback = {}) => {
+    try { const parsed = JSON.parse(value || '{}'); return parsed && typeof parsed === 'object' ? parsed : fallback; }
+    catch (_) { return fallback; }
+  };
+  const root = document.querySelector('[data-invite-preview-root]');
+  if (!root) return;
+  const builder = root.dataset.builderRenderer === '1';
+  const embedded = root.classList.contains('invite-embed-mode');
+  const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const experience = parse(root.dataset.inviteExperience, {});
+
+  const motionConfig = (element) => {
+    const config = parse(element.dataset.cinematicJson, {});
+    return {
+      family: String(config.cinematicFamily || 'fade-up'),
+      intensity: Math.max(1, Math.min(5, Number(config.cinematicIntensity || 2))),
+      duration: Math.max(.25, Math.min(4, Number(config.cinematicDuration || .82))),
+      delay: Math.max(0, Math.min(4, Number(config.cinematicDelay || 0))),
+      parallax: Math.max(0, Math.min(40, Number(config.cinematicParallax || 0))),
+    };
+  };
+  const prepareMotion = (element) => {
+    const config = motionConfig(element);
+    element.dataset.cinematicFamily = config.family;
+    element.style.setProperty('--cinematic-intensity', String(config.intensity));
+    element.style.setProperty('--cinematic-distance', `${14 + (config.intensity * 10)}px`);
+    element.style.setProperty('--cinematic-scale', String(1 - (.018 * config.intensity)));
+    element.style.setProperty('--cinematic-duration', `${config.duration}s`);
+    element.style.setProperty('--cinematic-delay', `${config.delay}s`);
+    element.classList.add('cinematic-pending');
+    return config;
+  };
+  const playMotion = (element) => {
+    if (!element) return;
+    prepareMotion(element);
+    element.classList.remove('is-cinematic-visible');
+    void element.offsetWidth;
+    requestAnimationFrame(() => element.classList.add('is-cinematic-visible'));
+  };
+  const motionElements = [...root.querySelectorAll('[data-cinematic-json]')];
+  motionElements.forEach(prepareMotion);
+  document.documentElement.classList.add('cinematic-ready');
+  if (reduced || builder || !('IntersectionObserver' in window)) motionElements.forEach((element) => element.classList.add('is-cinematic-visible'));
+  else {
+    const observer = new IntersectionObserver((entries) => entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-cinematic-visible');
+        observer.unobserve(entry.target);
+      }
+    }), { rootMargin: '0px 0px -8% 0px', threshold: .12 });
+    motionElements.forEach((element) => observer.observe(element));
+  }
+
+  if (!reduced) {
+    let ticking = false;
+    const parallax = () => {
+      const viewport = window.innerHeight || 800;
+      motionElements.forEach((element) => {
+        const config = motionConfig(element);
+        if (!config.parallax || builder) return;
+        const rect = element.getBoundingClientRect();
+        const progress = Math.max(-1, Math.min(1, ((rect.top + rect.height / 2) - viewport / 2) / viewport));
+        element.style.setProperty('--cinematic-parallax-y', `${Math.round(progress * config.parallax)}px`);
+        const content = element.querySelector(':scope > :not(.invite-decoration):not([data-invite-frame]):not([data-invite-opening])');
+        if (content) content.style.translate = `0 var(--cinematic-parallax-y)`;
+      });
+      ticking = false;
+    };
+    window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(parallax); } }, { passive: true });
+    parallax();
+  }
+
+  const makeLoader = () => {
+    const style = String(experience.loaderStyle || 'none');
+    if (builder || embedded || style === 'none') return;
+    const duration = Math.max(.3, Math.min(8, Number(experience.loaderDuration || 1.2)));
+    const names = root.querySelector('.block-type-cover h1')?.textContent?.trim() || 'Undangan';
+    const mark = names.split(/\s*&\s*|\s+/).filter(Boolean).slice(0, 2).map((part) => part[0]).join('').toUpperCase() || 'A';
+    const loader = document.createElement('div');
+    loader.className = 'invite-loader-v66';
+    loader.dataset.loaderStyle = style;
+    loader.innerHTML = `<div class="invite-loader-inner"><div class="invite-loader-mark">${mark.replace(/[<>]/g, '')}</div><div class="invite-loader-copy"><strong>${names.replace(/[<>]/g, '')}</strong><small>${String(experience.loaderText || 'Membuka undangan').replace(/[<>]/g, '')}</small></div><span class="invite-loader-progress"><i></i></span></div>`;
+    document.body.append(loader);
+    document.body.classList.add('cinematic-loading');
+    const bar = loader.querySelector('i');
+    const started = performance.now();
+    const update = (now) => {
+      const progress = Math.min(1, (now - started) / (duration * 1000));
+      if (bar) bar.style.width = `${Math.round(progress * 100)}%`;
+      if (progress < 1) requestAnimationFrame(update);
+      else window.setTimeout(() => {
+        loader.classList.add('is-done');
+        document.body.classList.remove('cinematic-loading');
+        window.setTimeout(() => loader.remove(), 600);
+      }, 160);
+    };
+    requestAnimationFrame(update);
+  };
+  makeLoader();
+
+  const makeAmbient = () => {
+    const effect = String(experience.ambientEffect || 'none');
+    // Ambient stays off on the editing canvas (it would fight drag & drop) but
+    // runs inside the preview iframe, otherwise picking an effect shows nothing.
+    if (builder || reduced || effect === 'none') return;
+    const layer = document.createElement('div');
+    layer.className = `invite-ambient-layer is-${effect}`;
+    for (let index = 0; index < 18; index += 1) {
+      const particle = document.createElement('i');
+      particle.style.left = `${(index * 37) % 101}%`;
+      particle.style.setProperty('--ambient-duration', `${8 + (index % 7)}s`);
+      particle.style.setProperty('--ambient-delay', `${-1 * (index % 9)}s`);
+      particle.style.setProperty('--ambient-drift', `${-36 + ((index * 17) % 72)}px`);
+      layer.append(particle);
+    }
+    document.body.append(layer);
+  };
+  makeAmbient();
+
+  const makeDock = () => {
+    const style = String(experience.navigationStyle || 'none');
+    if (builder || embedded || style === 'none') return;
+    const preferred = [
+      ['cover', 'Awal', 'AW'], ['events', 'Acara', 'AC'], ['gallery', 'Galeri', 'GL'],
+      ['map', 'Lokasi', 'LO'], ['rsvp', 'RSVP', 'RS'], ['gifts', 'Gift', 'GF'], ['comments', 'Ucapan', 'UC'],
+    ];
+    const links = [];
+    preferred.forEach(([type, label, short]) => {
+      let section = root.querySelector(`[data-block-type="${type}"]`);
+      if (!section && type === 'gallery') section = root.querySelector('[data-block-type^="photo-"]');
+      if (!section || section.hidden) return;
+      section.id ||= `invite-nav-${type}`;
+      links.push({ section, label, short });
+    });
+    if (links.length < 2) return;
+    const nav = document.createElement('nav');
+    nav.className = `invite-section-dock${style === 'minimal' ? ' is-minimal' : ''}`;
+    nav.setAttribute('aria-label', 'Navigasi undangan');
+    links.forEach(({ section, label, short }) => {
+      const link = document.createElement('a');
+      link.href = `#${section.id}`; link.textContent = label; link.dataset.short = short;
+      nav.append(link);
+    });
+    document.body.append(nav); root.classList.add('has-section-dock');
+    const observer = new IntersectionObserver((entries) => entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      [...nav.querySelectorAll('a')].forEach((link) => link.classList.toggle('is-active', link.hash === `#${entry.target.id}`));
+    }), { threshold: .35 });
+    links.forEach(({ section }) => observer.observe(section));
+  };
+  makeDock();
+  root.classList.add(`music-style-${String(experience.musicStyle || 'disc')}`);
+
+  document.querySelectorAll('[data-gift-confirmation-type]').forEach((select) => {
+    const form = select.closest('form');
+    const sync = () => {
+      const physical = select.value === 'physical';
+      const transferFields = form?.querySelector('[data-gift-transfer-fields]');
+      const physicalFields = form?.querySelector('[data-gift-physical-fields]');
+      if (transferFields) transferFields.hidden = physical;
+      if (physicalFields) physicalFields.hidden = !physical;
+    };
+    select.addEventListener('change', sync); sync();
+  });
+
+  document.querySelectorAll('[data-download-calendar]').forEach((button) => button.addEventListener('click', () => {
+    const date = String(button.dataset.calendarDate || '').replace(/-/g, '');
+    if (!/^\d{8}$/.test(date)) return;
+    const end = new Date(`${button.dataset.calendarDate}T00:00:00`); end.setDate(end.getDate() + 1);
+    const endDate = `${end.getFullYear()}${String(end.getMonth() + 1).padStart(2, '0')}${String(end.getDate()).padStart(2, '0')}`;
+    const escapeIcs = (value) => String(value || '').replace(/([,;\\])/g, '\\$1').replace(/\n/g, '\\n');
+    const content = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Adana Invitation//ID','BEGIN:VEVENT',`DTSTART;VALUE=DATE:${date}`,`DTEND;VALUE=DATE:${endDate}`,`SUMMARY:${escapeIcs(button.dataset.calendarTitle)}`,`DESCRIPTION:${escapeIcs(button.dataset.calendarDescription)}`,`LOCATION:${escapeIcs(button.dataset.calendarLocation)}`,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+    const link = document.createElement('a'); link.href = URL.createObjectURL(new Blob([content], { type: 'text/calendar;charset=utf-8' })); link.download = 'undangan-acara.ics'; link.click(); URL.revokeObjectURL(link.href);
+  }));
+
+  document.querySelectorAll('[data-invite-qr]').forEach((target) => {
+    if (!window.QRCode || target.children.length) return;
+    new window.QRCode(target, { text: target.dataset.qrValue || location.href, width: 164, height: 164, colorDark: '#172225', colorLight: '#ffffff', correctLevel: window.QRCode.CorrectLevel.H });
+  });
+  document.querySelectorAll('[data-download-qr]').forEach((button) => button.addEventListener('click', () => {
+    const card = button.closest('.guest-qr-card');
+    const canvas = card?.querySelector('canvas'); const image = card?.querySelector('[data-invite-qr] img');
+    const href = canvas?.toDataURL('image/png') || image?.src;
+    if (!href) return;
+    const link = document.createElement('a'); link.href = href; link.download = 'qr-tamu.png'; link.click();
+  }));
+
+  window.addEventListener('message', (event) => {
+    if (event.data?.type !== 'adana-v66-preview-motion') return;
+    const target = root.querySelector(`[data-block-uid="${CSS.escape(String(event.data.uid || ''))}"]`);
+    playMotion(target);
+  });
+  document.querySelectorAll('[data-v66-preview-motion]').forEach((button) => button.addEventListener('click', () => {
+    const bridge = window.AdanaBuilderBridge;
+    const block = bridge?.selectedBlock?.();
+    const frame = document.querySelector('[data-v44-preview-frame]');
+    if (block && frame?.contentWindow) frame.contentWindow.postMessage({ type: 'adana-v66-preview-motion', uid: block.uid }, location.origin);
+  }));
+})();

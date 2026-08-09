@@ -1,0 +1,22 @@
+LAPORAN KONVERSI STRUKTUR LARAVEL
+=================================
+
+- Framework: Laravel 12 pada PHP 8.2+.
+- Controller ditempatkan di app/Http/Controllers.
+- Logic request dan domain ditempatkan di app/Actions serta app/Support.
+- Tampilan ditempatkan di resources/views sebagai Blade.
+- Model domain ditempatkan di app/Models.
+- Konfigurasi Adana ditempatkan di config/adana.php dan membaca .env.
+- Route aplikasi didefinisikan eksplisit pada routes/web.php.
+- Aset dan upload ditempatkan di public.
+- Schema aktif ditempatkan di database/schema/adana.sql dan dijalankan oleh migration Laravel.
+- SQL upgrade historis ditempatkan di database/archive dan tidak dijalankan otomatis.
+- URL aplikasi lama tetap dipertahankan untuk kompatibilitas.
+- Response error, redirect, JSON, CSV, dan download mengikuti lifecycle response Laravel.
+
+VALIDASI
+- Seluruh file PHP aktif lulus php -l.
+- Migration berhasil dijalankan dan eksekusi kedua menghasilkan Nothing to migrate.
+- Route Laravel berhasil dimuat.
+- Blade berhasil dikompilasi.
+- Test Laravel lulus.

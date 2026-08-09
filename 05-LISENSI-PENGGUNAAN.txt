@@ -1,0 +1,23 @@
+LISENSI PENGGUNAAN ADANA WEDDING v6.1.1
+=======================================
+
+Dengan membeli produk ini, pembeli memperoleh hak penggunaan source code sesuai ketentuan berikut.
+
+DIPERBOLEHKAN
+- Mempelajari dan memodifikasi source code.
+- Mengganti nama brand, logo, warna, konten, dan desain untuk kebutuhan sendiri.
+- Menggunakan aplikasi untuk website/bisnis milik pembeli.
+- Menggunakan hasil pengembangan untuk memberikan jasa website kepada klien.
+- Mengembangkan fitur tambahan untuk penggunaan sendiri atau proyek klien.
+
+TIDAK DIPERBOLEHKAN
+- Menjual kembali source code mentah/original sebagai produk source code tanpa izin tertulis penjual.
+- Membagikan ZIP/source code secara gratis kepada publik.
+- Mengunggah source penuh ke repository publik, forum, marketplace, grup berbagi file, atau situs download.
+- Mengklaim source code original sebagai karya asli pembeli untuk kemudian didistribusikan sebagai source mentah.
+- Membagikan credential, link download privat, atau file paket pembelian kepada pihak yang tidak berhak.
+
+CATATAN
+Lisensi ini mengatur distribusi source code mentah. Penggunaan aplikasi yang sudah dikembangkan/diimplementasikan untuk kebutuhan bisnis atau jasa klien diperbolehkan sebagaimana ketentuan di atas.
+
+Jika membutuhkan skema lisensi lain untuk distribusi source code, hubungi penjual sebelum melakukan redistribusi.

@@ -1,0 +1,21 @@
+STRUKTUR SOURCE LARAVEL ADANA WEDDING
+=====================================
+
+app/Actions                 Logic request per fitur
+app/Http/Controllers        Controller HTTP per modul
+app/Models                  Entity dan relasi database
+app/Services                Orkestrasi action/view/response
+app/Support                 Helper domain lintas modul
+config/adana.php            Konfigurasi khusus aplikasi
+database/migrations         Migration aktif
+database/schema             Baseline schema aktif
+database/archive            SQL historis, tidak aktif saat migrate
+public/assets               CSS, JavaScript, dan gambar
+public/uploads              Upload aplikasi
+resources/views             Tampilan Blade
+routes/web.php              Route aplikasi
+
+Perintah pemeriksaan:
+php artisan route:list --except-vendor
+php artisan migrate:status
+php artisan test

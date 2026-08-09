@@ -1,0 +1,60 @@
+PANDUAN INSTALASI ADANA WEDDING v6.1.1 - LARAVEL
+================================================
+
+A. KEBUTUHAN
+- PHP 8.2 atau lebih baru.
+- Composer 2.
+- MySQL 5.7+ / MySQL 8+ / MariaDB 10.4+.
+- Extension: PDO MySQL, mbstring, fileinfo, OpenSSL, JSON, cURL.
+- Document root web server diarahkan ke folder public.
+
+B. LOCALHOST / LARAGON / XAMPP
+1. Letakkan project pada folder web server.
+2. Jalankan MySQL dan buat database kosong, contoh wedding_builder.
+3. Salin .env.example menjadi .env.
+4. Atur nilai berikut:
+
+   APP_ENV=local
+   APP_DEBUG=true
+   APP_URL=http://127.0.0.1:8000
+   BASE_URL=http://127.0.0.1:8000
+   DB_CONNECTION=mysql
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_DATABASE=wedding_builder
+   DB_USERNAME=root
+   DB_PASSWORD=
+   INSTALLER_ENABLED=true
+
+5. Jalankan:
+
+   composer install
+   php artisan key:generate
+   php artisan migrate
+   php artisan serve
+
+6. Buka http://127.0.0.1:8000/install.php dan buat Super Admin.
+7. Ubah INSTALLER_ENABLED=false setelah akun berhasil dibuat.
+8. Login melalui http://127.0.0.1:8000/auth/login.php.
+
+C. CPANEL / SHARED HOSTING
+1. Pastikan hosting menyediakan PHP 8.2+ dan akses Composer/Terminal.
+2. Buat database dan user MySQL, lalu berikan hak akses ke database tersebut.
+3. Upload seluruh project di luar public_html bila hosting mengizinkan.
+4. Arahkan document root domain/subdomain ke folder project/public.
+5. Salin .env.example menjadi .env dan isi APP_URL, BASE_URL, DB_*, mail, serta payment gateway.
+6. Jalankan composer install --no-dev --optimize-autoloader.
+7. Jalankan php artisan key:generate bila APP_KEY belum ada.
+8. Jalankan php artisan migrate --force.
+9. Pastikan public/uploads dan storage dapat ditulis.
+10. Buat Super Admin melalui /install.php, lalu set INSTALLER_ENABLED=false.
+11. Jalankan php artisan config:cache dan php artisan view:cache.
+
+D. UPDATE
+1. Backup database, .env, dan public/uploads.
+2. Ganti source aplikasi tanpa menimpa .env dan uploads.
+3. Jalankan composer install --no-dev --optimize-autoloader.
+4. Jalankan php artisan migrate --force.
+5. Jalankan php artisan optimize:clear lalu php artisan config:cache.
+
+Jangan meng-import database/schema/adana.sql secara manual. File tersebut dimiliki oleh migration aktif dan dijalankan melalui php artisan migrate.

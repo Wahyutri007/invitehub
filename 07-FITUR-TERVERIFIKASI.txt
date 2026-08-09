@@ -1,0 +1,92 @@
+FITUR TERVERIFIKASI - ADANA WEDDING v6.1.1
+==========================================
+
+Dokumen ini hanya mencatat fitur yang terdapat pada source v6.1.1 Commercial Package.
+
+PLATFORM
+- Laravel 12 + MySQL.
+- Multi-user.
+- Register, login, logout.
+- Verifikasi email.
+- Lupa/reset password.
+- Dashboard User dan Super Admin.
+
+UNDANGAN & BUILDER
+- Membuat dan mengelola undangan.
+- Builder undangan visual.
+- Drag & drop section/block.
+- Autosave builder.
+- Data mempelai dan acara.
+- Lokasi acara/Google Maps URL.
+- Cover, galeri, media, dan musik sesuai entitlement paket.
+- Publish dan preview.
+
+TAMU & INTERAKSI
+- Guest Manager.
+- Link tamu personal.
+- RSVP.
+- Buku tamu/ucapan.
+- Mode public, khusus tamu, dan PIN.
+
+TEMPLATE & TEMA
+- Template Library.
+- 5 layout bawaan: Syar'i Calm, Classic Gold, Romantic Rose, Minimal Modern, Garden Sage.
+- 5 tema warna bawaan: Classic Gold, Romantic Rose, Emerald Garden, Midnight Luxury, Minimal White.
+- Akses free/premium mengikuti paket dan entitlement.
+
+SHARE & SEO
+- SEO title dan description.
+- Social image.
+- Share message.
+- WhatsApp share.
+- Facebook share.
+- Telegram share.
+- Email share.
+- Native mobile share jika browser mendukung.
+- Tracking/share event.
+
+PAKET & BILLING
+- Paket Free, Basic, Premium bawaan.
+- Billing/invoice.
+- Transfer manual.
+- Upload bukti pembayaran.
+- Verifikasi pembayaran oleh admin.
+- Integrasi Midtrans tersedia dan memerlukan credential pembeli.
+
+ADMIN
+- Kelola user.
+- Kelola paket.
+- Kelola tema.
+- Kelola template layout.
+- Landing settings.
+- White-Label Center.
+- Internal Promotion Manager.
+- Email & Account settings.
+- Activity Log.
+- System Check.
+- Upgrade System.
+
+WHITE-LABEL v6.1.1 COMMERCIAL PACKAGE
+- Nama brand runtime.
+- Tagline.
+- Warna utama.
+- WhatsApp dukungan.
+- Teks footer.
+- Logo utama.
+- Mark/favicon.
+- Social preview.
+- Logo email.
+- Email transactional mengikuti nama brand runtime.
+- Label Builder mengikuti nama brand runtime.
+- PWA manifest membaca nama/tagline/warna runtime bila database tersedia.
+
+DEMO MODE
+- User Demo dan Admin Demo.
+- Autofill credential dari halaman login jika demo dikonfigurasi dengan benar.
+- Registrasi publik dinonaktifkan dalam Demo Mode.
+- Admin Demo dibatasi dari perubahan sensitif.
+
+CATATAN PENTING
+- Produk ini adalah v6.1.1. Fitur dari versi Adana Wedding yang lebih baru tidak termasuk kecuali secara eksplisit terdapat di paket ini.
+- Midtrans dan SMTP memerlukan konfigurasi/credential milik pengguna.
+- Tidak ada klaim 100% bebas bug atau kompatibel dengan seluruh provider hosting.

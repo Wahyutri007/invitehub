@@ -1,0 +1,49 @@
+CATATAN MIDTRANS & EMAIL - ADANA WEDDING v6.1.1
+===============================================
+
+MIDTRANS (PEMBAYARAN MASUK)
+- Integrasi Midtrans tersedia pada source.
+- Pembeli harus memiliki akun dan credential Midtrans sendiri.
+- Gunakan Sandbox untuk testing.
+- Client Key dan Server Key harus sesuai environment.
+- Server Key disimpan terenkripsi oleh aplikasi.
+- Notification/signature handling tersedia pada source.
+- Production membutuhkan HTTPS dan konfigurasi callback/notification yang dapat diakses publik.
+- Jangan menganggap Midtrans langsung aktif tanpa konfigurasi.
+
+PENCAIRAN / PAYOUT (MIDTRANS IRIS)
+- Halaman admin: dashboard/admin/payouts.php. Halaman user: dashboard/payouts.php.
+- Jalankan Upgrade Sistem migrasi v6.8-payout-disbursement sebelum modul dipakai.
+- Uang hasil transaksi Midtrans TIDAK perlu ditarik manual. Settlement otomatis masuk ke
+  rekening yang didaftarkan saat aktivasi merchant, sesuai jadwal settlement Anda.
+- Iris adalah produk terpisah untuk mengirim dana ke rekening lain (payout vendor/reseller).
+  Iris harus diaktifkan dan disetujui oleh Midtrans, tidak otomatis ada di akun merchant.
+- Saldo Iris terpisah dari saldo settlement Snap. Konfirmasi ke Midtrans cara mengisinya
+  (top-up manual atau routing settlement ke saldo Iris).
+- Butuh dua kredensial berbeda: Creator API Key (membuat payout) dan Approver API Key
+  (menyetujui payout). Keduanya disimpan terenkripsi memakai APP_ENCRYPTION_KEY.
+- Tanpa Approver Key, payout tetap dibuat tetapi approval harus dilakukan di portal Iris.
+- Iris menonaktifkan Approver Key = menghapus dual control. Jika Approver Key disimpan di
+  server, siapa pun yang menembus akun Super Admin dapat mengirim uang keluar. Aktifkan
+  limit harian, blokir rekening mencurigakan, dan pantau Audit Aktivitas.
+- Payout Notification URL: <BASE_URL>/api/iris-notification.php
+  Isi Token Notifikasi pada halaman admin bila ingin webhook memverifikasi ?token= atau
+  header X-Payout-Token. Payload webhook tidak pernah dipercaya: status final selalu
+  diambil ulang langsung ke Iris sebelum saldo berubah.
+- Saldo user ditahan (held) sejak pengajuan dibuat, dan otomatis dikembalikan bila
+  pengajuan dibatalkan, ditolak, atau gagal di Iris.
+- Sumber saldo user diisi lewat Penyesuaian Saldo di halaman admin, atau secara
+  terprogram melalui payout_adjust_balance() di app/Support/payout.php.
+- Mode Production Iris membutuhkan BASE_URL HTTPS. Gunakan Sandbox selama di localhost.
+
+EMAIL / SMTP
+- Aplikasi mempunyai SMTP native/PHP mail helper dan Email Logs.
+- Commercial Package merekomendasikan MAIL_SETTINGS_SOURCE=hybrid.
+- Dengan mode hybrid, detail SMTP dapat dikelola dari dashboard sementara flag environment penting tetap dapat dikontrol dari .env.
+- Localhost: gunakan MAIL_LOCAL_LOG_ONLY=true agar email tidak benar-benar dikirim.
+- Production: gunakan SMTP valid milik domain/provider Anda.
+- Pastikan From Email dan Reply-To valid.
+- Jangan mengirim SMTP password kepada pihak lain.
+
+APP_ENCRYPTION_KEY
+Credential sensitif yang disimpan terenkripsi bergantung pada APP_ENCRYPTION_KEY. Gunakan key 64 karakter hex acak dan jangan menggantinya setelah SMTP password/Midtrans Server Key sudah tersimpan.

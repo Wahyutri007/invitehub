@@ -1,0 +1,59 @@
+CHECKLIST SEBELUM WEBSITE DIPUBLISH
+===================================
+
+KONFIGURASI
+[ ] BASE_URL sesuai domain/folder sebenarnya.
+[ ] APP_ENV=production.
+[ ] APP_DEBUG=false.
+[ ] INSTALLER_ENABLED=false.
+[ ] INSTALLER_ENABLED=false setelah instalasi.
+[ ] APP_ENCRYPTION_KEY berupa 64 karakter hex acak dan tersimpan aman.
+[ ] DB credential benar dan tidak dibagikan.
+[ ] SESSION_COOKIE_PATH sesuai lokasi instalasi.
+[ ] HTTPS aktif.
+[ ] FORCE_HTTPS=true setelah SSL benar-benar aktif.
+
+BRANDING
+[ ] Nama brand sudah diganti jika diperlukan.
+[ ] Tagline sudah diperiksa.
+[ ] Logo utama tersedia.
+[ ] Mark/favicon tersedia.
+[ ] Social preview tersedia.
+[ ] Logo email tersedia.
+[ ] Footer dan WhatsApp support sudah benar.
+
+EMAIL
+[ ] From Email valid.
+[ ] Reply-To valid.
+[ ] SMTP diuji jika email sungguhan digunakan.
+[ ] EMAIL_VERIFICATION_REQUIRED sesuai kebutuhan.
+[ ] Email test berhasil atau tercatat sesuai mode yang dipakai.
+
+PEMBAYARAN
+[ ] Metode pembayaran manual diperiksa.
+[ ] Midtrans tetap Sandbox selama testing.
+[ ] Production Midtrans hanya diaktifkan setelah credential dan HTTPS siap.
+[ ] Server Key tidak ditampilkan/dibagikan.
+
+FITUR
+[ ] Register diuji.
+[ ] Login/logout diuji.
+[ ] Buat undangan diuji.
+[ ] Builder/autosave diuji.
+[ ] Upload gambar diuji.
+[ ] Musik diuji jika paket mengizinkan.
+[ ] Publish diuji.
+[ ] Link public diuji.
+[ ] Link tamu personal diuji.
+[ ] RSVP diuji.
+[ ] Buku tamu diuji.
+[ ] Share Center diuji.
+[ ] Tampilan desktop dan mobile diperiksa.
+
+KEAMANAN
+[ ] DEMO_MODE=false untuk website pembeli normal.
+[ ] Jika Demo Mode digunakan, credential contoh sudah diganti.
+[ ] Tidak ada .env dari server lain di ZIP/public backup.
+[ ] Tidak ada file backup/database dump yang dapat diakses publik.
+[ ] System Check diperiksa.
+[ ] Backup database dan source dibuat setelah setup selesai.
