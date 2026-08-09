@@ -917,6 +917,45 @@ class AdminController extends Controller
                     $starterBlocks[0]['content']['subtitle'] = 'Kami mengundang Anda untuk hadir';
                     $starterBlocks[1]['content']['body'] = 'Merupakan kehormatan bagi kami apabila Anda berkenan hadir pada acara ini.';
                     $starterBlocks[2]['content']['subtitle'] = '{nama_utama} & {nama_pendamping}';
+
+                    // A blank draft used to render flat -- solid background, no
+                    // motion, no ornament -- until someone opened the Studio and
+                    // dressed it up by hand. Start every new template with the
+                    // same tasteful "general" motion package the Studio itself
+                    // offers as a one-click preset, so it already feels alive.
+                    $preset = builder_motion_presets()['general'] ?? [];
+                    $decorationCategories = ['Minimal', 'Geometris', 'Botanical', 'Klasik', 'Alam'];
+                    $decorationChoices = array_values(array_filter(
+                        builder_decoration_catalog(),
+                        static fn(array $asset): bool => in_array((string)($asset['category_label'] ?? ''), $decorationCategories, true)
+                    ));
+                    $starterBlocks[0]['style']['loaderStyle'] = $preset['loaderStyle'] ?? 'monogram';
+                    $starterBlocks[0]['style']['loaderText'] = 'Menyiapkan undangan';
+                    $starterBlocks[0]['style']['ambientEffect'] = $preset['ambientEffect'] ?? 'sparkles';
+                    $starterBlocks[0]['style']['navigationStyle'] = $preset['navigationStyle'] ?? 'dock';
+                    $starterBlocks[0]['style']['musicStyle'] = $preset['musicStyle'] ?? 'disc';
+                    $starterBlocks[0]['style']['cinematicParallax'] = $preset['cinematicParallax'] ?? 12;
+                    $starterBlocks[0]['style']['opening'] = ['preset' => 'opening-83', 'duration' => 1.3, 'opacity' => 1, 'fit' => 'cover'];
+                    if ($decorationChoices) {
+                        shuffle($decorationChoices);
+                        $decorations = [];
+                        foreach (array_slice($decorationChoices, 0, 2) as $index => $asset) {
+                            $right = $index === 1;
+                            $decorations[] = [
+                                'id' => 'starter-decor-' . $index, 'name' => (string)$asset['name'], 'src' => (string)$asset['url'],
+                                'x' => $right ? 95 : 5, 'y' => 92, 'width' => 18, 'opacity' => 0.6,
+                                'rotation' => $right ? 2 : -2, 'flipX' => $right, 'flipY' => false,
+                                'animation' => $preset['decoration'] ?? 'float', 'duration' => 8, 'zIndex' => 3,
+                                'effect' => 'soft', 'blendMode' => 'normal', 'shadow' => 1,
+                            ];
+                        }
+                        $starterBlocks[0]['style']['decorations'] = $decorations;
+                    }
+                    foreach ($starterBlocks as $index => $block) {
+                        $starterBlocks[$index]['style']['cinematicDelay'] = min(0.3, $index * 0.045);
+                        if (($block['type'] ?? '') === 'gallery') $starterBlocks[$index]['style']['cinematicParallax'] = 10;
+                    }
+
                     $starterBlocks = normalize_visual_blocks($starterBlocks);
                     $name = 'Template Baru ' . date('d M H.i');
                     $slug = make_unique_slug('wedding_templates', $name);
@@ -1103,7 +1142,7 @@ class AdminController extends Controller
             $blocks = $isBuilder
                 ? $template['blocks']
                 : array_values(array_filter($template['blocks'], static fn(array $block): bool => !empty($block['visible'])));
-            $previewImage = safe_public_url((string)($template['preview_image'] ?? ''), true) ?: fallback_cover();
+            $previewImage = safe_public_url((string)($template['preview_image'] ?? ''), true) ?: fallback_cover((string)($template['event_type'] ?? 'wedding'));
             $previewDate = date('Y-m-d', strtotime('+60 days'));
             $data = get_defined_vars();
             unset($data['this']);

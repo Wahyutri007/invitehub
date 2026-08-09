@@ -11,6 +11,17 @@
   const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   const experience = parse(root.dataset.inviteExperience, {});
 
+  // The per-template primary/secondary colors live as inline CSS variables on
+  // the <main> root, so anything appended to <body> (loader, ambient layer,
+  // section dock) falls back to generic defaults instead of the template's
+  // real palette. Copy them up to :root once so every body-level layer stays
+  // on-brand.
+  const rootStyle = getComputedStyle(root);
+  const invitePrimary = rootStyle.getPropertyValue('--invite-primary').trim();
+  const inviteSecondary = rootStyle.getPropertyValue('--invite-secondary').trim();
+  if (invitePrimary) document.documentElement.style.setProperty('--invite-primary', invitePrimary);
+  if (inviteSecondary) document.documentElement.style.setProperty('--invite-secondary', inviteSecondary);
+
   const motionConfig = (element) => {
     const config = parse(element.dataset.cinematicJson, {});
     return {
@@ -72,28 +83,52 @@
     parallax();
   }
 
+  // Content entrance motion (the per-block "opening" playback handled by
+  // invitation-special-assets.js) waits for this signal instead of firing on
+  // a blind timer, so the cover only reveals itself once the full-screen
+  // loader has actually stepped aside.
+  const announceReady = () => {
+    // Set synchronously so a listener attaching *after* this call (e.g. a
+    // sibling script deferring its own setup to DOMContentLoaded) can still
+    // detect readiness instead of only relying on catching the live event.
+    window.__adanaOpeningReady = true;
+    document.dispatchEvent(new CustomEvent('adana:opening-ready'));
+  };
+
   const makeLoader = () => {
     const style = String(experience.loaderStyle || 'none');
-    if (builder || embedded || style === 'none') return;
+    if (builder || embedded || style === 'none') { announceReady(); return; }
     const duration = Math.max(.3, Math.min(8, Number(experience.loaderDuration || 1.2)));
     const names = root.querySelector('.block-type-cover h1')?.textContent?.trim() || 'Undangan';
-    const mark = names.split(/\s*&\s*|\s+/).filter(Boolean).slice(0, 2).map((part) => part[0]).join('').toUpperCase() || 'A';
+    const mark = (names.split(/\s*&\s*|\s+/).filter(Boolean).slice(0, 2).map((part) => part[0]).join('').toUpperCase() || 'A').replace(/[<>]/g, '');
+    const safeNames = names.replace(/[<>]/g, '');
+    const safeText = String(experience.loaderText || 'Membuka undangan').replace(/[<>]/g, '');
     const loader = document.createElement('div');
     loader.className = 'invite-loader-v66';
     loader.dataset.loaderStyle = style;
-    loader.innerHTML = `<div class="invite-loader-inner"><div class="invite-loader-mark">${mark.replace(/[<>]/g, '')}</div><div class="invite-loader-copy"><strong>${names.replace(/[<>]/g, '')}</strong><small>${String(experience.loaderText || 'Membuka undangan').replace(/[<>]/g, '')}</small></div><span class="invite-loader-progress"><i></i></span></div>`;
+    loader.setAttribute('role', 'status');
+    loader.setAttribute('aria-live', 'polite');
+    loader.innerHTML = `<div class="invite-loader-curtain" aria-hidden="true"><i></i><i></i></div><div class="invite-loader-inner"><div class="invite-loader-mark"><svg class="invite-loader-ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="45"></circle></svg><i class="invite-loader-petal" aria-hidden="true"></i><i class="invite-loader-petal" aria-hidden="true"></i><i class="invite-loader-petal" aria-hidden="true"></i><span class="invite-loader-mark-text">${mark}</span></div><div class="invite-loader-copy"><strong>${safeNames}</strong><small>${safeText}</small></div><div class="invite-loader-meter"><span class="invite-loader-progress"><i></i></span><b class="invite-loader-percent">0<small>%</small></b></div></div>`;
     document.body.append(loader);
     document.body.classList.add('cinematic-loading');
-    const bar = loader.querySelector('i');
+    const bar = loader.querySelector('.invite-loader-progress > i');
+    const percent = loader.querySelector('.invite-loader-percent');
+    const ring = loader.querySelector('.invite-loader-ring circle');
+    const ringLength = 2 * Math.PI * 45;
+    if (ring) { ring.style.strokeDasharray = String(ringLength); ring.style.strokeDashoffset = String(ringLength); }
     const started = performance.now();
     const update = (now) => {
       const progress = Math.min(1, (now - started) / (duration * 1000));
-      if (bar) bar.style.width = `${Math.round(progress * 100)}%`;
+      const pct = Math.round(progress * 100);
+      if (bar) bar.style.width = `${pct}%`;
+      if (percent) percent.firstChild.textContent = String(pct);
+      if (ring) ring.style.strokeDashoffset = String(ringLength * (1 - progress));
       if (progress < 1) requestAnimationFrame(update);
       else window.setTimeout(() => {
         loader.classList.add('is-done');
         document.body.classList.remove('cinematic-loading');
-        window.setTimeout(() => loader.remove(), 600);
+        announceReady();
+        window.setTimeout(() => loader.remove(), style === 'curtain' ? 980 : 640);
       }, 160);
     };
     requestAnimationFrame(update);
@@ -118,6 +153,25 @@
     document.body.append(layer);
   };
   makeAmbient();
+
+  const makeMapReveal = () => {
+    const cards = [...root.querySelectorAll('.block-type-map .map-card')];
+    if (!cards.length) return;
+    cards.forEach((card) => {
+      if (card.querySelector('.map-pin')) return;
+      const ping = document.createElement('i'); ping.className = 'map-pin-ping'; ping.setAttribute('aria-hidden', 'true');
+      const pin = document.createElement('i'); pin.className = 'map-pin'; pin.setAttribute('aria-hidden', 'true');
+      card.prepend(ping); card.prepend(pin);
+    });
+    if (builder || reduced || !('IntersectionObserver' in window)) { cards.forEach((card) => card.classList.add('is-map-open')); return; }
+    const observer = new IntersectionObserver((entries) => entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-map-open');
+      observer.unobserve(entry.target);
+    }), { threshold: .32, rootMargin: '0px 0px -6% 0px' });
+    cards.forEach((card) => observer.observe(card));
+  };
+  makeMapReveal();
 
   const makeDock = () => {
     const style = String(experience.navigationStyle || 'none');

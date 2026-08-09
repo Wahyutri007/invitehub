@@ -218,13 +218,33 @@
   };
 
   const scanOpenings = () => {
+    const pending = [];
     document.querySelectorAll('[data-opening-json]').forEach((block) => {
       let value = {};
       try { value = JSON.parse(block.dataset.openingJson || '{}'); } catch (_) { value = {}; }
       const builder = block.closest('[data-builder-renderer="1"]') !== null;
       const config = syncOpening(block, value, builder);
-      if (!builder && block.dataset.blockType === 'cover' && config.preset !== 'none') window.setTimeout(() => playOpening(block, config), 80);
+      if (!builder && block.dataset.blockType === 'cover' && config.preset !== 'none') pending.push([block, config]);
     });
+    if (!pending.length) return;
+    // The full-screen loader (cinematic-invitation-v66.js) fires this once it
+    // actually steps aside, so the cover reveal plays where the guest can see
+    // it instead of finishing underneath an opaque loader. That script runs
+    // synchronously earlier in the document, so on pages with no loader the
+    // signal may already have fired before this listener attaches -- the
+    // window flag catches that case. A short timer is the fallback in case
+    // that script is absent or errors before signaling at all.
+    let played = false;
+    const play = () => {
+      if (played) return;
+      played = true;
+      pending.forEach(([block, config]) => playOpening(block, config));
+    };
+    if (window.__adanaOpeningReady) play();
+    else {
+      document.addEventListener('adana:opening-ready', play, { once: true });
+      window.setTimeout(play, 2400);
+    }
   };
 
   window.AdanaOpeningRuntime = { names: openingNames, normalize: normalizeOpening, syncBlock: syncOpening, play: playOpening, scan: scanOpenings };

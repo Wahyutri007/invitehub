@@ -708,6 +708,11 @@ function builder_motion_presets(): array
             'ambientEffect' => 'none', 'loaderStyle' => 'none', 'navigationStyle' => 'none', 'musicStyle' => 'minimal',
             'cinematicMotion' => 'section-motion-001', 'cinematicParallax' => 0, 'decoration' => 'none',
         ],
+        'general' => [
+            'label' => 'Serbaguna Elegan', 'hint' => 'Kilau lembut dan gerak halus yang pas untuk berbagai jenis acara.',
+            'ambientEffect' => 'sparkles', 'loaderStyle' => 'monogram', 'navigationStyle' => 'dock', 'musicStyle' => 'disc',
+            'cinematicMotion' => 'section-motion-002', 'cinematicParallax' => 12, 'decoration' => 'float',
+        ],
     ];
 }
 
@@ -4336,7 +4341,7 @@ function wedding_social_meta(array $wedding): array
     ensure_share_center_schema();
     $title = trim((string)($wedding['seo_title'] ?? '')) ?: (string)$wedding['title'];
     $description = trim((string)($wedding['seo_description'] ?? '')) ?: 'Undangan digital ' . $title . '.';
-    $image = safe_public_url(trim((string)($wedding['social_image'] ?? '')), true) ?: safe_public_url(trim((string)($wedding['cover_photo'] ?? '')), true) ?: fallback_cover();
+    $image = safe_public_url(trim((string)($wedding['social_image'] ?? '')), true) ?: safe_public_url(trim((string)($wedding['cover_photo'] ?? '')), true) ?: fallback_cover((string)($wedding['invitation_type'] ?? 'wedding'));
     return [
         'description' => $description,
         'canonical' => public_wedding_url((string)$wedding['slug']),
@@ -4660,9 +4665,29 @@ function format_rupiah($value): string
     return 'Rp ' . number_format((int)$value, 0, ',', '.');
 }
 
-function fallback_cover(): string
+function fallback_cover(string $eventType = 'wedding'): string
 {
-    return 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1400&q=80';
+    // A single hardcoded beach-wedding photo used to stand in for every
+    // invitation type -- a corporate or graduation invite with no cover set
+    // would show a bridal couple. Curated, locally-hosted, license-clear
+    // photos (see public/assets/images/category-covers/SOURCES.md) per
+    // invitation type fix that mismatch.
+    static $covers = null;
+    if ($covers === null) {
+        $covers = [
+            'wedding' => base_url('assets/images/category-covers/wedding.jpg'),
+            'general' => base_url('assets/images/category-covers/general.jpg'),
+            'aqiqah' => base_url('assets/images/category-covers/aqiqah.jpg'),
+            'graduation' => base_url('assets/images/category-covers/graduation.jpg'),
+            'birthday' => base_url('assets/images/category-covers/birthday.jpg'),
+            'engagement' => base_url('assets/images/category-covers/engagement.jpg'),
+            'thanksgiving' => base_url('assets/images/category-covers/thanksgiving.jpg'),
+            'corporate' => base_url('assets/images/category-covers/corporate.jpg'),
+            'religious' => base_url('assets/images/category-covers/religious.jpg'),
+        ];
+    }
+    $type = normalize_invitation_type($eventType);
+    return $covers[$type] ?? $covers['wedding'];
 }
 
 /**

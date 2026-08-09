@@ -36,18 +36,40 @@ final class InvitationTemplateCatalog
         ['#77604f', '#f6efe9', '#392b23', '#fdfaf8'],
         ['#2f746b', '#e9f6f2', '#153a35', '#f7fdfb'],
         ['#8b4e7b', '#f8edf5', '#421f3a', '#fef9fc'],
+        // Vivid / jewel-tone additions -- more saturated and higher contrast
+        // than the muted set above, for a livelier, more "mewah" (premium)
+        // feel where a category calls for it.
+        ['#0f5c46', '#eafaf1', '#06281d', '#f5fffb'], // 20 emerald + mint
+        ['#1e3a6e', '#eef2fb', '#0c1c3b', '#f8faff'], // 21 sapphire + ivory
+        ['#8c1f3a', '#fdeef1', '#3f0c18', '#fff8f9'], // 22 ruby + blush
+        ['#5b2d73', '#f4ecfa', '#291433', '#fbf7fe'], // 23 amethyst + lilac
+        ['#b8863a', '#fff6e3', '#5a3d15', '#fffdf6'], // 24 champagne gold
+        ['#a85f5a', '#fdeeec', '#4a2422', '#fff9f8'], // 25 rose gold + blush
+        ['#c9a13b', '#faf6ec', '#111319', '#fffdf7'], // 26 midnight + gold
+        ['#0f6e6a', '#eaf7f5', '#0a2f2d', '#f7fffe'], // 27 teal + copper
+        ['#6e1f2e', '#fbeee7', '#33101a', '#fffaf6'], // 28 burgundy + champagne
     ];
 
     private const EVENT_PALETTES = [
-        'general' => [0, 2, 3, 8, 15],
-        'wedding' => [0, 1, 2, 6, 15],
-        'aqiqah' => [2, 3, 7, 8, 12],
-        'graduation' => [1, 3, 10, 13, 16],
-        'birthday' => [3, 5, 6, 10, 19],
-        'engagement' => [0, 4, 6, 9, 13],
-        'thanksgiving' => [2, 4, 8, 12, 18],
-        'corporate' => [3, 10, 14, 16, 18],
-        'religious' => [1, 2, 7, 8, 13],
+        'general' => [0, 2, 3, 8, 24],
+        'wedding' => [0, 1, 6, 24, 25],
+        'aqiqah' => [2, 3, 7, 8, 23],
+        'graduation' => [1, 3, 10, 13, 26],
+        'birthday' => [3, 5, 6, 19, 22],
+        'engagement' => [0, 4, 6, 9, 25],
+        'thanksgiving' => [2, 4, 8, 12, 28],
+        'corporate' => [3, 10, 14, 16, 21],
+        'religious' => [1, 2, 7, 8, 20],
+    ];
+
+    /** Curated, license-clear photo per invitation type -- see
+     *  public/assets/images/category-covers/SOURCES.md. Blended as a mood
+     *  layer under the generated pattern art so every design in a category
+     *  shares a warm, photographic undertone instead of a flat gradient. */
+    private const CATEGORY_PHOTOS = [
+        'general' => 'general.jpg', 'wedding' => 'wedding.jpg', 'aqiqah' => 'aqiqah.jpg',
+        'graduation' => 'graduation.jpg', 'birthday' => 'birthday.jpg', 'engagement' => 'engagement.jpg',
+        'thanksgiving' => 'thanksgiving.jpg', 'corporate' => 'corporate.jpg', 'religious' => 'religious.jpg',
     ];
 
     private const EVENT_DECORATION_CATEGORIES = [
@@ -457,6 +479,19 @@ final class InvitationTemplateCatalog
         return $name . ' menghadirkan komposisi ' . self::MOTIF_NAMES[$motifIndex] . ' untuk ' . $eventLabels[$eventType] . ' dengan ' . $blocks . ' komponen yang seluruhnya dapat diedit.';
     }
 
+    /** @var array<string, \GdImage|false> decoded-photo cache so 50 designs
+     *  sharing one event type don't re-decode the same JPEG 50 times. */
+    private static array $photoCache = [];
+
+    private static function categoryPhoto(string $eventType): \GdImage|false
+    {
+        $file = self::CATEGORY_PHOTOS[$eventType] ?? self::CATEGORY_PHOTOS['general'];
+        if (array_key_exists($file, self::$photoCache)) return self::$photoCache[$file];
+        $path = public_path('assets/images/category-covers/' . $file);
+        $photo = is_file($path) ? @imagecreatefromjpeg($path) : false;
+        return self::$photoCache[$file] = $photo;
+    }
+
     private static function renderBackground(array $template, string $path): void
     {
         $width = 900;
@@ -471,17 +506,58 @@ final class InvitationTemplateCatalog
         $eventIndex = (int)($template['event_design_index'] ?? 0);
         $deep = self::mixRgb($primary, [14, 20, 22], .5);
         $light = self::mixRgb($secondary, [255, 255, 255], .38);
+        $photo = self::categoryPhoto((string)($template['event_type'] ?? 'general'));
 
-        for ($y = 0; $y < $height; $y++) {
-            $ratio = $y / max(1, $height - 1);
-            $curve = .12 + (pow($ratio, 1.15) * .78);
-            $rgb = self::mixRgb($light, $deep, $curve);
-            imageline($image, 0, $y, $width, $y, imagecolorallocate($image, ...$rgb));
+        if ($photo !== false) {
+            // Photographic mood layer: cover-fit crop that pans differently
+            // per design (so the 50 designs sharing a category photo don't
+            // all show the identical framing), then duotone-tint it toward
+            // the palette so it still reads as one coherent, on-brand image
+            // rather than a raw stock photo.
+            $srcW = imagesx($photo);
+            $srcH = imagesy($photo);
+            if ($srcW / $srcH > $width / $height) {
+                $cropH = $srcH;
+                $cropW = (int)round($srcH * $width / $height);
+            } else {
+                $cropW = $srcW;
+                $cropH = (int)round($srcW * $height / $width);
+            }
+            $panSeed = $designIndex + ($eventIndex * 7);
+            $srcX = (int)round(max(0, $srcW - $cropW) * (($panSeed * 37) % 100) / 100);
+            $srcY = (int)round(max(0, $srcH - $cropH) * (($panSeed * 53) % 100) / 100);
+            imagecopyresampled($image, $photo, 0, 0, $srcX, $srcY, $width, $height, $cropW, $cropH);
+
+            $tinted = imagecreatetruecolor($width, $height);
+            imagecopy($tinted, $image, 0, 0, 0, 0, $width, $height);
+            imagefilter($tinted, IMG_FILTER_GRAYSCALE);
+            imagefilter($tinted, IMG_FILTER_CONTRAST, -8);
+            imagefilter($tinted, IMG_FILTER_COLORIZE, $deep[0] - 128, $deep[1] - 128, $deep[2] - 128);
+            imagecopymerge($image, $tinted, 0, 0, 0, 0, $width, $height, 58);
+            imagedestroy($tinted);
+
+            for ($y = 0; $y < $height; $y++) {
+                $ratio = $y / max(1, $height - 1);
+                $curve = max(0, (pow(1 - (2 * min(.5, abs($ratio - .5))), 2.2) * .5) - .06);
+                if ($curve <= 0.01) continue;
+                $rgb = $ratio < .5 ? $deep : $primary;
+                $alpha = (int)round(127 * (1 - $curve));
+                imageline($image, 0, $y, $width, $y, imagecolorallocatealpha($image, $rgb[0], $rgb[1], $rgb[2], $alpha));
+            }
+            self::paintPattern($image, ($designIndex + ($eventIndex * 3)) % 10, ($eventIndex * 100) + $designIndex, $primary, $secondary);
+            $veil = imagecolorallocatealpha($image, 9, 14, 16, 88);
+            imagefilledrectangle($image, 0, 0, $width, $height, $veil);
+        } else {
+            for ($y = 0; $y < $height; $y++) {
+                $ratio = $y / max(1, $height - 1);
+                $curve = .12 + (pow($ratio, 1.15) * .78);
+                $rgb = self::mixRgb($light, $deep, $curve);
+                imageline($image, 0, $y, $width, $y, imagecolorallocate($image, ...$rgb));
+            }
+            self::paintPattern($image, ($designIndex + ($eventIndex * 3)) % 10, ($eventIndex * 100) + $designIndex, $primary, $secondary);
+            $veil = imagecolorallocatealpha($image, 9, 14, 16, 102);
+            imagefilledrectangle($image, 0, 0, $width, $height, $veil);
         }
-
-        self::paintPattern($image, ($designIndex + ($eventIndex * 3)) % 10, ($eventIndex * 100) + $designIndex, $primary, $secondary);
-        $veil = imagecolorallocatealpha($image, 9, 14, 16, 102);
-        imagefilledrectangle($image, 0, 0, $width, $height, $veil);
 
         if (!imagewebp($image, $path, 84)) {
             imagedestroy($image);

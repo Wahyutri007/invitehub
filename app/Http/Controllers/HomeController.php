@@ -78,7 +78,7 @@ class HomeController extends Controller
             $invitationProfile = invitation_profile($sampleInvitation);
             $definitions = default_wedding_blocks();
             $blocks = array_values(array_filter($template['blocks'], static fn(array $block): bool => !empty($block['visible'])));
-            $previewImage = safe_public_url((string)($template['preview_image'] ?? ''), true) ?: fallback_cover();
+            $previewImage = safe_public_url((string)($template['preview_image'] ?? ''), true) ?: fallback_cover((string)($template['event_type'] ?? 'wedding'));
             $previewDate = date('Y-m-d', strtotime('+60 days'));
 
             $data = get_defined_vars();

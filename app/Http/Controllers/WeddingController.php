@@ -863,7 +863,7 @@ class WeddingController extends Controller
             $definitions = default_wedding_blocks();
             $invitationProfile = invitation_profile($wedding);
             $mainDate = $events[0]['event_date'] ?? date('Y-m-d');
-            $cover = safe_public_url((string)$wedding['cover_photo'], true) ?: fallback_cover();
+            $cover = safe_public_url((string)$wedding['cover_photo'], true) ?: fallback_cover((string)($wedding['invitation_type'] ?? 'wedding'));
             $firstContent = true;
             
             $inviteContentId = static function (bool &$firstContent, bool $visible): string {
