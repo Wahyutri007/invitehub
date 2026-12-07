@@ -1,9 +1,8 @@
 <?php
-dashboard_header('Editor Undangan');
+dashboard_header('Editor Undangan', 'visual-builder-page');
 render_admin_assist_notice($wedding, $user);
 ?>
-<script>document.documentElement.classList.add('visual-builder-page');</script>
-<section class="true-builder-shell" data-true-builder>
+<section class="true-builder-shell" id="builder" data-true-builder>
   <script type="application/json" data-builder-initial><?= json_encode($initialPayload, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script>
 
   <header class="true-builder-toolbar">
@@ -36,13 +35,14 @@ render_admin_assist_notice($wedding, $user);
       <div class="builder-sidebar-tabs" role="tablist" aria-label="Panel aset">
         <button type="button" class="is-active" data-v50-sidebar-tab="components">Komponen</button>
         <button type="button" data-v50-sidebar-tab="media">Media</button>
-        <button type="button" data-v50-sidebar-tab="photo-frames">Frame Foto</button>
+        <button type="button" data-v50-sidebar-tab="photo-frames">Bentuk Foto</button>
         <button type="button" data-v50-sidebar-tab="decorations">Ornamen</button>
         <button type="button" data-v50-sidebar-tab="frames">Bingkai</button>
         <button type="button" data-v50-sidebar-tab="openings">Opening</button>
       </div>
 
       <div class="builder-sidebar-panel is-active" data-v50-sidebar-panel="components">
+        @include('shared.builder-nusantara')
         <div class="v44-palette-search"><input type="search" placeholder="Cari komponen" data-v44-component-search></div>
         <div class="v44-component-list" data-v44-palette>
           <?php foreach ($blockDefinitions as $type => $definition): ?>
@@ -110,8 +110,8 @@ render_admin_assist_notice($wedding, $user);
     </main>
 
     <aside class="true-builder-inspector">
-      <div class="builder-pane-head"><strong>Inspector</strong><small data-v44-selected-label>Pilih block pada canvas</small></div>
-      <div class="v44-inspector-empty" data-v44-inspector-empty>Klik block di preview atau layer untuk membuka pengaturannya.</div>
+      <div class="builder-pane-head"><strong>Pengaturan</strong><small data-v44-selected-label>Pilih komponen di canvas</small></div>
+      <div class="v44-inspector-empty" data-v44-inspector-empty>Klik komponen di canvas untuk mengubahnya.</div>
       <div class="v44-inspector-body" data-v44-inspector-body hidden>
         <div class="v44-selected-actions">
           <label class="v44-visibility"><input type="checkbox" data-v44-visible> Tampilkan</label>
@@ -123,10 +123,10 @@ render_admin_assist_notice($wedding, $user);
 
         <div class="v44-tabs" role="tablist">
           <button type="button" class="is-active" data-v44-tab="content">Konten</button>
-          <button type="button" data-v44-tab="element">Elemen</button>
+          <button type="button" data-v44-tab="element">Tulisan</button>
           <button type="button" data-v44-tab="photo">Foto</button>
           <button type="button" data-v44-tab="design">Desain</button>
-          <button type="button" data-v44-tab="decoration">Ornamen</button>
+          <button type="button" data-v44-tab="decoration">Hiasan</button>
           <button type="button" data-v44-tab="animation">Animasi</button>
           <button type="button" data-v44-tab="wedding">Undangan</button>
         </div>
@@ -140,7 +140,7 @@ render_admin_assist_notice($wedding, $user);
         </div>
 
         <div class="v44-tab-panel" data-v44-panel="design">
-          <div class="v44-field-pair"><label>Background<input type="color" data-v44-style-field="backgroundColor"></label><label>Warna teks<input type="color" data-v44-style-field="textColor"></label></div>
+          <div class="v44-field-pair"><label>Warna latar<input type="color" data-v44-style-field="backgroundColor"></label><label>Warna teks<input type="color" data-v44-style-field="textColor"></label></div>
           <label>Warna aksen<input type="color" data-v44-style-field="accentColor"></label>
           <div class="v50-background-control">
             <div class="v50-background-preview" data-v50-background-preview><span>Tanpa gambar</span></div>
@@ -148,17 +148,17 @@ render_admin_assist_notice($wedding, $user);
           </div>
           @include('shared.builder-cover-media-controls')
           <details class="v50-url-panel"><summary>URL gambar</summary><label>Background image URL<input type="url" data-v44-style-field="backgroundImage" placeholder="https://..."></label></details>
-          <label>Overlay<input type="range" min="0" max="0.9" step="0.05" data-v44-style-field="overlay"><output data-v44-overlay-output></output></label>
-          <label>Perataan block<select data-v44-style-field="alignment"><option value="left">Kiri</option><option value="center">Tengah</option><option value="right">Kanan</option></select></label>
+          <label>Gelapkan gambar<input type="range" min="0" max="0.9" step="0.05" data-v44-style-field="overlay"><output data-v44-overlay-output></output></label>
+          <label>Posisi tulisan<select data-v44-style-field="alignment"><option value="left">Rata kiri</option><option value="center">Di tengah</option><option value="right">Rata kanan</option></select></label>
           <details class="v452-typography-panel v47-layout-panel">
-            <summary>Layout &amp; Perataan Presisi</summary>
+            <summary>Susunan tulisan</summary>
             <div class="v452-typography-fields">
               <div class="v47-preset-grid" aria-label="Preset layout">
-                <button type="button" data-v47-preset="centered">Centered Elegant</button>
-                <button type="button" data-v47-preset="editorial">Left Editorial</button>
-                <button type="button" data-v47-preset="compact">Compact Mobile</button>
-                <button type="button" data-v47-preset="luxury">Spacious Luxury</button>
-                <button type="button" data-v47-preset="syari">Syar'i Calm</button>
+                <button type="button" data-v47-preset="centered">Tengah elegan</button>
+                <button type="button" data-v47-preset="editorial">Rata kiri</button>
+                <button type="button" data-v47-preset="compact">Ringkas</button>
+                <button type="button" data-v47-preset="luxury">Lapang</button>
+                <button type="button" data-v47-preset="syari">Syar'i tenang</button>
               </div>
               <div class="v452-type-group">
                 <strong>Perataan tiap elemen</strong>
@@ -169,57 +169,55 @@ render_admin_assist_notice($wedding, $user);
                 </div>
               </div>
               <div class="v452-type-group">
-                <strong>Lebar maksimum konten</strong>
-                <label>Judul <output data-v452-output-for="titleMaxWidth" data-suffix="px"></output><input type="range" min="240" max="1400" step="10" data-v44-style-field="titleMaxWidth"></label>
-                <label>Subjudul <output data-v452-output-for="subtitleMaxWidth" data-suffix="px"></output><input type="range" min="240" max="1400" step="10" data-v44-style-field="subtitleMaxWidth"></label>
-                <label>Isi <output data-v452-output-for="bodyMaxWidth" data-suffix="px"></output><input type="range" min="240" max="1400" step="10" data-v44-style-field="bodyMaxWidth"></label>
+                <strong>Lebar area tulisan</strong>
+                <label>Judul<input type="number" min="240" max="1400" step="10" data-v44-style-field="titleMaxWidth"></label>
+                <label>Subjudul<input type="number" min="240" max="1400" step="10" data-v44-style-field="subtitleMaxWidth"></label>
+                <label>Isi<input type="number" min="240" max="1400" step="10" data-v44-style-field="bodyMaxWidth"></label>
               </div>
-              <small class="field-help">Perataan subjudul sekarang independen dan memakai kotak konten simetris, sehingga posisi di canvas dan preview publik tetap presisi.</small>
             </div>
           </details>
           <details class="v452-typography-panel">
-            <summary>Typography</summary>
+            <summary>Font dan ukuran</summary>
             <div class="v452-typography-fields">
-              <label>Font dasar block<select data-v44-style-field="fontFamily"><option value="inherit">Mengikuti tema</option><?php foreach ((array)config('invitation-builder.font_families', []) as $fontKey => $font): ?><option value="<?= e($fontKey) ?>" style="font-family:<?= e($font['stack'] ?? 'inherit') ?>"><?= e($font['label'] ?? $fontKey) ?></option><?php endforeach; ?></select></label>
+              <label>Jenis huruf utama<select data-v44-style-field="fontFamily"><option value="inherit">Mengikuti tema</option><?php foreach ((array)config('invitation-builder.font_families', []) as $fontKey => $font): ?><option value="<?= e($fontKey) ?>" style="font-family:<?= e($font['stack'] ?? 'inherit') ?>"><?= e($font['label'] ?? $fontKey) ?></option><?php endforeach; ?></select></label>
               <label>Font judul<select data-v44-style-field="titleFontFamily"><option value="inherit">Mengikuti tema</option><?php foreach ((array)config('invitation-builder.font_families', []) as $fontKey => $font): ?><option value="<?= e($fontKey) ?>" style="font-family:<?= e($font['stack'] ?? 'inherit') ?>"><?= e($font['label'] ?? $fontKey) ?></option><?php endforeach; ?></select></label>
               <label>Font subjudul<select data-v44-style-field="subtitleFontFamily"><option value="inherit">Mengikuti tema</option><?php foreach ((array)config('invitation-builder.font_families', []) as $fontKey => $font): ?><option value="<?= e($fontKey) ?>" style="font-family:<?= e($font['stack'] ?? 'inherit') ?>"><?= e($font['label'] ?? $fontKey) ?></option><?php endforeach; ?></select></label>
               <label>Font isi<select data-v44-style-field="bodyFontFamily"><option value="inherit">Mengikuti tema</option><?php foreach ((array)config('invitation-builder.font_families', []) as $fontKey => $font): ?><option value="<?= e($fontKey) ?>" style="font-family:<?= e($font['stack'] ?? 'inherit') ?>"><?= e($font['label'] ?? $fontKey) ?></option><?php endforeach; ?></select></label>
 
               <div class="v452-type-group">
                 <strong>Judul</strong>
-                <label>Ukuran <output data-v452-output-for="titleSize" data-suffix="px"></output><input type="range" min="18" max="120" step="1" data-v44-style-field="titleSize"></label>
-                <div class="v44-field-pair"><label>Ketebalan<select data-v44-style-field="titleWeight"><option value="300">Light</option><option value="400">Regular</option><option value="500">Medium</option><option value="600">Semi Bold</option><option value="700">Bold</option><option value="800">Extra Bold</option><option value="900">Black</option></select></label><label>Transform<select data-v44-style-field="titleTransform"><option value="none">Normal</option><option value="uppercase">HURUF BESAR</option><option value="lowercase">huruf kecil</option><option value="capitalize">Kapital Awal</option></select></label></div>
-                <div class="v44-field-pair"><label>Line height <output data-v452-output-for="titleLineHeight"></output><input type="range" min="0.8" max="2.4" step="0.05" data-v44-style-field="titleLineHeight"></label><label>Letter spacing <output data-v452-output-for="titleLetterSpacing" data-suffix="px"></output><input type="range" min="-4" max="20" step="0.5" data-v44-style-field="titleLetterSpacing"></label></div>
+                <label>Ukuran huruf<input type="number" min="18" max="120" step="1" data-v44-style-field="titleSize"></label>
+                <div class="v44-field-pair"><label>Ketebalan<select data-v44-style-field="titleWeight"><option value="300">Tipis</option><option value="400">Biasa</option><option value="500">Sedang</option><option value="600">Agak tebal</option><option value="700">Tebal</option><option value="800">Sangat tebal</option><option value="900">Paling tebal</option></select></label><label>Bentuk huruf<select data-v44-style-field="titleTransform"><option value="none">Normal</option><option value="uppercase">HURUF BESAR</option><option value="lowercase">huruf kecil</option><option value="capitalize">Kapital Awal</option></select></label></div>
+                <div class="v44-field-pair"><label>Jarak antarbaris<input type="number" min="0.8" max="2.4" step="0.05" data-v44-style-field="titleLineHeight"></label><label>Jarak huruf<input type="number" min="-4" max="20" step="0.5" data-v44-style-field="titleLetterSpacing"></label></div>
               </div>
 
               <div class="v452-type-group">
                 <strong>Subjudul</strong>
-                <label>Ukuran <output data-v452-output-for="subtitleSize" data-suffix="px"></output><input type="range" min="10" max="72" step="1" data-v44-style-field="subtitleSize"></label>
-                <div class="v44-field-pair"><label>Ketebalan<select data-v44-style-field="subtitleWeight"><option value="300">Light</option><option value="400">Regular</option><option value="500">Medium</option><option value="600">Semi Bold</option><option value="700">Bold</option><option value="800">Extra Bold</option></select></label><label>Line height <output data-v452-output-for="subtitleLineHeight"></output><input type="range" min="0.8" max="2.4" step="0.05" data-v44-style-field="subtitleLineHeight"></label></div>
-                <label>Letter spacing <output data-v452-output-for="subtitleLetterSpacing" data-suffix="px"></output><input type="range" min="-4" max="20" step="0.5" data-v44-style-field="subtitleLetterSpacing"></label>
+                <label>Ukuran huruf<input type="number" min="10" max="72" step="1" data-v44-style-field="subtitleSize"></label>
+                <div class="v44-field-pair"><label>Ketebalan<select data-v44-style-field="subtitleWeight"><option value="300">Light</option><option value="400">Regular</option><option value="500">Medium</option><option value="600">Semi Bold</option><option value="700">Bold</option><option value="800">Extra Bold</option></select></label><label>Jarak antarbaris<input type="number" min="0.8" max="2.4" step="0.05" data-v44-style-field="subtitleLineHeight"></label></div>
+                <label>Jarak huruf<input type="number" min="-4" max="20" step="0.5" data-v44-style-field="subtitleLetterSpacing"></label>
               </div>
 
               <div class="v452-type-group">
                 <strong>Isi / deskripsi</strong>
-                <label>Ukuran <output data-v452-output-for="bodySize" data-suffix="px"></output><input type="range" min="10" max="40" step="1" data-v44-style-field="bodySize"></label>
-                <div class="v44-field-pair"><label>Ketebalan<select data-v44-style-field="bodyWeight"><option value="300">Light</option><option value="400">Regular</option><option value="500">Medium</option><option value="600">Semi Bold</option><option value="700">Bold</option></select></label><label>Line height <output data-v452-output-for="bodyLineHeight"></output><input type="range" min="0.8" max="2.6" step="0.05" data-v44-style-field="bodyLineHeight"></label></div>
-                <label>Letter spacing <output data-v452-output-for="bodyLetterSpacing" data-suffix="px"></output><input type="range" min="-2" max="12" step="0.25" data-v44-style-field="bodyLetterSpacing"></label>
+                <label>Ukuran huruf<input type="number" min="10" max="40" step="1" data-v44-style-field="bodySize"></label>
+                <div class="v44-field-pair"><label>Ketebalan<select data-v44-style-field="bodyWeight"><option value="300">Light</option><option value="400">Regular</option><option value="500">Medium</option><option value="600">Semi Bold</option><option value="700">Bold</option></select></label><label>Jarak antarbaris<input type="number" min="0.8" max="2.6" step="0.05" data-v44-style-field="bodyLineHeight"></label></div>
+                <label>Jarak huruf<input type="number" min="-2" max="12" step="0.25" data-v44-style-field="bodyLetterSpacing"></label>
               </div>
-              <button class="btn btn-small btn-outline full" type="button" data-v47-apply-typography-all>Terapkan typography ke semua block</button>
-              <small class="field-help">Semua pengaturan diterapkan langsung ke preview. Tampilan mobile tetap diberi batas aman agar tulisan tidak meluber.</small>
+              <button class="btn btn-small btn-outline full" type="button" data-v47-apply-typography-all>Terapkan font ke semua komponen</button>
             </div>
           </details>
           <div class="v44-field-pair"><label>Jarak atas<input type="number" min="0" max="240" data-v44-style-field="paddingTop"></label><label>Jarak bawah<input type="number" min="0" max="240" data-v44-style-field="paddingBottom"></label></div>
-          <details class="v452-typography-panel v52-border-panel" open>
-            <summary>Border &amp; Ornamen Animasi</summary>
+          <details class="v452-typography-panel v52-border-panel">
+            <summary>Garis tepi</summary>
             <div class="v452-typography-fields">
-              <div class="v44-field-pair"><label>Gaya border<select data-v44-style-field="borderStyle"><?php foreach ((array)config('invitation-builder.border_styles', []) as $value => $label): ?><option value="<?= e($value) ?>"><?= e($label) ?></option><?php endforeach; ?></select></label><label>Warna border<input type="color" data-v44-style-field="borderColor"></label></div>
-              <div class="v44-field-pair"><label>Ketebalan <output data-v452-output-for="borderWidth" data-suffix="px"></output><input type="range" min="1" max="12" step="1" data-v44-style-field="borderWidth"></label><label>Radius <output data-v452-output-for="borderRadius" data-suffix="px"></output><input type="range" min="0" max="80" step="1" data-v44-style-field="borderRadius"></label></div>
-              <label>Jarak dari tepi <output data-v452-output-for="borderInset" data-suffix="px"></output><input type="range" min="0" max="60" step="1" data-v44-style-field="borderInset"></label>
-              <label>Gerakan border<select data-v44-style-field="borderAnimation"><?php foreach ((array)config('invitation-builder.border_animations', []) as $value => $label): ?><option value="<?= e($value) ?>"><?= e($label) ?></option><?php endforeach; ?></select></label>
-              <small class="field-help">Border tampil langsung pada canvas dan hasil publik. Animasi otomatis diperlambat saat perangkat meminta reduced motion.</small>
+              <div class="v44-field-pair"><label>Bentuk garis<select data-v44-style-field="borderStyle"><?php foreach ((array)config('invitation-builder.border_styles', []) as $value => $label): ?><option value="<?= e($value) ?>"><?= e($label) ?></option><?php endforeach; ?></select></label><label>Warna garis<input type="color" data-v44-style-field="borderColor"></label></div>
+              <div class="v44-field-pair"><label>Tebal garis<input type="number" min="1" max="12" step="1" data-v44-style-field="borderWidth"></label><label>Bentuk sudut<select data-v44-style-field="borderRadius"><option value="0">Kotak</option><option value="8">Sedikit bulat</option><option value="18">Bulat</option><option value="32">Sangat bulat</option><option value="80">Lengkung penuh</option></select></label></div>
+              <label>Posisi garis dari tepi<input type="number" min="0" max="60" step="1" data-v44-style-field="borderInset"></label>
+              <label>Animasi garis<select data-v44-style-field="borderAnimation"><?php foreach ((array)config('invitation-builder.border_animations', []) as $value => $label): ?><option value="<?= e($value) ?>"><?= e($label) ?></option><?php endforeach; ?></select></label>
             </div>
-          </details>          <button class="btn btn-small btn-outline full" type="button" data-v44-reset-style>Reset desain block</button>
+          </details>
+          <button class="btn btn-small btn-outline full" type="button" data-v44-reset-style>Kembalikan desain awal</button>
         </div>
 
         @include('shared.builder-element-inspector')
@@ -234,8 +232,8 @@ render_admin_assist_notice($wedding, $user);
               'none' => 'Tanpa animasi', 'fade-in' => 'Fade lembut', 'fade-up' => 'Fade naik', 'fade-down' => 'Fade turun',
               'fade-left' => 'Fade kiri', 'fade-right' => 'Fade kanan', 'zoom-in' => 'Zoom masuk',
               'zoom-out' => 'Zoom keluar', 'slide-left' => 'Geser kiri', 'slide-right' => 'Geser kanan',
-              'flip-up' => 'Flip naik', 'rotate-in' => 'Putar masuk', 'blur-in' => 'Blur masuk',
-              'bounce-in' => 'Bounce masuk',
+              'flip-up' => 'Balik naik', 'rotate-in' => 'Putar masuk', 'blur-in' => 'Kabur lalu jelas',
+              'bounce-in' => 'Memantul masuk',
             ] as $animationValue => $animationLabel): ?>
               <button type="button" data-v50-animation="<?= e($animationValue) ?>"><i aria-hidden="true"></i><span><?= e($animationLabel) ?></span></button>
             <?php endforeach; ?>
@@ -256,7 +254,7 @@ render_admin_assist_notice($wedding, $user);
           <label>Pilih cover dari Media<select data-v45-media-target="basic.cover_photo"><option value="">— Pilih gambar —</option><?php foreach ($mediaImages as $asset): ?><option value="<?= e($asset['url']) ?>"><?= e($asset['original_name']) ?></option><?php endforeach; ?></select></label>
           <div class="v48-syari-builder-callout">
             <strong>Starter Undangan Syar’i</strong>
-            <p>Menyiapkan redaksi salam dan block adab, menggunakan gaya visual tenang, serta mengosongkan musik. Semua isi tetap dapat Anda edit bersama keluarga.</p>
+            <p>Menyiapkan redaksi salam dan komponen adab, menggunakan gaya visual tenang, serta mengosongkan musik. Semua isi tetap dapat Anda edit bersama keluarga.</p>
             <button class="btn btn-small btn-outline full" type="button" data-v48-syari-starter>Terapkan Starter Syar’i</button>
             <small>Ini adalah preset desain dan redaksi, bukan penetapan hukum agama.</small>
           </div>

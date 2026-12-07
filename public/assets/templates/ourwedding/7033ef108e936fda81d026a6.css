@@ -1,0 +1,66 @@
+.vo-borang * { font-family: var(--rsvp-btn-font, inherit) !important; }
+.vo-ucapan * { font-family: var(--wish-btn-font, inherit) !important; }
+.vo-hadiah * { font-family: var(--gift-btn-font, inherit) !important; }
+.vo-borang, .vo-ucapan, .vo-hadiah, .vo-kalender, .vo-hitung { align-self: stretch !important; font-size: 13px; }
+.vo-borang input, .vo-borang select, .vo-borang textarea, .vo-hadiah input, .vo-hadiah select, .vo-hadiah textarea { background: transparent !important; border-width: 0px 0px 1px !important; border-style: none none solid !important; border-color: currentcolor !important; border-image: none !important; border-radius: 0px !important; color: inherit !important; font-size: 13px !important; }
+.vo-borang input::placeholder, .vo-borang textarea::placeholder, .vo-hadiah input::placeholder, .vo-hadiah textarea::placeholder { color: inherit !important; opacity: 0.6; }
+.vo-borang label, .vo-borang p, .vo-hadiah p, .vo-hadiah label { color: inherit !important; }
+.vo-ucapan input, .vo-ucapan textarea { background: rgba(255, 255, 255, 0.55) !important; border: 1px solid rgba(0, 0, 0, 0.12) !important; border-radius: 10px !important; color: inherit !important; font-size: 13px !important; }
+.vo-borang button, .vo-ucapan button, .vo-hadiah button { font-weight: 600 !important; font-size: 11px !important; letter-spacing: 0.16em !important; text-transform: uppercase !important; border-radius: 999px !important; }
+.vo-hadiah .gw__btn { color: rgba(255, 255, 255, 0.96) !important; }
+.vo-borang .custom-control-label::before { border-color: currentcolor !important; background-color: transparent !important; box-shadow: none !important; }
+.vo-borang .custom-control-input:checked ~ .custom-control-label::before { background-color: currentcolor !important; }
+.vo-ucapan b { font-weight: 700; font-size: 14px; letter-spacing: 0.03em; color: inherit; }
+.vo-ucapan .message-wish { border-radius: 14px !important; box-shadow: none !important; }
+.vo-kalender .db-cal__title { font-size: 13px; letter-spacing: 0.3em; }
+.vo-tombol .btn-widget { height: 40px; align-items: center; justify-content: center; width: 100%; white-space: nowrap; box-sizing: border-box; font-weight: 600 !important; letter-spacing: 0.18em !important; padding: 0px 24px !important; display: inline-flex !important; }
+.vo-tombol-garis .btn-widget { border: 1px solid !important; background: transparent !important; }
+.vo-tombol .btn-widget:active, .vo-tombol-buka .obtn-widget:active { transform: scale(0.98); }
+.vo-hias:not(.is-editor) { pointer-events: none; }
+.vo-jeda { opacity: 0; }
+.vo-hias:not(.is-editor) { pointer-events: none; }
+.vo-seksi-renda { position: relative; isolation: isolate; }
+.vo-seksi-renda::before { content: ""; position: absolute; inset: 0px; z-index: -1; background: url("/assets/templates/ourwedding/f223468792ae353129c012b1.jpg") center center / 300px auto repeat; mix-blend-mode: multiply; opacity: 0.55; pointer-events: none; }
+.vo-gambar img { pointer-events: none; -webkit-user-drag: none; }
+.vo-ayun img { transform-origin: 50% 0px; animation: 7s ease-in-out 0s infinite normal none running vo-ayun; }
+@keyframes vo-ayun { 
+  0%, 100% { transform: rotate(-1.4deg); }
+  50% { transform: rotate(1.4deg); }
+}
+.vo-nama-sampul .text-block { text-shadow: rgba(0, 0, 0, 0.35) 0px 2px 18px; }
+.vo-kartu-musik, .vo-kartu-kalender { filter: drop-shadow(rgba(40, 10, 12, 0.28) 0px 14px 18px); }
+.vo-kartu-kalender svg rect { stroke: rgba(222, 186, 120, 0.8); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+.vo-titik { border-radius: 50%; }
+.vo-label-teks .text-block { white-space: nowrap; }
+.vo-ikon-mundur { mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2026%2018%27%3E%3Cpath%20d%3D%27M12%201.5%201.5%209%2012%2016.5zM24.5%201.5%2014%209l10.5%207.5z%27%20fill%3D%27black%27%2F%3E%3C%2Fsvg%3E") center center / contain no-repeat; }
+.vo-ikon-maju { mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2026%2018%27%3E%3Cpath%20d%3D%27M1.5%201.5%2012%209%201.5%2016.5zM14%201.5%2024.5%209%2014%2016.5z%27%20fill%3D%27black%27%2F%3E%3C%2Fsvg%3E") center center / contain no-repeat; }
+.vo-pemisah { mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2098%209%27%3E%3Cpath%20d%3D%27M0%204.5h40M58%204.5h40%27%20stroke%3D%27black%27%20stroke-width%3D%27.8%27%2F%3E%3Cpath%20d%3D%27M49%204.5c-3-3.5-7-3.5-7%200s4%203.5%207%200c3%203.5%207%203.5%207%200s-4-3.5-7%200z%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%27.9%27%2F%3E%3C%2Fsvg%3E") center center / contain no-repeat; }
+.vo-rd-item:last-child .vo-pemisah { display: none; }
+.vo-putar .wb-musicbtn { width: 100% !important; background: transparent !important; box-shadow: none !important; }
+.vo-putar .wb-musicbtn svg { width: 72% !important; height: 72% !important; fill: currentcolor !important; }
+.vo-putar { cursor: pointer; }
+.vo-kalender .db-cal__title { display: none; }
+.vo-kalender .db-cal--month { font-size: 12.5px !important; }
+.vo-kalender .db-cal__head { font-size: 10px; letter-spacing: 0.06em; opacity: 0.75; }
+.vo-kalender .db-cal__cell { padding: 4px 0px; }
+.vo-kalender .db-cal__cell.muted { opacity: 0; }
+.vo-hitung .db-countdown { justify-content: center; gap: 6px !important; }
+.vo-hitung .db-cd span { font-size: 34px !important; font-weight: 500 !important; }
+.vo-hitung .db-cd small { letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.75; font-size: 10px !important; }
+.vo-hitung .db-sep { font-size: 22px !important; opacity: 0.6; }
+.vo-galeri .gb-grid { grid-template-columns: 1fr 1fr !important; gap: 12px !important; }
+.vo-galeri .gb-gimg { width: 100%; height: auto; object-fit: cover; box-shadow: rgba(50, 20, 15, 0.22) 0px 8px 18px; aspect-ratio: 4 / 5 !important; border: 6px solid rgba(255, 251, 243, 0.96) !important; border-radius: 2px !important; }
+.vo-galeri .gb-gimg:nth-child(3n+1) { grid-column: 1 / -1; aspect-ratio: 4 / 3 !important; }
+.vo-galeri .gb-gimg:nth-child(3n+2) { transform: rotate(-1.5deg); }
+.vo-galeri .gb-gimg:nth-child(3n) { transform: rotate(1.5deg); }
+.vo-tombol-buka .obtn-widget { min-width: 214px; padding: 0px 30px !important; height: 46px !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; font-weight: 500 !important; letter-spacing: 0.14em !important; text-transform: uppercase !important; font-size: 12px !important; box-shadow: rgba(0, 0, 0, 0.35) 0px 10px 24px !important; }
+.vo-tamu .gn-name { display: block; line-height: 1.2; text-shadow: rgba(0, 0, 0, 0.4) 0px 2px 14px; font-weight: 500 !important; }
+.vo-borang input, .vo-borang select, .vo-borang textarea { border-bottom-color: rgba(59, 42, 34, 0.35) !important; }
+.vo-seksi .vo-borang button.btn, .vo-seksi .vo-ucapan button.btn { height: 44px; border-radius: 999px !important; }
+.vo-hadiah .gw__bank { background: rgba(255, 251, 243, 0.7) !important; color: inherit !important; border: 1px solid rgba(106, 20, 36, 0.18) !important; border-radius: 12px !important; box-shadow: none !important; }
+.vo-ucapan .message-wish { border: 1px solid rgba(93, 104, 56, 0.2); }
+.km { --km-paper: #F2E6D2 !important; --km-ink: #3B2A22 !important; --km-accent: #6A1424 !important; --km-on-accent: #F2E6D2 !important; --km-line: #D8C9B1 !important; --km-tint: #E9DCC4 !important; --km-mute: #8C7B6E !important; }
+@media (prefers-reduced-motion: reduce) {
+  .animate__animated, .vo-ayun img { animation: auto ease 0s 1 normal none running none !important; }
+}
+.vo-skala:not(.is-editor) { height: auto !important; }

@@ -1,0 +1,28 @@
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/84f3d3275dfb159dd311c618.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/cdedb1729acac414ed01744a.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Questrial';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/079b4c19873476fecc96fe97.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Ruthie';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/f76ef35f51f81b0ae87c9ff2.ttf) format('truetype');
+}

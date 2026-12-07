@@ -1,0 +1,278 @@
+[
+  {
+    "provider": "akaddigitech",
+    "source_id": 19828,
+    "name": "Motion Castle Blue",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/motion-castle-blue",
+    "preview_image": "assets/images/akaddigitech/previews/theme-19828.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 20,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 19866,
+    "name": "Motion Castle Green",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/motion-castle-green",
+    "preview_image": "assets/images/akaddigitech/previews/theme-19866.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#64693f",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 33,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 20021,
+    "name": "Motion China",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/motion-china",
+    "preview_image": "assets/images/akaddigitech/previews/theme-20021.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#2a2a2a",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 15,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 20164,
+    "name": "Motion Cocoa",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/motion-cocoa",
+    "preview_image": "assets/images/akaddigitech/previews/theme-20164.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 20,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 1710,
+    "name": "Luxury Mamba 04",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/luxury-mamba",
+    "preview_image": "assets/images/akaddigitech/previews/theme-1710.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 16,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 7868,
+    "name": "Basic 01",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/basic/",
+    "preview_image": "assets/images/akaddigitech/previews/theme-7868.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#353535",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 15,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 7988,
+    "name": "Basic 02",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/basic02",
+    "preview_image": "assets/images/akaddigitech/previews/theme-7988.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#353535",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 15,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 8036,
+    "name": "Basic 03",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/basic03",
+    "preview_image": "assets/images/akaddigitech/previews/theme-8036.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#353535",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 15,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 8099,
+    "name": "Basic 04",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/basic04",
+    "preview_image": "assets/images/akaddigitech/previews/theme-8099.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#353535",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 15,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 15623,
+    "name": "Nura 02",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/nura02/",
+    "preview_image": "assets/images/akaddigitech/previews/theme-15623.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#000000",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 24,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 15626,
+    "name": "Nura 03",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/nura03/",
+    "preview_image": "assets/images/akaddigitech/previews/theme-15626.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#000000",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 24,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 15629,
+    "name": "Nura 04",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/nura04/",
+    "preview_image": "assets/images/akaddigitech/previews/theme-15629.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#000000",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 24,
+        "layers": []
+      }
+    }
+  }
+]

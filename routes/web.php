@@ -5,6 +5,9 @@ use App\Http\Controllers\ApiController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\HomeController;
+use App\Http\Controllers\InvitationWorkspaceController;
+use App\Http\Controllers\MusicCatalogController;
+use App\Http\Controllers\InvitationSectionController;
 use App\Http\Controllers\WeddingController;
 use Illuminate\Foundation\Http\Middleware\ValidateCsrfToken;
 use Illuminate\Support\Facades\Route;
@@ -12,6 +15,7 @@ use Illuminate\Support\Facades\Route;
 Route::withoutMiddleware(ValidateCsrfToken::class)->group(function (): void {
     Route::get('/', [HomeController::class, 'index'])->name('home');
     Route::get('/index.php', [HomeController::class, 'index']);
+    Route::get('/design', [HomeController::class, 'design'])->name('design');
     Route::get('/templates/preview.php', [HomeController::class, 'templatePreview']);
     Route::get('/install.php', [HomeController::class, 'install'])->name('install');
     Route::post('/install.php', [HomeController::class, 'install']);
@@ -30,7 +34,7 @@ Route::withoutMiddleware(ValidateCsrfToken::class)->group(function (): void {
     Route::get('/dashboard/index.php', [DashboardController::class, 'index']);
     Route::get('/dashboard/billing.php', [DashboardController::class, 'billing']);
     Route::post('/dashboard/billing.php', [DashboardController::class, 'billing']);
-    Route::get('/dashboard/guests.php', [DashboardController::class, 'guests']);
+    Route::get('/dashboard/guests.php', [InvitationWorkspaceController::class, 'legacy']);
     Route::post('/dashboard/guests.php', [DashboardController::class, 'guests']);
     Route::get('/dashboard/payouts.php', [DashboardController::class, 'payouts']);
     Route::post('/dashboard/payouts.php', [DashboardController::class, 'payouts']);
@@ -43,13 +47,14 @@ Route::withoutMiddleware(ValidateCsrfToken::class)->group(function (): void {
     Route::get('/dashboard/templates/preview.php', [DashboardController::class, 'templatePreview']);
 
     Route::get('/dashboard/weddings/index.php', [WeddingController::class, 'index']);
-    Route::get('/dashboard/weddings/create.php', [WeddingController::class, 'create']);
-    Route::post('/dashboard/weddings/create.php', [WeddingController::class, 'create']);
-    Route::get('/dashboard/weddings/edit.php', [WeddingController::class, 'edit']);
-    Route::post('/dashboard/weddings/edit.php', [WeddingController::class, 'edit']);
-    Route::get('/dashboard/weddings/media.php', [WeddingController::class, 'media']);
+    Route::get('/dashboard/weddings/create.php', [InvitationWorkspaceController::class, 'pick']);
+    Route::post('/dashboard/weddings/create.php', [InvitationWorkspaceController::class, 'pick']);
+    Route::get('/dashboard/weddings/edit.php', [InvitationWorkspaceController::class, 'edit']);
+    Route::post('/dashboard/weddings/edit.php', [InvitationWorkspaceController::class, 'edit']);
+    Route::get('/dashboard/weddings/section-preview.php', [InvitationSectionController::class, 'preview']);
+    Route::get('/dashboard/weddings/media.php', [InvitationWorkspaceController::class, 'legacy']);
     Route::post('/dashboard/weddings/media.php', [WeddingController::class, 'media']);
-    Route::get('/dashboard/weddings/share.php', [WeddingController::class, 'share']);
+    Route::get('/dashboard/weddings/share.php', [InvitationWorkspaceController::class, 'legacy']);
     Route::post('/dashboard/weddings/share.php', [WeddingController::class, 'share']);
     Route::post('/dashboard/weddings/delete.php', [WeddingController::class, 'delete']);
 
@@ -84,6 +89,8 @@ Route::withoutMiddleware(ValidateCsrfToken::class)->group(function (): void {
     Route::get('/dashboard/admin/payment-proof.php', [AdminController::class, 'paymentProof']);
 
     Route::get('/api/midtrans-health.php', [ApiController::class, 'midtransHealth']);
+    Route::get('/api/music-catalog.php', [MusicCatalogController::class, 'index'])->middleware('throttle:30,1');
+    Route::post('/api/music-catalog.php', [MusicCatalogController::class, 'index'])->middleware('throttle:30,1');
     Route::post('/api/builder-autosave.php', [ApiController::class, 'builderAutosave']);
     Route::post('/api/builder-media-upload.php', [ApiController::class, 'builderMediaUpload']);
     Route::post('/api/template-autosave.php', [ApiController::class, 'templateAutosave']);

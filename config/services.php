@@ -2,6 +2,11 @@
 
 return [
 
+    'epidemic' => [
+        'api_key' => env('EPIDEMIC_SOUND_API_KEY', ''),
+        'licensed' => env('EPIDEMIC_SOUND_LICENSED', false),
+    ],
+
     /*
     |--------------------------------------------------------------------------
     | Third Party Services

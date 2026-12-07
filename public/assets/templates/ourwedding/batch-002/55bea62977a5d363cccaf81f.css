@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Space Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/batch-002/65f62daea53f420619ba3896.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Space Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/batch-002/a4a68815b9f75ea6d34b846d.ttf") format('truetype');
+}

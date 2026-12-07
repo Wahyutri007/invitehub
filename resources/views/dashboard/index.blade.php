@@ -1,5 +1,10 @@
 <?php
 dashboard_header('Dashboard');
+if (!$isAdmin) {
+    echo view('workspace.home', get_defined_vars())->render();
+    dashboard_footer();
+    return;
+}
 ?>
 <?php if ($isAdmin): ?>
   <section class="privacy-scope-banner" role="status">
@@ -54,17 +59,6 @@ dashboard_header('Dashboard');
   </div>
 </section>
 
-<section class="panel dashboard-template-quickstart">
-  <div>
-    <p class="eyebrow">Quick Start v<?= e(APP_VERSION) ?></p>
-    <h2>Mulai lebih cepat dengan Template Library</h2>
-    <p>Pilih layout siap pakai, lalu sesuaikan konten, typography, warna, media, dan urutan block di True Visual Builder.</p>
-  </div>
-  <div class="guest-head-actions">
-    <a class="btn btn-outline" href="<?= e(base_url('dashboard/templates.php')) ?>">Lihat Template</a>
-    <a class="btn btn-primary" href="<?= e(base_url('dashboard/weddings/create.php')) ?>">Mulai Kosong</a>
-  </div>
-</section>
 
 <section class="panel">
   <div class="panel-head">
@@ -74,14 +68,5 @@ dashboard_header('Dashboard');
   <?php $dashboardWeddingTable($recent, $user, $isAdmin); ?>
 </section>
 
-<?php if ($isAdmin): ?>
-<section class="panel">
-  <div class="panel-head">
-    <div><h2>Undangan Saya</h2><p>Undangan yang dibuat dengan akun Super Admin ini sendiri.</p></div>
-    <a class="btn btn-outline" href="<?= e(base_url('dashboard/weddings/index.php?scope=mine')) ?>">Kelola Milik Saya</a>
-  </div>
-  <?php $dashboardWeddingTable($myRecent, $user, false); ?>
-</section>
-<?php endif; ?>
-@include('shared.invitation-preview-modal')
+
 <?php dashboard_footer(); ?>

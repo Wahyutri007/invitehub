@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'Alice';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/indoinvite/fbd54bbe9e8798ca28bb4a4f.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Architects Daughter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/indoinvite/a10ff9358f8324455bbb0e8c.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Clicker Script';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/indoinvite/201913fe04eaaeb3287c5568.ttf") format('truetype');
+}

@@ -1,0 +1,63 @@
+/* Observed portrait canvas, implemented using editable native blocks. */
+.wedding-block[style*="--block-heading-color"] h1,
+.wedding-block[style*="--block-heading-color"] h2,
+.wedding-block[style*="--block-heading-color"] h3 { color: var(--block-heading-color); }
+.wedding-block[style*="--block-heading-color"] .invite-cover-content { width:100%; max-width:390px; }
+.wedding-block[style*="--block-heading-color"] .invite-cover-content > .builder-photo-stage { width:100%; margin:8px auto 16px; background:transparent; border:0; }
+.wedding-block[style*="--block-heading-color"] .guest-box { color:inherit; background:transparent; border:0; padding:12px 8px; }
+.wedding-block[style*="--block-heading-color"] .guest-box strong { color:inherit; }
+.wedding-block[style*="--block-heading-color"] .couple-grid,
+.wedding-block[style*="--block-heading-color"] .event-grid { grid-template-columns:1fr; }
+.wedding-block[style*="--block-heading-color"] .eyebrow { display:none; }
+.wedding-block[style*="--block-heading-color"] .invite-decoration { pointer-events:none; }
+.invite-builder-mode .wedding-block[style*="--block-heading-color"] .invite-decoration { pointer-events:auto; }
+/* Native content cards use their own ink so light section text stays legible. */
+.wedding-block[style*="--block-heading-color"] :is(.event-card,.couple-grid>article,.map-card,.gift-destination-card,.comment-list>article,.custom-component-list>article,.countdown>span) {
+  color:#212121;
+  background:rgba(255,255,255,.94);
+}
+.wedding-block[style*="--block-heading-color"] :is(.event-card,.couple-grid>article,.map-card,.gift-destination-card,.comment-list>article,.custom-component-list>article,.countdown>span) :is(h2,h3,p,strong,small,span) {
+  color:inherit;
+}
+.wedding-block[style*="--block-heading-color"] .invite-form :is(input,textarea,select) { color:#212121; background:#fff; }
+@media(max-width:540px) {
+  .wedding-block[style*="--block-heading-color"].invite-cover { padding-inline:28px; }
+  .wedding-block[style*="--block-heading-color"].invite-section { padding-inline:28px; }
+}
+
+/* Source compositions keep their own inner hero, portrait apertures and spacing. */
+.invite-page:has(> [data-imported-source]) { max-width:390px; margin-inline:auto; }
+.invite-page .ii-section { display:block; position:relative; padding:0!important; min-height:0; overflow:clip; isolation:isolate; }
+.invite-page .ii-section::before,.invite-page .ii-section::after { content:none!important; }
+.invite-page .ii-composition { position:relative; z-index:4; width:100%; min-height:var(--ii-source-height); padding-bottom:40px; text-align:center; text-shadow:none; }
+.ii-composition-item { position:relative; padding:0; flex:none; }
+.invite-page .ii-composition-item :is(h1,h2,p,strong) { font:inherit; color:inherit; margin:0; padding:0; letter-spacing:normal; text-transform:none; max-width:none; }
+.invite-page .ii-composition-item h1 { overflow-wrap:anywhere; }
+.ii-item-guest strong { display:block; font-weight:600!important; }
+.ii-portrait { position:relative; overflow:visible; margin:0; }
+.invite-page .ii-portrait-photo { display:block; margin:0; padding:0; object-fit:cover; height:100%; max-width:none; }
+.invite-page .ii-portrait-frame { position:absolute; height:auto; max-width:none; pointer-events:none; z-index:2; }
+.invite-page .ii-open,.invite-page .ii-calendar { display:block; width:100%; border:0; padding:5px 8px; font:inherit; cursor:pointer; text-transform:none; letter-spacing:normal; box-shadow:none; }
+.invite-page .ii-calendar { background:var(--block-accent); color:var(--block-text-color,inherit); border-radius:4px; }
+.ii-couple-intro { position:relative; padding:100px 24px 60px; }
+.ii-couple-intro h2 { margin:0 0 24px; font-size:24px; }
+.ii-couple-intro p { margin:0; }
+.ii-profile { position:relative; margin:0 0 110px; padding:0; }
+.ii-profile-photo { position:relative; margin:0 auto 35px; }
+.ii-profile-copy { padding:0 24px; }
+.ii-profile-copy h3 { margin:0 0 18px; }
+.ii-profile-copy p { margin:0; }
+.ii-profile-side { display:flex; align-items:center; gap:20px; }
+.ii-profile-side .ii-profile-photo { flex-shrink:0; order:var(--ii-photo-order,0); margin:0; }
+.ii-profile-side .ii-profile-copy { padding:0 10px; flex:1; }
+.invite-page [data-imported-source] .event-card { box-shadow:none; background:transparent; border:0; border-radius:0; color:inherit; }
+.invite-page [data-imported-source] .event-card :is(h3,p,strong,small) { color:inherit; }
+.invite-page [data-imported-source] .custom-component-list>article { background:transparent; box-shadow:none; color:inherit; }
+.invite-page [data-imported-source] .countdown>span { color:inherit; background:transparent; box-shadow:none; border:0; padding:5px; }
+.invite-page [data-imported-source] .countdown { gap:8px; }
+.invite-page [data-imported-source] .countdown strong { display:block; font-size:24px; }
+.invite-page [data-imported-source] .countdown small { display:block; font-size:11px; }
+@media(max-width:389px) {
+  .ii-profile-side { gap:8px; }
+  .ii-profile-side .ii-profile-copy { padding-inline:5px; }
+}

@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Averia Serif Libre';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/indoinvite/eb8ba665721a22b6c78a3aef.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/indoinvite/cdedb1729acac414ed01744a.ttf") format('truetype');
+}

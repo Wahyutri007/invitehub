@@ -1,0 +1,6 @@
+.__nuxt-error-page { padding: 1rem; background: rgb(247, 248, 251); color: rgb(71, 73, 78); text-align: center; display: flex; justify-content: center; align-items: center; flex-direction: column; font-family: sans-serif; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; position: absolute; inset: 0px; font-weight: 100 !important; }
+.__nuxt-error-page .error { max-width: 450px; }
+.__nuxt-error-page .title { font-size: 1.5rem; margin-top: 15px; color: rgb(71, 73, 78); margin-bottom: 8px; }
+.__nuxt-error-page .description { color: rgb(127, 130, 139); line-height: 21px; margin-bottom: 10px; }
+.__nuxt-error-page a { text-decoration: none; color: rgb(127, 130, 139) !important; }
+.__nuxt-error-page .logo { position: fixed; left: 12px; bottom: 12px; }

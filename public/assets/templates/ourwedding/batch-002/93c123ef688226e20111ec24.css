@@ -1,0 +1,10 @@
+.hc-lbl .db-text { font-size: 11px; letter-spacing: 0.16em; line-height: 1.1; display: inline-block; }
+.hc-num .db-text { font-size: 34px; font-weight: 700; line-height: 1; }
+.hc-mm .db-text { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; line-height: 1.6; }
+.hc-yy .db-text { font-size: 11px; font-weight: 600; letter-spacing: 0.16em; line-height: 1.6; }
+.hc-sub .db-text { font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; }
+.hc-dot .db-text { font-size: 26px; letter-spacing: 0.05em; }
+.hc-cd .db-countdown { font-size: clamp(12px, 5.6cqi, 30px); }
+.hc-cd .db-cd small { letter-spacing: 0.16em; text-transform: uppercase; }
+.hc-tl { position: relative; }
+.hc-tl::before { content: ""; position: absolute; left: 34%; top: 14px; bottom: 14px; width: 1.4px; background: rgb(47, 45, 42); opacity: 0.85; z-index: 0; }

@@ -1,0 +1,363 @@
+{
+  "status": "reserved",
+  "source": "https://our-wedding.link/design",
+  "provider": "ourwedding",
+  "batch": "resources/catalog/ourwedding/batch-003.json",
+  "owner": "Codex-8 batch003",
+  "identity_rule": "source_id = unsigned first32bits SHA256(remote_id) >> 1; remote_id and source_slug remain authoritative for duplicate checks",
+  "templates": [
+    {
+      "provider": "ourwedding",
+      "source_id": 1851601958,
+      "remote_id": "5ff8031150ce4331aec06a9a",
+      "source_slug": "black-gold",
+      "source_code": "black-gold",
+      "name": "Black & gold",
+      "source_url": "https://our-wedding.link/design/coba/black-gold",
+      "event_type": "wedding",
+      "tags": [
+        "elegan",
+        "dark",
+        "lamaran"
+      ],
+      "thumbnail": "6a693180-f39c-11ed-9bca-81274156d864.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 452957088,
+      "remote_id": "6088f18c4ec89e2a6771e367",
+      "source_slug": "elegant-leaves",
+      "source_code": "elegant-leaves",
+      "name": "Elegant Leaves",
+      "source_url": "https://our-wedding.link/design/coba/elegant-leaves",
+      "event_type": "wedding",
+      "tags": [
+        "elegan",
+        "floral",
+        "minimalis",
+        "lamaran"
+      ],
+      "thumbnail": "182c5640-f39c-11ed-b658-c7cadb77c24a.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1139821014,
+      "remote_id": "5fd1a3d08086e82629f03768",
+      "source_slug": "gold-batik",
+      "source_code": "gold-batik",
+      "name": "Gold Batik",
+      "source_url": "https://our-wedding.link/design/coba/gold-batik",
+      "event_type": "wedding",
+      "tags": [
+        "adat",
+        "elegan",
+        "dark",
+        "lamaran"
+      ],
+      "thumbnail": "7ab23320-f39c-11ed-9bca-81274156d864.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1242009652,
+      "remote_id": "60726e79ca83c16fbadd4ef9",
+      "source_slug": "lilac-flower",
+      "source_code": "lilac-flower",
+      "name": "Lilac flower",
+      "source_url": "https://our-wedding.link/design/coba/lilac-flower",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "lamaran"
+      ],
+      "thumbnail": "26910780-f39c-11ed-9e1f-6fd68b1ad5a6.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1906324621,
+      "remote_id": "6066846fa2259d16d3f99285",
+      "source_slug": "vintage-flowers",
+      "source_code": "vintage-flowers",
+      "name": "Vintage flowers",
+      "source_url": "https://our-wedding.link/design/coba/vintage-flowers",
+      "event_type": "wedding",
+      "tags": [
+        "vintage",
+        "floral",
+        "lamaran"
+      ],
+      "thumbnail": "373d37c0-f39c-11ed-b658-c7cadb77c24a.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1463593849,
+      "remote_id": "602a4909ff2c3802e2e7f302",
+      "source_slug": "garden-watercolor",
+      "source_code": "garden-watercolor",
+      "name": "Garden Watercolor",
+      "source_url": "https://our-wedding.link/design/coba/garden-watercolor",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "minimalis",
+        "lamaran"
+      ],
+      "thumbnail": "56aeafd0-f39c-11ed-9e1f-6fd68b1ad5a6.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1197646415,
+      "remote_id": "609200178bad673415a79fc2",
+      "source_slug": "arabian-gold-pattern",
+      "source_code": "arabian-gold-pattern",
+      "name": "Arabian Gold Pattern",
+      "source_url": "https://our-wedding.link/design/coba/arabian-gold-pattern",
+      "event_type": "wedding",
+      "tags": [
+        "islami",
+        "elegan",
+        "aqiqah",
+        "lamaran"
+      ],
+      "thumbnail": "0c51f960-f39c-11ed-9e1f-6fd68b1ad5a6.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1168673067,
+      "remote_id": "603607af5c353a11dab41cfe",
+      "source_slug": "aesthetic-tosca-flower",
+      "source_code": "aesthetic-tosca-flower",
+      "name": "Aesthetic Tosca Flower",
+      "source_url": "https://our-wedding.link/design/coba/aesthetic-tosca-flower",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "minimalis",
+        "lamaran"
+      ],
+      "thumbnail": "4e7f80a0-f39c-11ed-9e1f-6fd68b1ad5a6.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 2002664296,
+      "remote_id": "5fd9e167cae5f116b505e1fc",
+      "source_slug": "ecalyptus",
+      "source_code": "ecalyptus",
+      "name": "Ecalyptus",
+      "source_url": "https://our-wedding.link/design/coba/ecalyptus",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "minimalis",
+        "lamaran"
+      ],
+      "thumbnail": "74e31400-f39c-11ed-b658-c7cadb77c24a.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 2128663608,
+      "remote_id": "606934dc3d02c061b0eb0adf",
+      "source_slug": "romantic-purple",
+      "source_code": "romantic-purple",
+      "name": "Romantic Purple",
+      "source_url": "https://our-wedding.link/design/coba/romantic-purple",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "elegan",
+        "lamaran"
+      ],
+      "thumbnail": "2df6cc30-f39c-11ed-a12e-b1169f5e6240.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 262224869,
+      "remote_id": "6005632300776d17fe200b63",
+      "source_slug": "sakura-in-japan",
+      "source_code": "sakura-in-japan",
+      "name": "Sakura in japan",
+      "source_url": "https://our-wedding.link/design/coba/sakura-in-japan",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "lamaran"
+      ],
+      "thumbnail": "5de10870-f39c-11ed-a12e-b1169f5e6240.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1064964289,
+      "remote_id": "5fcba180ccef743af87be2b7",
+      "source_slug": "elegant-rose",
+      "source_code": "elegant-rose",
+      "name": "Elegant Rose",
+      "source_url": "https://our-wedding.link/design/coba/elegant-rose",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "elegan",
+        "lamaran"
+      ],
+      "thumbnail": "80687310-f39c-11ed-9bca-81274156d864.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1850337947,
+      "remote_id": "5fb4cd3449a6993c3c3b6da9",
+      "source_slug": "brown-flower",
+      "source_code": "brown-flower",
+      "name": "Brown Flower",
+      "source_url": "https://our-wedding.link/design/coba/brown-flower",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "vintage",
+        "lamaran"
+      ],
+      "thumbnail": "c05b9ab0-f39c-11ed-a12e-b1169f5e6240.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 980126743,
+      "remote_id": "65c0f125f28f724edbdd4545",
+      "source_slug": "olive-flowers-ornament",
+      "source_code": "olive-flowers-ornament",
+      "name": "Olive Flowers Ornament",
+      "source_url": "https://our-wedding.link/design/coba/olive-flowers-ornament",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "minimalis",
+        "lamaran"
+      ],
+      "thumbnail": "f1c96ac0-c4c3-11ee-a9c3-a54295d93c5e.jpg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1023050110,
+      "remote_id": "5fbddd156dd8900889bf33bd",
+      "source_slug": "nice-flower",
+      "source_code": "nice-flower",
+      "name": "Nice Flower",
+      "source_url": "https://our-wedding.link/design/coba/nice-flower",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "lamaran"
+      ],
+      "thumbnail": "8ac2e6b0-f39c-11ed-9e1f-6fd68b1ad5a6.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1181697929,
+      "remote_id": "5ffea159540f575ac9e524d9",
+      "source_slug": "vintage-brown",
+      "source_code": "vintage-brown",
+      "name": "Vintage brown",
+      "source_url": "https://our-wedding.link/design/coba/vintage-brown",
+      "event_type": "wedding",
+      "tags": [
+        "vintage",
+        "elegan",
+        "lamaran"
+      ],
+      "thumbnail": "64765dc0-f39c-11ed-9bca-81274156d864.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 763933848,
+      "remote_id": "5fb64b5da9a572661150acc8",
+      "source_slug": "tropical",
+      "source_code": "tropical",
+      "name": "Tropical",
+      "source_url": "https://our-wedding.link/design/coba/tropical",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "minimalis",
+        "lamaran"
+      ],
+      "thumbnail": "b7249870-f39c-11ed-9bca-81274156d864.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 951931302,
+      "remote_id": "5fb7ed770f06f7065132c1f5",
+      "source_slug": "pink-rose-gold",
+      "source_code": "pink-rose-gold",
+      "name": "Pink Rose Gold",
+      "source_url": "https://our-wedding.link/design/coba/pink-rose-gold",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "elegan",
+        "lamaran"
+      ],
+      "thumbnail": "942b8040-f39c-11ed-a12e-b1169f5e6240.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1081397032,
+      "remote_id": "610a87015e7e091b310308b2",
+      "source_slug": "minimalist-style",
+      "source_code": "minimalist-style",
+      "name": "Minimalist Style",
+      "source_url": "https://our-wedding.link/design/coba/minimalist-style",
+      "event_type": "wedding",
+      "tags": [
+        "minimalis",
+        "resmi",
+        "lamaran"
+      ],
+      "thumbnail": "fdc12f10-f39b-11ed-9bca-81274156d864.jpeg"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1291585636,
+      "remote_id": "67a863f10057bec679f5a755",
+      "source_slug": "glass-wonder",
+      "source_code": "royal-glass-castel",
+      "name": "Glass Wonder",
+      "source_url": "https://our-wedding.link/design/coba/glass-wonder",
+      "event_type": "wedding",
+      "tags": [
+        "animasi",
+        "floral",
+        "elegan"
+      ],
+      "thumbnail": "9f6d9ae0-f284-11ef-bed7-8b74390c695e.jpg"
+    }
+  ],
+  "excluded_upstream_missing_styles": [
+    {
+      "provider": "ourwedding",
+      "source_id": 1792025430,
+      "remote_id": "6045c2d19776a70507b1c9f8",
+      "source_slug": "blush-flower-wayang",
+      "name": "Blush Flower & Wayang",
+      "source_url": "https://our-wedding.link/design/coba/blush-flower-wayang",
+      "event_type": "wedding",
+      "tags": [
+        "adat",
+        "floral",
+        "lamaran"
+      ],
+      "thumbnail": "91427600-1d04-11ed-8e29-317e1504592f.jpg",
+      "source_code": "blush-flower-wayang"
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 668819048,
+      "remote_id": "603daa1ac364b62484242bcd",
+      "source_slug": "yellow-watercolor",
+      "name": "Yellow Watercolor",
+      "source_url": "https://our-wedding.link/design/coba/yellow-watercolor",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "lamaran"
+      ],
+      "thumbnail": "47963ef0-f39c-11ed-b658-c7cadb77c24a.jpeg",
+      "source_code": "yellow-watercolor"
+    }
+  ]
+}

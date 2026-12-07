@@ -1,0 +1,24 @@
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: normal;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/40a9b9d99b3aae9a80a06e3f.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: normal;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/8341e03d5d2a759f34ea010e.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: normal;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/fee846ae8e29f578947f49b3.ttf") format('truetype');
+}

@@ -1,0 +1,7 @@
+.rsvp-editable[data-v-a35bcd40] { max-width: 420px; margin: 0px auto; }
+.rsvp-preview__count[data-v-a35bcd40] { margin-bottom: 14px; }
+.rsvp-editable[data-v-a35bcd40] .btn-primary, .rsvp-editable[data-v-a35bcd40] .btn-success, .rsvp-editable[data-v-a35bcd40] button[type="submit"], .rsvp-editable[data-v-a35bcd40] .btn-primary, .rsvp-editable[data-v-a35bcd40] .btn-success, .rsvp-editable[data-v-a35bcd40] button[type="submit"], .rsvp-preview__btn[data-v-a35bcd40] { font-family: var(--rsvp-btn-font,inherit); background-color: var(--rsvp-btn) !important; border-color: var(--rsvp-btn) !important; color: var(--rsvp-btn-text,#fff) !important; }
+.rsvp-editable[data-v-a35bcd40] .standalone-container > h1, .rsvp-editable[data-v-a35bcd40] .standalone-container > h1 { display: none; }
+.rsvp-editable[data-v-a35bcd40] .standalone-container { padding: 0px; }
+.rsvp-editable.inp-transparent[data-v-a35bcd40] .form-control, .rsvp-editable.inp-transparent[data-v-a35bcd40] .form-control { background: transparent; border-width: medium medium 1px; border-style: none none solid; border-color: currentcolor; border-image: none; border-radius: 0px; color: inherit; }
+.rsvp-editable.inp-transparent[data-v-a35bcd40] .form-control::placeholder, .rsvp-editable.inp-transparent[data-v-a35bcd40] .form-control::placeholder { color: inherit; opacity: 0.6; }

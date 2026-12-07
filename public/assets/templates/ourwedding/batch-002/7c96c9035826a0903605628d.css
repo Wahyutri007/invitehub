@@ -1,0 +1,42 @@
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/batch-002/ec926d5065eaca49a48f96e3.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/batch-002/3e699ead1876244fa3922430.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/batch-002/6c0346b8d297ebdc22583283.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/batch-002/3e756954468ff1cb302dae04.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Space Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/batch-002/829aad32ab9525358de2a7eb.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Space Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/batch-002/5be2b984cdb8befc8ad1871d.ttf") format('truetype');
+}

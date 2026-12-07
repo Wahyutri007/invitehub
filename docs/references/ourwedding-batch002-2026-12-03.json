@@ -1,0 +1,290 @@
+{
+  "status": "installed",
+  "source": "https://our-wedding.link/design",
+  "provider": "ourwedding",
+  "batch": "resources/catalog/ourwedding/batch-002.json",
+  "owner": "Codex-9 batch002",
+  "templates": [
+    {
+      "provider": "ourwedding",
+      "source_id": 1469698000,
+      "remote_id": "62eb5a2a2d01c15a15991ea8",
+      "source_slug": "vintage-minimalist",
+      "name": "Vintage Minimalist",
+      "source_url": "https://our-wedding.link/design/coba/vintage-minimalist",
+      "event_type": "wedding",
+      "tags": [
+        "vintage",
+        "minimalis",
+        "lamaran"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 249216258,
+      "remote_id": "61f119a63dccbfea11e5baaa",
+      "source_slug": "lotus-in-red",
+      "name": "Lotus In Red",
+      "source_url": "https://our-wedding.link/design/coba/lotus-in-red",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "elegan",
+        "lamaran"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 2091254715,
+      "remote_id": "6a748e431e8a96c5bc70a3e7",
+      "source_slug": "batak-istimewa",
+      "name": "Batak Istimewa",
+      "source_url": "https://our-wedding.link/design/coba/batak-istimewa",
+      "event_type": "wedding",
+      "tags": [
+        "adat",
+        "floral",
+        "elegan"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 580790444,
+      "remote_id": "6a7d563626bcbfcbd2c6d566",
+      "source_slug": "burgundy-vintage",
+      "name": "Burgundy Vintage",
+      "source_url": "https://our-wedding.link/design/coba/burgundy-vintage",
+      "event_type": "wedding",
+      "tags": [
+        "vintage",
+        "elegan",
+        "floral"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1385721228,
+      "remote_id": "64645a1aad3cc851360bfe5e",
+      "source_slug": "blue-ice-lily",
+      "name": "Blue Ice Lily",
+      "source_url": "https://our-wedding.link/design/coba/blue-ice-lily",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "elegan"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1073625281,
+      "remote_id": "6a7bd484c5a5637c2ea3c71a",
+      "source_slug": "retro-90s-colorful",
+      "name": "Retro 90s Colorful",
+      "source_url": "https://our-wedding.link/design/coba/retro-90s-colorful",
+      "event_type": "wedding",
+      "tags": [
+        "vintage",
+        "game"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1581644825,
+      "remote_id": "6a7b6ee9c752f735e09fcba7",
+      "source_slug": "retro-newspaper",
+      "name": "Retro Newspaper",
+      "source_url": "https://our-wedding.link/design/coba/retro-newspaper",
+      "event_type": "wedding",
+      "tags": [
+        "vintage",
+        "minimalis",
+        "dark"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1617379123,
+      "remote_id": "6a6e5cfe26e36b0444da3bc9",
+      "source_slug": "henry-cecily-chateau-watercolor",
+      "name": "Henry & Cecily (Chateau Watercolor)",
+      "source_url": "https://our-wedding.link/design/coba/henry-cecily-chateau-watercolor",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "elegan",
+        "minimalis"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 852924956,
+      "remote_id": "6130a3b60369796a4b53d877",
+      "source_slug": "simple-clean",
+      "name": "Simple Clean",
+      "source_url": "https://our-wedding.link/design/coba/simple-clean",
+      "event_type": "wedding",
+      "tags": [
+        "minimalis",
+        "resmi",
+        "lamaran"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 678285241,
+      "remote_id": "655600889bef6dd9bb00d27d",
+      "source_slug": "traditional-java",
+      "name": "Traditional Java",
+      "source_url": "https://our-wedding.link/design/coba/traditional-java",
+      "event_type": "wedding",
+      "tags": [
+        "adat",
+        "elegan"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1472156189,
+      "remote_id": "65ce2fa24ca4c2d6fbb6fbec",
+      "source_slug": "majestic-citadel",
+      "name": "Majestic Citadel",
+      "source_url": "https://our-wedding.link/design/coba/majestic-citadel",
+      "event_type": "wedding",
+      "tags": [
+        "elegan",
+        "vintage",
+        "floral"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 449113513,
+      "remote_id": "6399e64a696aadbbccdf8c95",
+      "source_slug": "white-roses",
+      "name": "White Roses",
+      "source_url": "https://our-wedding.link/design/coba/white-roses",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "minimalis"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1764970636,
+      "remote_id": "66113f1fb8f42dfca9b6ad4e",
+      "source_slug": "traditional-bugis-pinishi",
+      "name": "Traditional Bugis Pinishi",
+      "source_url": "https://our-wedding.link/design/coba/traditional-bugis-pinishi",
+      "event_type": "wedding",
+      "tags": [
+        "adat",
+        "floral"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 708756544,
+      "remote_id": "629c0b788e4f6e11a3b7e267",
+      "source_slug": "calm-blue",
+      "name": "Calm Blue",
+      "source_url": "https://our-wedding.link/design/coba/calm-blue",
+      "event_type": "wedding",
+      "tags": [
+        "minimalis",
+        "floral",
+        "lamaran"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 511054038,
+      "remote_id": "67e21561577bbbda75dbf99b",
+      "source_slug": "golden-nocture",
+      "name": "Golden Nocture",
+      "source_url": "https://our-wedding.link/design/coba/golden-nocture",
+      "event_type": "wedding",
+      "tags": [
+        "elegan",
+        "floral"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 881196421,
+      "remote_id": "6593c672186e50494bdf3161",
+      "source_slug": "secret-garden-new",
+      "name": "Secret Garden New",
+      "source_url": "https://our-wedding.link/design/coba/secret-garden-new",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "elegan"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1246837029,
+      "remote_id": "690aefa0334b8d45ecd81e85",
+      "source_slug": "luxurious-javanese",
+      "name": "Luxurious Javanese",
+      "source_url": "https://our-wedding.link/design/coba/luxurious-javanese",
+      "event_type": "wedding",
+      "tags": [
+        "adat",
+        "elegan"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 492741064,
+      "remote_id": "60cff6e6528bec0bea3b145f",
+      "source_slug": "beautifull-green",
+      "name": "Beautifull Green",
+      "source_url": "https://our-wedding.link/design/coba/beautifull-green",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "elegan",
+        "lamaran"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 328657380,
+      "remote_id": "6666920a1893d3cf48429b2f",
+      "source_slug": "traditional-blu-sundanese",
+      "name": "Traditional Blu Sundanese",
+      "source_url": "https://our-wedding.link/design/coba/traditional-blu-sundanese",
+      "event_type": "wedding",
+      "tags": [
+        "adat",
+        "floral"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 393379124,
+      "remote_id": "64dcd9476113675a81feaefd",
+      "source_slug": "traditional-minang",
+      "name": "Traditional Minang",
+      "source_url": "https://our-wedding.link/design/coba/traditional-minang",
+      "event_type": "wedding",
+      "tags": [
+        "adat",
+        "elegan"
+      ]
+    }
+  ],
+  "installed_at": "2026-12-04",
+  "validation": {
+    "owner_templates": 20,
+    "browser_widths": [
+      390,
+      1440
+    ],
+    "editor_apply_edit_save": 20,
+    "preserved_original_catalog_rows": 192,
+    "preserved_invitation_tables": 12
+  }
+}

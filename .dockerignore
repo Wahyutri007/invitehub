@@ -1,0 +1,16 @@
+.git
+.env
+.env.*
+!.env.example
+vendor
+node_modules
+.claude
+.impeccable
+storage/**
+bootstrap/cache/*.php
+public/uploads/**
+!public/uploads/.htaccess
+!public/uploads/index.html
+tests
+**/__pycache__
+*.log

@@ -1,0 +1,6 @@
+.profile-slider { height: 100%; opacity: 1 !important; }
+.profile-slider .owl-stage, .profile-slider .owl-stage-outer { height: 100%; }
+.profile-slider .owl-item { height: 100%; opacity: 0; }
+.profile-slider .owl-item.active { opacity: 1; }
+.profile-slider .item { height: 100% !important; }
+.profile-slider .item img { object-fit: cover; height: 100%; width: 100%; }

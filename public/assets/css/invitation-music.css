@@ -1,0 +1,26 @@
+.uw-music [hidden]{display:none!important}
+.uw-music-current{display:grid;gap:14px;padding:18px;border:1px solid var(--uw-line,#e5dfe1);border-radius:12px;background:var(--uw-paper,#faf8f5);margin-bottom:24px}
+.uw-music-current strong,.uw-music-track strong{display:block;overflow-wrap:anywhere}
+.uw-music small{display:block;color:var(--uw-muted,#746973);font-size:12px;line-height:1.6}
+.uw-music audio{display:block;width:100%;max-width:100%;height:40px}
+.uw-music-tabs{display:flex;gap:6px;padding:5px;border:1px solid var(--uw-line,#e5dfe1);border-radius:12px;margin-bottom:22px;background:#f8f5f6}
+.uw-music-tabs button{flex:1;min-width:0;padding:11px 10px;border:0;border-radius:8px;background:transparent;color:var(--uw-muted,#746973);font:inherit;font-size:13px;cursor:pointer}
+.uw-music-tabs button[aria-selected=true]{background:#fff;color:var(--uw-plum,#513249);box-shadow:0 1px 5px #35202e12;font-weight:650}
+.uw-music button:focus-visible{outline:2px solid var(--uw-plum,#513249);outline-offset:3px}
+.uw-music-search{display:flex;align-items:end;gap:12px;margin-bottom:18px}
+.uw-music-search label,.uw-music-search:not(form){flex:1;min-width:0}
+.uw-music-list{display:grid;gap:12px}
+.uw-music-track{display:grid;gap:12px;min-width:0;padding:16px;border:1px solid var(--uw-line,#e5dfe1);border-radius:10px}
+.uw-music-track .uw-button{width:100%}
+.uw-music-empty{padding:24px 18px;border:1px dashed var(--uw-line,#e5dfe1);border-radius:12px;text-align:center;color:var(--uw-muted,#746973);line-height:1.8}
+.uw-music-empty p{margin:8px 0 0}
+.uw-music-note,.uw-music-status{font-size:13px;line-height:1.7;color:var(--uw-muted,#746973)}
+.uw-music-status:empty{display:none}
+.uw-music-status[data-error=true]{color:#a63640}
+.uw-music-preview{display:grid;gap:12px;padding:16px;margin:16px 0;border-radius:10px;background:#f6f1f4}
+.uw-music-pagination{display:flex;justify-content:space-between;gap:12px;margin-top:16px}
+.uw-music details{border-top:1px solid var(--uw-line,#e5dfe1);padding-top:14px}
+.uw-music summary{cursor:pointer;margin-bottom:12px;font-size:13px}
+.uw-music button:disabled{opacity:.55;cursor:wait}
+@media(min-width:620px){.uw-music-track{grid-template-columns:minmax(0,1fr) auto;align-items:center}.uw-music-track audio{grid-column:1/-1}.uw-music-track form{grid-column:2;grid-row:1}.uw-music-track [data-track-preview]{grid-column:1;grid-row:2;width:max-content}.uw-music-track [data-track-restriction]{grid-column:2}}
+@media(max-width:420px){.uw-music-tabs{gap:2px;padding:3px}.uw-music-tabs button{font-size:11px;padding:10px 5px}.uw-music-search{flex-wrap:wrap}.uw-music-search>label{flex-basis:100%}.uw-music-search>.uw-button{width:100%}}

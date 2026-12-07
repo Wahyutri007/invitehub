@@ -1,0 +1,53 @@
+.main-page { background-color: rgb(11, 11, 11); }
+.cover.main-page, .dl-cover { background-color: rgb(11, 11, 11); }
+.dl-cover__inner, .dl-cover__inner > div { background-color: transparent !important; }
+.vn-bw img { filter: grayscale(1) contrast(1.06); }
+.vn-scrim { position: relative; }
+.vn-scrim::after { content: ""; position: absolute; inset: 0px; pointer-events: none; z-index: 0; background: linear-gradient(rgba(11, 11, 11, 0.74) 0%, rgba(11, 11, 11, 0.16) 34%, rgba(11, 11, 11, 0.3) 60%, rgba(11, 11, 11, 0.88) 100%); }
+.vn-scrim > * { position: relative; z-index: 1; }
+.obtn-widget, .atc-link { font-family: "Courier Prime", monospace !important; font-size: 11px !important; letter-spacing: 0.28em !important; text-transform: uppercase !important; }
+.vn-cover { position: relative; }
+.vn-cover::after { content: ""; position: absolute; inset: 0px; pointer-events: none; z-index: 1; background: linear-gradient(rgba(11, 11, 11, 0.52) 0%, rgba(11, 11, 11, 0.08) 26%, rgba(11, 11, 11, 0.2) 58%, rgba(11, 11, 11, 0.88) 100%); }
+.vn-studio { position: relative; }
+.vn-studio { background-image: radial-gradient(118% 82% at 50% 30%, rgb(60, 60, 60) 0%, rgb(36, 36, 36) 46%, rgb(14, 14, 14) 100%); }
+.vn-veil { background-image: linear-gradient(rgba(11, 11, 11, 0) 0%, rgba(11, 11, 11, 0.62) 34%, rgba(11, 11, 11, 0.96) 100%); pointer-events: none; }
+.vn-huge, .vn-huge * { line-height: 0.82 !important; }
+.vn-huge { margin: 0px; }
+.vn-huge h2, .vn-huge p { font-feature-settings: "lnum"; font-weight: 400; margin: 0px; }
+.vn-cd .db-countdown { display: flex; justify-content: center; align-items: flex-start; gap: 0px; }
+.vn-cd .db-cd { min-width: 74px; display: flex; flex-direction: column; align-items: center; }
+.vn-cd .db-cd span { font-family: "Bodoni Moda", serif; font-size: 46px; line-height: 1; color: rgb(242, 239, 231); font-weight: 400; }
+.vn-cd .db-cd small { font-family: "Courier Prime", monospace; font-size: 9px; letter-spacing: 0.28em; text-transform: uppercase; color: rgb(154, 149, 142); margin-top: 8px; }
+.vn-cd b.db-sep { display: none; }
+.vn-rd .rd-item { border-top: 1px solid rgba(11, 11, 11, 0.16); padding: 18px 0px 20px; text-align: left; margin: 0px !important; }
+.vn-rd .rd-item:first-child { border-top: 0px; }
+.vn-rd .rd-title { letter-spacing: 0.3em; text-transform: uppercase; font-family: "Courier Prime", monospace !important; font-size: 10px !important; font-weight: 400 !important; color: rgb(110, 106, 100) !important; margin: 0px 0px 10px !important; }
+.vn-rd .rd-when { font-family: "Bodoni Moda", serif !important; font-size: 25px !important; line-height: 1.2 !important; color: rgb(11, 11, 11) !important; margin: 0px 0px 8px !important; }
+.vn-rd .rd-loc { font-size: 11px; line-height: 1.7; font-family: "Courier Prime", monospace !important; color: rgb(110, 106, 100) !important; }
+.vn-rd .rd-link { border-bottom: 1px solid rgba(11, 11, 11, 0.22); text-decoration: none !important; color: rgb(110, 106, 100) !important; }
+.vn-rd .rd-btn { font-size: 9px; letter-spacing: 0.3em; text-transform: uppercase; padding: 8px 20px; margin-top: 14px; font-family: "Courier Prime", monospace !important; color: rgb(11, 11, 11) !important; border-color: rgba(11, 11, 11, 0.45) !important; }
+.vn-grid img { filter: grayscale(1) contrast(1.06); }
+.vn-form input.form-control, .vn-form textarea.form-control, .vn-form select.form-control { background: transparent !important; border-width: 0px 0px 1px !important; border-style: none none solid !important; border-color: currentcolor currentcolor rgba(11, 11, 11, 0.28) !important; border-image: none !important; border-radius: 0px !important; color: rgb(11, 11, 11) !important; font-family: "Courier Prime", monospace !important; font-size: 12px !important; padding-left: 0px !important; padding-right: 0px !important; }
+.vn-form input.form-control::placeholder, .vn-form textarea.form-control::placeholder { color: rgb(110, 106, 100) !important; opacity: 1; }
+.vn-form label, .vn-form .form-group > label { letter-spacing: 0.26em; text-transform: uppercase; font-family: "Courier Prime", monospace !important; font-size: 9px !important; color: rgb(110, 106, 100) !important; }
+.vn-form .custom-control-label::before { border-color: rgb(110, 106, 100) !important; background: transparent !important; border-radius: 0px !important; }
+.vn-form .custom-control-input:checked ~ .custom-control-label::before { background: rgb(11, 11, 11) !important; border-color: rgb(11, 11, 11) !important; }
+.vn-form .btn, .vn-form button[type="submit"] { letter-spacing: 0.3em; text-transform: uppercase; font-family: "Courier Prime", monospace !important; font-size: 10px !important; border-radius: 999px !important; padding: 12px 26px !important; }
+.vn-form-dark input.form-control, .vn-form-dark textarea.form-control, .vn-form-dark select.form-control { background: transparent !important; border-width: 0px 0px 1px !important; border-style: none none solid !important; border-color: currentcolor currentcolor rgba(242, 239, 231, 0.3) !important; border-image: none !important; border-radius: 0px !important; color: rgb(242, 239, 231) !important; font-family: "Courier Prime", monospace !important; font-size: 12px !important; padding-left: 0px !important; padding-right: 0px !important; }
+.vn-form-dark input.form-control::placeholder, .vn-form-dark textarea.form-control::placeholder { color: rgb(154, 149, 142) !important; opacity: 1; }
+.vn-form-dark label, .vn-form-dark .form-group > label { letter-spacing: 0.26em; text-transform: uppercase; font-family: "Courier Prime", monospace !important; font-size: 9px !important; color: rgb(154, 149, 142) !important; }
+.vn-form-dark .btn, .vn-form-dark button[type="submit"] { letter-spacing: 0.3em; text-transform: uppercase; font-family: "Courier Prime", monospace !important; font-size: 10px !important; border-radius: 999px !important; padding: 12px 26px !important; }
+.vn-wish .wish_noimage_wrap .item-wish { border-bottom: 1px solid rgba(11, 11, 11, 0.14); padding: 14px 0px; }
+.vn-wish .item-wish .col-2, .vn-wish .item-wish .avatar-item { display: none !important; }
+.vn-wish .item-wish .col-10 { flex: 0 0 100% !important; max-width: 100% !important; padding-left: 0px !important; }
+.vn-wish .message-wish { text-align: left; background: none transparent !important; box-shadow: none !important; border: 0px !important; border-radius: 0px !important; padding: 0px !important; color: rgb(11, 11, 11) !important; font-family: "Courier Prime", monospace !important; font-size: 12px !important; line-height: 1.7 !important; }
+.vn-wish .message-wish.arrow-left::before, .vn-wish .message-wish.arrow-left::after { display: none !important; }
+.vn-wish .message-wish b { font-family: "Bodoni Moda", serif !important; font-weight: 400 !important; font-size: 15px !important; }
+@keyframes vn-drift { 
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+.vn-drift { animation: 9s ease-in-out 0s infinite normal none running vn-drift; }
+@media (prefers-reduced-motion: reduce) {
+  .vn-drift { animation: auto ease 0s 1 normal none running none; }
+}

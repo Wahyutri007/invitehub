@@ -1,0 +1,196 @@
+#welcome { position: relative; }
+#welcome .couple-first-name, .cover-and-name, #welcome .couple-second-name { display: inline-block; }
+@keyframes toRound {0% { transform: translate(0%, 0%); }
+100% { transform: translate(10%, 20%); }}
+.cover-and-name { font-size: 20px; margin: 20px 0px; }
+#welcome .wrapper .wrap-overlay.top { z-index: 99; margin-top: 8% !important; justify-content: center !important; }
+@keyframes blinksize {0% { transform: scaleX(1); }
+100% { transform: scaleX(0.8); }}
+@keyframes butterfly {0% { left: -5%; top: 10%; opacity: 0; }
+5% { opacity: 1; }
+40% { top: 30%; }
+100% { left: 45%; top: 8%; transform: translateX(50%); }}
+@keyframes pinkbutterfly {0% { right: -10%; top: 30%; opacity: 0; }
+5% { opacity: 1; }
+40% { right: 0px; top: 10%; }
+100% { right: 11%; top: 3%; }}
+@keyframes left {0% { transform: translateZ(80px) rotateY(-10deg); }
+100% { transform: translateZ(0px) rotateY(50deg); }}
+@keyframes right {0% { transform: translateZ(80px) rotateY(10deg); }
+100% { transform: translateZ(0px) rotateY(-50deg); }}
+@keyframes flutter {0% { margin-left: 0px; margin-top: 100%; }
+100% { margin-left: 100%; margin-top: 0px; }}
+@keyframes floatup {0% { top: 50%; }
+100% { top: -25%; }}
+@keyframes sideways {0% { left: -10%; z-index: 1; }
+50% { left: 0%; z-index: 1; }
+100% { left: -10%; z-index: 3; }}
+@keyframes change {0% { }
+100% { }}
+@keyframes slidetoLeft {0% { left: -20%; transform: scale(0.8) rotate(30deg); }
+100% { top: -15%; left: -40%; transform: scale(0.8) rotate(0deg); }}
+@keyframes slidetoRight {0% { transform: scale(0.8) rotate(-30deg); right: -20%; }
+100% { transform: scale(0.8) rotate(0deg); top: -15%; right: -40%; }}
+#welcome .wrapper .wrap-overlay.top { border-radius: 999px; padding: 1rem; margin: 0% 7%; width: 86% !important; height: 100% !important; }
+#button-open { text-transform: capitalize; border-radius: 5px !important; }
+.new_premCover-top { padding: 1rem 0px !important; width: 100% !important; margin-bottom: 20% !important; }
+.new_premCover-top #couple-name { margin-top: 1rem !important; margin-bottom: 0px !important; }
+#couple-name-wrap { font-family: "Cormorant Upright"; line-height: 1.1; }
+.new_premCover-top #wedding-of { font-size: 18px !important; margin-bottom: 20px !important; text-transform: uppercase !important; }
+#welcome .wrapper .text-wrapper .couple-name span { line-height: 1; }
+.new_premCover-top #date-text { display: none; }
+.new_premCover-top .text-wrapper { text-align: center !important; }
+#separator { position: relative; background-color: rgb(255, 251, 248); background-image: url(/assets/templates/ourwedding/batch-003/b017d670e939aed7b7a3e0ca.png); background-size: cover; min-height: 77vh; overflow: hidden; }
+#widget { width: 75%; margin: 0px 12.5%; padding: 0rem 0px; bottom: 17vh; position: absolute !important; }
+@keyframes zoomOutIn {0% { transform: scale(1.3); }
+100% { transform: scale(1); }}
+#widget .box-separator { width: 100%; padding-top: 150%; position: relative; background: transparent; border: 1px solid rgb(209, 76, 145); }
+.mobile #widget .separator-img, .style-mobile #widget .separator-img, .image-separator-background.mobile .item { position: absolute; top: 0%; left: 0%; right: 0px; width: 100% !important; height: 100% !important; }
+.style-mobile #widget .separator-img { height: 100% !important; }
+#quote { position: relative; min-height: 300px; padding: 8rem 0px 2rem !important; z-index: auto !important; }
+#quote .container { position: relative; }
+.quotes { padding: 1rem 0px; font-family: "Cormorant Upright"; width: 100%; color: rgb(94, 91, 85) !important; font-size: 16px !important; font-weight: 500 !important; line-height: 1.3 !important; font-style: normal !important; }
+.padding-balance { padding-left: 1rem !important; padding-right: 1rem !important; }
+#coupleProfile { background-size: cover; position: relative; padding: 2rem 0px 4rem !important; }
+.btn .b-icon.bi, .dropdown-item .b-icon.bi, .dropdown-toggle .b-icon.bi, .input-group-text .b-icon.bi, .nav-link .b-icon.bi { vertical-align: middle !important; }
+#coupleProfile .female { text-align: left !important; }
+.couple-wrapper .couple-img { padding: 0px !important; }
+.couple-wrapper .couple-img img { max-width: none; object-fit: cover; width: 100%; margin-top: 35px; padding-left: 2px; padding-right: 2px; border-radius: 100px 100px 0px 0px !important; }
+#galleries .galleriSection { position: relative; padding: 1rem 2rem; }
+#galleries #owl-slider .item { height: 230px; }
+#coupleProfile h1 { position: relative; z-index: 2; font-size: 36px; margin-bottom: 5rem; }
+#coupleProfile .couple-separator-and h1 { font-size: 8rem !important; font-family: "Cormorant Upright" !important; }
+#coupleProfile .male { text-align: unset !important; }
+#story { background-color: rgb(239, 230, 222); padding: 5rem 0px; min-height: 400px; position: relative; background-image: url(/assets/templates/ourwedding/batch-003/2acd286a827064d2fd5e1dce.png); background-size: cover; }
+.slider-story { min-height: 430px; }
+#story-slider { width: 80%; }
+#rsvp p { color: rgb(209, 76, 145); }
+.card-photo-wrapper { padding: 0px !important; }
+#coupleProfile h4 b { font-family: "Mea Culpa"; font-weight: normal !important; }
+#coupleProfile .container { }
+.box-female { margin-bottom: 0px; }
+#coupleProfile p { margin: 0px; }
+.female .text-center p:nth-child(1) { text-transform: uppercase; }
+#story h1 { color: rgb(209, 76, 145); font-size: 36px; }
+#story .container { padding: 1rem 0px; }
+#galleries { padding-top: 30px; position: relative; padding-bottom: 200px !important; }
+#galleries h1 { text-transform: capitalize; }
+#galleries .owl-carousel .owl-stage-outer { border-radius: 15px; }
+#galleries p { margin: 40px 0px 20px; float: left; width: 100%; }
+#galleries .quoteGalleries { width: 100%; position: relative; float: left; padding: 1.5rem 8%; }
+#galleries .quoteGalleries .container { padding-top: 1rem; width: 85%; margin: auto; }
+#galleries .quoteGalleries .container p { color: rgb(94, 91, 85); font-size: 16px; padding: 0px !important; }
+.video { padding: 1rem 2rem; }
+.fitVids-wrapper iframe { border-radius: 15px; }
+#galleries .quoteGalleries h1 { color: rgb(209, 76, 145); margin: 3rem auto 0px; padding-top: 0px; padding-right: 1rem; padding-left: 1rem; font-size: 36px; width: 80%; padding-bottom: 0px !important; }
+#countdown { position: relative; min-height: 400px; padding: 7rem 0px 20vh !important; }
+#countdown p { color: rgb(239, 230, 222); }
+#countdown p { width: 70%; margin-left: calc(30% - 1rem); }
+#countdown ul { justify-content: space-between; padding: 0px 1.5rem !important; }
+#countdown ul li span b, #countdown li#days span { font-weight: 500; font-family: "Cormorant Upright"; line-height: 1; color: rgb(94, 91, 85); margin-bottom: 5px; font-size: 22px !important; }
+#countdown li#days { font-size: 1em !important; display: inline-block !important; }
+#countdown li { width: 48%; background-color: rgb(239, 230, 222); border: 3px solid rgb(209, 76, 145); border-radius: 15px; margin-bottom: 10px; padding: 5px !important; }
+#countdown li::after { margin-top: 7px; }
+#countdown li span { font-size: 20px !important; }
+#countdown ul li b { font-family: "Cormorant Upright"; text-transform: capitalize; font-size: 14px; font-weight: 500; line-height: 1; color: rgb(94, 91, 85); display: block; }
+#countdown .tgl-acara { font-size: 18px; margin-bottom: 0px; color: rgb(94, 91, 85); width: 100% !important; margin-left: 0px !important; }
+#countdown h1 { font-size: 36px; width: 100%; color: rgb(209, 76, 145); text-align: center; position: relative; margin-top: 10%; margin-bottom: 0px !important; }
+.card-photo .card-photo-text .card-photo-text-container .wish-from { font-family: "Mea Culpa"; font-size: 30px; color: rgb(94, 91, 85) !important; }
+.card-photo .card-photo-text .card-photo-text-container .wish-message { font-family: "Cormorant Upright"; margin: 1rem auto; color: rgb(94, 91, 85) !important; width: 70% !important; }
+#story .card-photo .card-photo-text .card-photo-text-container, #story .card-photo { position: relative; padding: 0px; background: transparent !important; }
+.card-photo .card-photo-text { padding: 0px 30px !important; position: relative !important; }
+#story .card-photo .card-photo-img { height: 58%; }
+#countdown .countdown-section, #countdown.going_on .event-going-on { z-index: 3; padding: 1rem; width: 70%; margin: 0px auto; }
+.wrapBtn .btn { display: none; background-color: rgb(209, 76, 145); color: rgb(255, 251, 248); padding: 7px 15px; font-size: 12px; border-color: rgb(255, 251, 248); border-radius: 5px !important; }
+#list-rundown { padding: 3rem 0px 5rem; position: relative; }
+#list-rundown .container { width: 100%; margin: auto; padding: 0px; }
+#list-rundown .row { position: relative; margin: 0px; }
+#list-rundown .container { padding-bottom: 5vh; }
+#adressWrapper .adress { border-radius: 1rem; padding-bottom: 1rem; }
+#adressWrapper::before { content: "Maps"; font-size: 34px; font-family: "Cormorant Upright"; text-align: center; display: block; margin-bottom: 1rem; color: rgb(94, 91, 85); text-transform: uppercase; }
+.google-maps { border-radius: 25px; border: 1px solid rgb(209, 76, 145); margin-bottom: 0px; }
+.wedding_address { color: rgb(94, 91, 85) !important; font-size: 14px; }
+#maps { margin-bottom: 2rem; padding: 5px !important; }
+#adressWrapper { padding: 0rem 2.5rem 4rem; }
+#rsvp .will-join { color: rgb(94, 91, 85); font-size: 20px; border: 0px !important; }
+#rsvp .btn { background-color: rgba(255, 251, 248, 0.5); border-color: rgb(209, 76, 145); border-radius: 5px; font-size: 14px; letter-spacing: 1px; color: rgb(94, 91, 85); position: relative; z-index: 99; }
+#rsvp .btn b { font-weight: 400; font-family: "Cormorant Upright"; }
+#rsvp { padding: 0rem 1px 30vh; position: relative; z-index: 1; min-height: 300px; margin-bottom: 1rem !important; }
+#live .btn, #pay .btn, .filterIgWrap .btn { position: relative; z-index: 9; color: rgb(239, 230, 222) !important; border-radius: 5px !important; }
+#live h1, #pay h1, .filterIgWrap h1 { text-align: center !important; }
+#live > div { text-align: center !important; }
+#pay > div { text-align: center; }
+#rsvp .text-center { border-color: rgb(209, 76, 145); font-size: 14px; padding: 1rem; text-align: center; min-height: 200px; display: flex; flex-direction: column; justify-content: center; overflow: hidden; position: relative; }
+#rsvp .text-center::before { content: "RSVP"; font-size: 34px; font-family: "Cormorant Upright"; color: rgb(94, 91, 85); margin-bottom: 10px; display: block; }
+#bottom-rundown p { margin-top: 1rem; color: rgb(94, 91, 85); text-align: center; }
+#closing-word { text-align: center; padding: 0rem 3rem !important; margin-top: 5vh !important; }
+#bottom-rundown { margin-top: 0vh !important; background-color: rgb(255, 251, 248); }
+#also_inviting li { font-family: "Cormorant Upright"; text-align: center; margin-bottom: 5px !important; }
+#weddingDetail { padding-bottom: 0px !important; padding-top: 0px; }
+#live .container, #instagram-filter, #pay .cover { padding: 2rem; min-height: 250px; margin-bottom: 0rem; display: flex; flex-direction: column; justify-content: center; }
+#live { background-color: transparent; }
+#live .container p, #instagram-filter p, #pay .cover p { position: relative; z-index: 9; padding: 0px 10%; text-align: center !important; }
+#live, .filterIgWrap, #pay { padding-bottom: 2rem; }
+#pay { width: 100%; }
+#live .container h1, #instagram-filter h1, #pay .cover h1 { margin-bottom: 1rem; font-size: 26px; padding-bottom: 1rem; text-transform: uppercase; text-align: center !important; font-family: "Cormorant Upright" !important; color: rgb(94, 91, 85) !important; }
+.btn-lokasi { margin-top: 1rem; border-color: rgb(209, 76, 145) !important; color: rgb(255, 251, 248) !important; background-color: rgb(209, 76, 145) !important; }
+.btn-lokasi.rounded-pill { border-radius: 5px !important; }
+#pay, .filterIgWrap { float: left; }
+#wishes { padding: 5rem 0px 0rem; position: relative; overflow: visible; }
+@keyframes flying {0% { left: -20%; top: 10%; opacity: 0; }
+5% { opacity: 1; }
+40% { top: 30%; }
+100% { left: 120%; top: 0%; }}
+#wishes .cover { background-color: transparent; position: relative; z-index: 1; }
+.moment-list { padding: 0px !important; }
+.wish_noimage_wrap.bubble-chat { padding: 3rem 1rem; position: relative; z-index: 1; border-radius: 15px; background: inherit !important; }
+.wish_noimage_wrap { margin: 0px !important; }
+#wishes .cover .cover { border: 0px !important; background-color: transparent !important; width: 100% !important; margin: 0px !important; }
+#wishes .avatar-item { font-family: lovelace; color: rgb(94, 91, 85); border-right: 1px solid rgb(94, 91, 85); border-radius: 0px; background-color: transparent !important; }
+#wishes .message-wish { background-color: transparent !important; box-shadow: none; }
+#wishes .message-wish p b { color: rgb(94, 91, 85) !important; text-transform: uppercase; }
+#wishes .message-wish p { color: rgb(94, 91, 85) !important; }
+.message-wish .arrow-left { display: none; }
+#section-bottom { overflow: visible !important; }
+.wish_noimage_wrap .item-wish .col-2, wish_noimage_wrap .item-wish .col { align-self: center; }
+.wishes input, .wishes textarea, .wishes .custom-file { border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important; background-color: rgba(209, 76, 145, 0.5) !important; color: rgb(239, 230, 222) !important; }
+.wishes input::placeholder, .wishes textarea::placeholder, .wishes .custom-file-label { color: rgb(255, 251, 248) !important; }
+.wishes .btn { color: rgb(209, 76, 145) !important; background-color: rgba(239, 230, 222, 0.8) !important; border-radius: 5px !important; }
+.wishes { position: relative; padding: 1rem !important; }
+.wishes p { color: rgb(94, 91, 85); }
+#wishes .cover .cover { padding: 1rem 0px !important; }
+.couple-separator-and h1 { margin: 2rem 0px; }
+#footer { background-color: rgb(239, 230, 222); padding: 4rem 1rem 2rem !important; }
+#wishes h1 { margin-top: 2rem; text-transform: capitalize; color: rgb(209, 76, 145); font-size: 36px; }
+.item-rundown { min-height: 320px; display: flex; flex-direction: column; justify-content: center; padding: 1rem 1.5rem 1.5rem !important; margin-bottom: 10px !important; }
+.item-rundown .schedule_adress, .item-rundown .schedule_address { padding: 0px 4rem !important; }
+.schedule_location { position: relative; z-index: 99; }
+.item-rundown h1 { width: fit-content; margin-right: auto; margin-left: auto; margin-bottom: 1rem !important; font-size: 30px !important; }
+.item-rundown .akad_date, .item-rundown .resepsi_date, .item-rundown .schedule_date { font-size: 15px; text-transform: uppercase; padding: 0px 10px; font-weight: bold; }
+.item-rundown .akad_address, .item-rundown .resepsi_address, .item-rundown .schedule_address { padding: 0px 10px; font-size: 14px; }
+.item-rundown .btn { position: relative; z-index: 9; border-radius: 5px !important; }
+.instagram-profil { text-transform: uppercase; }
+#button-open { z-index: 999999; }
+@-webkit-keyframes toLeft {0% { transform: rotate(5deg); }
+100% { transform: rotate(0deg); }}
+@keyframes toLeft {0% { transform: rotate(0deg); }
+100% { transform: rotate(5deg); }}
+@-webkit-keyframes upDown {0% { transform: rotate(0deg); }
+100% { transform: rotate(-5deg); }}
+@keyframes upDown {0% { transform: rotate(0deg); }
+100% { transform: rotate(-5deg); }}
+@keyframes quoteOrn1 {0% { transform: rotate(3deg); }
+100% { transform: rotate(-3deg); }}
+@keyframes coverOrn {0% { transform: rotate(3deg) scaleX(-1); }
+100% { transform: rotate(-3deg) scaleX(-1); }}
+@keyframes countdownAnim {0% { transform: rotate(-144deg); }
+100% { transform: rotate(-137deg); }}
+@keyframes miniFlowerAnimation {0% { transform: rotateZ(-5deg); }
+100% { transform: rotateZ(5deg); }}
+@keyframes quoteOrnDown {0% { transform: scaleY(-1) rotate(-36deg); }
+100% { transform: scaleY(-1) rotate(-26deg); }}
+@media only screen and (min-width: 1024px) {.layout-cover:not(.mobile) #quote .container { min-height: 500px; display: flex; }}
+#widget .box-separator { border-top-left-radius: 999px; border-top-right-radius: 999px; overflow: hidden; }
+@media screen and (min-width: 450px) and (max-width: 550px) {#countdown { min-height: 560px; }
+#galleries { padding-bottom: 200px !important; }
+#live .container, #instagram-filter, #pay .cover { min-height: 300px; }}

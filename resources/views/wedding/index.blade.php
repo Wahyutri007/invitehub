@@ -1,5 +1,24 @@
 <?php
+$sourceDocument = \App\Support\SourceTemplatePreview::fromBlocks($blocks);
+$mediaContext = $sourceDocument ? \App\Support\InvitationThemeMedia::forDocument($sourceDocument) : [];
+if ($mediaContext !== []) $mediaContext['preview'] = false;
+foreach (['cover_photo','bride_photo','groom_photo','social_image'] as $field) $wedding[$field] = \App\Support\InvitationDocumentAssets::rebase((string)($wedding[$field] ?? ''));
+foreach ($gallery as &$image) $image['image_url'] = \App\Support\InvitationDocumentAssets::rebase((string)($image['image_url'] ?? ''));
+unset($image);
+$wedding = \App\Support\InvitationIllustrations::wedding($wedding, $mediaContext);
+$cover = $wedding['cover_photo'];
+$socialMeta['image'] = safe_public_url((string) ($wedding['social_image'] ?? ''), true) ?: $wedding['cover_photo'];
+$gallery = \App\Support\InvitationIllustrations::media($gallery, $wedding['invitation_type'] ?? 'wedding', $mediaContext);
+$blocks = \App\Support\InvitationIllustrations::blocks($blocks, $wedding['invitation_type'] ?? 'wedding', $mediaContext);
+if ($sourceDocument) {
+    $sourceDocument = \App\Support\SourceTemplatePreview::compose($sourceDocument, $blocks, $isBuilder);
+    $sourceDocument = \App\Support\SourceTemplatePreview::personalize($sourceDocument, compact('wedding','guest','events','gallery','gifts','comments','runtimeCaps','isPreview','blocks') + ['guestRsvp' => $guestRsvp ?? null]);
+    $sourceDocument = \App\Support\InvitationSectionComposer::apply($sourceDocument, $blocks, compact('wedding','guest','events','gallery','gifts','comments','runtimeCaps','isPreview','blocks') + ['guestRsvp' => $guestRsvp ?? null]);
+    echo view('public.source-template-preview', compact('sourceDocument','isBuilder','isPreview') + ['socialMeta' => $socialMeta ?? null])->render();
+    return;
+}
 public_header((string)$socialMeta['og_title'], $socialMeta);
+echo view('shared.invitation-visual-assets')->render();
 $experienceStyle = [];
 foreach ($blocks as $experienceBlock) { if (($experienceBlock['block_type'] ?? '') === 'cover') { $experienceStyle = (array)($experienceBlock['style'] ?? []); break; } }
 $experienceJson = json_encode(normalize_builder_experience($experienceStyle), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
@@ -40,19 +59,45 @@ $eventClass = preg_replace('/[^a-z0-9_-]/', '', strtolower(normalize_invitation_
       $elementLayoutJson = json_encode(normalize_builder_elements($style['elements'] ?? []), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
       $frameJson = json_encode(normalize_builder_frame($style['frame'] ?? []), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
       $openingJson = json_encode(normalize_builder_opening($style['opening'] ?? []), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
-      $cinematicJson = json_encode(normalize_builder_section_motion($style), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
-      $commonAttrs = ' data-block-uid="' . e($uid) . '" data-block-type="' . e($type) . '" data-section-key="' . e($type) . '" data-decoration-json="' . e($decorationJson) . '" data-element-layout-json="' . e($elementLayoutJson) . '" data-frame-json="' . e($frameJson) . '" data-opening-json="' . e($openingJson) . '" data-cinematic-json="' . e($cinematicJson) . '"' . $hidden;
+      $cinematicJson = json_encode(array_merge(
+          normalize_builder_section_motion($style),
+          normalize_builder_slide_transition($style)
+      ), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+      $regionalAttrs = ' data-regional-scene="' . e($style['regionalScene'] ?? '') . '" data-regional-motion="' . e($style['regionalMotion'] ?? 'cinematic') . '"';
+      $commonAttrs = $regionalAttrs . ' data-block-uid="' . e($uid) . '" data-block-type="' . e($type) . '" data-section-key="' . e($type) . '" data-decoration-json="' . e($decorationJson) . '" data-element-layout-json="' . e($elementLayoutJson) . '" data-frame-json="' . e($frameJson) . '" data-opening-json="' . e($openingJson) . '" data-cinematic-json="' . e($cinematicJson) . '"' . $hidden;
+      $commonAttrs .= \App\Support\InvitationSectionComposer::attributes($block);
+      if (!empty($style['importedSource'])) $commonAttrs .= ' data-imported-source="'.e($style['importedSource']).'"';
       $commonStyle = $baseStyle !== '' ? ' style="' . e($baseStyle) . '"' : '';
       $title = trim((string)($content['title'] ?? $definition['title'])) ?: $definition['title'];
       $subtitle = trim((string)($content['subtitle'] ?? ''));
       $body = trim((string)($content['body'] ?? ''));
     ?>
 
+    <?php if (!empty($style['sectionPreset'])): ?>
+      <?php
+        try { $sectionCatalog ??= \App\Support\InvitationSectionCatalog::load(); $sectionPreset = $sectionCatalog->resolve($style['sectionPreset']); }
+        catch (\Illuminate\Validation\ValidationException) { $sectionPreset = null; }
+      ?>
+      <?php if ($sectionPreset): ?>
+      <section<?= $type === 'cover' ? '' : $inviteContentId($firstContent, $visible) ?> class="wedding-block invitation-section-slot block-type-<?= e($type) ?>"<?= $commonAttrs ?>>
+        <?= \App\Support\InvitationSectionComposer::embed($sectionPreset, $block, compact('wedding','guest','events','gallery','gifts','comments','runtimeCaps','isPreview')) ?>
+      </section>
+      <?php continue; endif; ?>
+    <?php endif; ?>
+
+    <?php if (!empty($style['sourceComposition']) && in_array($type, ['cover', 'intro', 'couple', 'footer'], true)): ?>
+      <section<?= $type === 'cover' ? '' : $inviteContentId($firstContent, $visible) ?> class="wedding-block ii-section block-type-<?= e($type) ?> <?= $type === 'cover' ? 'invite-cover' : 'invite-section' ?>"<?= $commonAttrs ?><?= $commonStyle ?>>
+        <?= view('shared.imported-composition', compact('style', 'type', 'content', 'subtitle', 'body', 'invitationProfile', 'isBuilder') + ['iiCover' => $cover, 'iiInvitation' => $wedding, 'iiDate' => $mainDate, 'iiGuestName' => $guest['guest_name'] ?? 'Bapak/Ibu/Saudara/i', 'iiInteractive' => !$isBuilder && !$isEmbed])->render() ?>
+      </section>
+      <?php continue; ?>
+    <?php endif; ?>
+
     <?php if ($type === 'cover'): ?>
       <?php
         $coverStyle = $baseStyle;
         $coverMedia = normalize_builder_cover_media($style);
-        $coverPhoto = safe_public_url((string)($style['backgroundImage'] ?? ''), true) ?: $cover;
+        $coverPhoto = safe_public_url((string)($style['backgroundImage'] ?? ''), true)
+            ?: (($style['backgroundFallback'] ?? '') === 'none' ? '' : $cover);
         $coverSafe = str_replace(["'", '"', ')', '('], '', $coverPhoto);
         if (stripos($coverStyle, 'background-image:') === false) {
             $coverStyle .= ($coverStyle ? ';' : '') . "background-image:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.72)),url('{$coverSafe}');background-size:cover;background-position:{$coverMedia['backgroundPositionX']}% {$coverMedia['backgroundPositionY']}%";
@@ -63,6 +108,7 @@ $eventClass = preg_replace('/[^a-z0-9_-]/', '', strtolower(normalize_invitation_
         <div class="invite-cover-photo" aria-hidden="true"><i style="<?= e($coverPhotoStyle) ?>"></i></div>
         <div class="invite-cover-content">
           <p data-section-title<?= $builderEditableAttr($isBuilder, 'title') ?>><?= e($title) ?></p>
+          <?php if (!empty($style['mediaItems'])): ?><?= builder_media_stage_html($style, [], $isBuilder) ?><?php endif; ?>
           <?php if ($subtitle): ?><small class="block-subtitle"<?= $builderEditableAttr($isBuilder, 'subtitle') ?>><?= e($subtitle) ?></small><?php endif; ?>
           <h1 data-inline-field="headline"><?= e($invitationProfile['display_names']) ?></h1>
           <span data-inline-field="date"><?= e(date('d F Y', strtotime($mainDate))) ?></span>
@@ -181,7 +227,7 @@ $eventClass = preg_replace('/[^a-z0-9_-]/', '', strtolower(normalize_invitation_
         <p class="eyebrow"><?= e($definition['label'] ?? 'Galeri') ?></p>
         <h2 data-section-title<?= $builderEditableAttr($isBuilder, 'title') ?>><?= e($title) ?></h2>
         <?php if ($subtitle): ?><p class="block-subtitle"<?= $builderEditableAttr($isBuilder, 'subtitle') ?>><?= e($subtitle) ?></p><?php endif; ?>
-        <?= builder_media_stage_html($style, $type === 'gallery' ? $gallery : [], $isBuilder) ?>
+        <?= $isBuilder ? builder_media_stage_html($style, $type === 'gallery' ? $gallery : [], true) : \App\Support\InvitationSections::gallery(($style['mediaItems'] ?? []) ?: ($type === 'gallery' ? $gallery : []), $wedding['invitation_type'] ?? 'wedding', false, $mediaContext) ?>
       </section>
     <?php endif; ?>
 
@@ -190,9 +236,7 @@ $eventClass = preg_replace('/[^a-z0-9_-]/', '', strtolower(normalize_invitation_
         <p class="eyebrow">Cerita</p>
         <h2 data-section-title<?= $builderEditableAttr($isBuilder, 'title') ?>><?= e($title) ?></h2>
         <?php if ($subtitle): ?><p class="block-subtitle"<?= $builderEditableAttr($isBuilder, 'subtitle') ?>><?= e($subtitle) ?></p><?php endif; ?>
-        <div class="story-timeline">
-          <?php foreach ($blockStoryItems($body) as $story): ?><article><span></span><div><h3><?= e($story['title']) ?></h3><p><?= e($story['description']) ?></p></div></article><?php endforeach; ?>
-        </div>
+        <?= \App\Support\InvitationSections::story($body, $wedding['invitation_type'] ?? 'wedding', $mediaContext) ?>
       </section>
     <?php endif; ?>
 

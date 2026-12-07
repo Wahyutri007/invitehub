@@ -1,0 +1,2 @@
+body.km-body, html.km-html { margin: 0px; background: rgb(0, 0, 0); color: rgb(255, 255, 255); overscroll-behavior-y: none; -webkit-tap-highlight-color: transparent; }
+.km-layout { min-height: 100dvh; background: rgb(0, 0, 0); }

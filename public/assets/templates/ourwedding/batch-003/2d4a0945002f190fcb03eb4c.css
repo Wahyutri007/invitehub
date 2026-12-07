@@ -1,0 +1,53 @@
+
+     
+    #bottom-bar .wrapper {
+      background-color: rgba(243,238,226,1) !important;
+    }
+    #quote, #live, #coupleProfile, #galleries, #weddingDetail, #story, #wishes, #footer, .premium #hours, .premium #minutes, .premium #seconds, .premium #days, .premium #rsvp, .btn-premium{
+      background-color: #f3eee2;
+    }
+    .content-layout p, #also_inviting li {
+      color: #6d4c26;
+    }
+    .content-layout h4, .content-layout h3, .content-layout h1, .btn-premium {
+      color: #724108;
+    }
+    .content-layout .alert {
+      border-color: #724108;
+      background-color: rgba(114,65,8,0.1);
+      color: #724108;
+    }
+    .content-layout .btn.btn-outline-primary {
+      border-color: #724108;
+      color: #724108;
+    }
+    .content-layout .btn.btn-primary:not(.btn-calendar) {
+      background-color: rgba(114,65,8,1);
+      border-color: rgba(114,65,8,1);
+      color: rgba(243,238,226,1);
+    }
+    .content-layout .custom-file-label, .content-layout .form-control,.content-layout .form-control::placeholder {
+      color: rgba(109,76,38,0.5);
+    }
+    #wishes .text-container {
+      color: rgba(114,65,8,1);
+      background-color: rgba(243,238,226,1) !important;
+    }
+    .content-layout .music-control {
+      background-color: #724108;
+      color: #f3eee2;
+    }
+    #countdown ul li{
+      color: rgba(109,76,38,1)
+    }
+    #countdown ul li span{
+      color: rgba(114,65,8,1)
+    }
+    #bottom-bar .wrapper ul li a {
+      color: rgba(114,65,8,1) !important;
+    }
+    #bottom-bar .wrapper ul li a.active {
+      color: rgba(243,238,226,1) !important;
+      background-color: rgba(114,65,8,1) !important;
+    }
+    

@@ -1,0 +1,120 @@
+.aa-borang * { font-family: var(--rsvp-btn-font, inherit) !important; }
+.aa-ucapan * { font-family: var(--wish-btn-font, inherit) !important; }
+.aa-hadiah * { font-family: var(--gift-btn-font, inherit) !important; }
+.aa-borang, .aa-ucapan, .aa-hadiah, .aa-kalender, .aa-hitung { align-self: stretch !important; font-size: 13px; }
+.aa-borang input, .aa-borang select, .aa-borang textarea, .aa-hadiah input, .aa-hadiah select, .aa-hadiah textarea { background: transparent !important; border-width: 0px 0px 1px !important; border-style: none none solid !important; border-color: currentcolor !important; border-image: none !important; border-radius: 0px !important; color: inherit !important; font-size: 13px !important; }
+.aa-borang input::placeholder, .aa-borang textarea::placeholder, .aa-hadiah input::placeholder, .aa-hadiah textarea::placeholder { color: inherit !important; opacity: 0.6; }
+.aa-borang label, .aa-borang p, .aa-hadiah p, .aa-hadiah label { color: inherit !important; }
+.aa-ucapan input, .aa-ucapan textarea { background: rgba(255, 255, 255, 0.55) !important; border: 1px solid rgba(0, 0, 0, 0.12) !important; border-radius: 2px !important; color: inherit !important; font-size: 13px !important; }
+.aa-borang button, .aa-ucapan button, .aa-hadiah button { font-weight: 600 !important; font-size: 11px !important; letter-spacing: 0.16em !important; text-transform: uppercase !important; border-radius: 0px !important; }
+.aa-hadiah .gw__btn { color: rgba(255, 255, 255, 0.96) !important; }
+.aa-borang .custom-control-label::before { border-color: currentcolor !important; background-color: transparent !important; box-shadow: none !important; }
+.aa-borang .custom-control-input:checked ~ .custom-control-label::before { background-color: currentcolor !important; }
+.aa-ucapan b { font-weight: 700; font-size: 14px; letter-spacing: 0.03em; color: inherit; }
+.aa-ucapan .message-wish { border-radius: 3px !important; box-shadow: none !important; }
+.aa-kalender .db-cal__title { font-size: 13px; letter-spacing: 0.3em; }
+.aa-tombol .btn-widget { height: 40px; align-items: center; justify-content: center; width: 100%; white-space: nowrap; box-sizing: border-box; font-weight: 600 !important; letter-spacing: 0.18em !important; padding: 0px 24px !important; display: inline-flex !important; }
+.aa-tombol-garis .btn-widget { border: 1px solid !important; background: transparent !important; }
+.aa-tombol .btn-widget:active, .aa-tombol-buka .obtn-widget:active { transform: scale(0.98); }
+.aa-hias:not(.is-editor) { pointer-events: none; }
+.aa-jeda { opacity: 0; }
+.aa-seksi, .aa-seksi > .wb-children { overflow: clip visible !important; }
+.aa-kertas { mix-blend-mode: overlay; opacity: 0.8; pointer-events: none; mask: linear-gradient(black calc(100% - 90px), transparent); }
+.aa-hias-gb:not(.is-editor), .aa-hias:not(.is-editor) { pointer-events: none; }
+.aa-vinyet { background: radial-gradient(120% 80% at 50% 45%, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, 0.38) 100%); }
+.aa-sobek { mask: url("/assets/templates/ourwedding/f0fc70a4ae05ce6aaf0c7056.png") 0px 0px / 390px 100% repeat-x; pointer-events: none; }
+.aa-sobek-serat { mask-position: 37px 0px; background: rgba(255, 255, 255, 0.78) !important; }
+.aa-sobek-atas { mask: url("/assets/templates/ourwedding/6fd28e2b08c932276d8c1d09.png") 0px 0px / 390px 120px repeat-x; filter: drop-shadow(rgba(0, 0, 0, 0.25) 0px -2px 3px); }
+.aa-cetak .image-block, .aa-polaroid .image-block, .aa-slide .image-block, .aa-booth .image-block { filter: drop-shadow(rgba(0, 0, 0, 0.32) 0px 10px 10px) drop-shadow(rgba(0, 0, 0, 0.22) 0px 1px 2px); }
+.aa-cetak img { border: 7px solid rgb(252, 249, 242); box-sizing: border-box; background: rgb(252, 249, 242); filter: sepia(0.12) contrast(1.02); }
+.aa-polaroid img { border-width: 11px 11px 50px; border-style: solid; border-color: rgb(252, 249, 242); border-image: none; box-sizing: border-box; background: rgb(252, 249, 242); filter: sepia(0.1); }
+.aa-sudut .image-block::after { content: ""; position: absolute; inset: -1px; pointer-events: none; opacity: 0.94; background: linear-gradient(135deg, currentcolor 0px, currentcolor calc(50% - 1.5px), rgba(255, 255, 255, 0.42) calc(50% - 1.5px), rgba(255, 255, 255, 0.42) 50%, transparent 51%) left top / 26px 26px no-repeat, linear-gradient(225deg, currentcolor 0px, currentcolor calc(50% - 1.5px), rgba(255, 255, 255, 0.42) calc(50% - 1.5px), rgba(255, 255, 255, 0.42) 50%, transparent 51%) right top / 26px 26px no-repeat, linear-gradient(45deg, currentcolor 0px, currentcolor calc(50% - 1.5px), rgba(255, 255, 255, 0.42) calc(50% - 1.5px), rgba(255, 255, 255, 0.42) 50%, transparent 51%) left bottom / 26px 26px no-repeat, linear-gradient(315deg, currentcolor 0px, currentcolor calc(50% - 1.5px), rgba(255, 255, 255, 0.42) calc(50% - 1.5px), rgba(255, 255, 255, 0.42) 50%, transparent 51%) right bottom / 26px 26px no-repeat; }
+.aa-strip-kertas { filter: drop-shadow(rgba(0, 0, 0, 0.5) 0px 12px 12px) drop-shadow(rgba(0, 0, 0, 0.3) 0px 1px 2px); }
+.aa-booth img { filter: grayscale(1) sepia(0.14) contrast(1.06) brightness(1.03); }
+.aa-booth .image-block { filter: none; }
+.aa-booth.animate__animated { animation-name: aa-kilat; animation-duration: 0.9s; }
+@keyframes aa-kilat { 
+  0% { opacity: 0; filter: brightness(3.2); }
+  14% { opacity: 1; filter: brightness(2.6); }
+  100% { opacity: 1; filter: brightness(1); }
+}
+.aa-slide img { border: 15px solid rgb(250, 247, 240); border-radius: 7px; box-sizing: border-box; background: rgb(250, 247, 240); outline: rgba(0, 0, 0, 0.08) solid 1px; outline-offset: -15px; }
+.aa-cerita-item { min-height: 192px; }
+.aa-cerita-item .aa-cerita-teks { margin-left: 188px !important; margin-right: 26px !important; }
+.aa-cerita-item:nth-child(2n) .aa-cerita-teks { margin-left: 26px !important; margin-right: 188px !important; }
+.aa-cerita-item:nth-child(2n) .aa-cerita-teks, .aa-cerita-item:nth-child(2n) .aa-cerita-teks * { text-align: right !important; }
+.aa-cerita-item:nth-child(2n) .aa-cerita-gbr { left: auto !important; right: 28px !important; }
+.aa-cerita-item:nth-child(2n+1) .aa-cerita-gbr img { transform: rotate(-3deg); }
+.aa-cerita-item:nth-child(2n) .aa-cerita-gbr img { transform: rotate(3deg); }
+.aa-film { filter: drop-shadow(rgba(0, 0, 0, 0.5) 0px 10px 12px); }
+.aa-film-lubang { mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='10'%3E%3Crect x='5' y='0' width='12' height='10' rx='2.5' fill='black'/%3E%3C/svg%3E") 0px 0px / 22px 100% repeat-x; }
+.aa-film-bingkai { border-radius: 3px; }
+.aa-hitung .db-sep { display: none !important; }
+.aa-hitung .db-countdown { gap: 10px !important; }
+.aa-hitung .db-cd { min-width: 0px !important; }
+.aa-hitung .db-cd span { display: block; min-width: 64px; padding: 13px 6px 11px; border-radius: 6px; text-align: center; background: linear-gradient(rgba(0, 0, 0, 0.26) 0px, rgba(0, 0, 0, 0.26) 49.4%, rgba(0, 0, 0, 0.55) 49.4%, rgba(0, 0, 0, 0.55) 50.6%, rgba(0, 0, 0, 0.36) 50.6%, rgba(0, 0, 0, 0.36) 100%); box-shadow: rgba(0, 0, 0, 0.7) 0px 8px 12px -8px, rgba(255, 255, 255, 0.07) 0px 1px 0px inset; font-size: 34px !important; font-weight: 600 !important; }
+.aa-hitung .db-cd small { margin-top: 9px; letter-spacing: 0.22em; text-transform: uppercase; opacity: 0.8; white-space: nowrap; font-size: 9px !important; }
+.aa-simpan .atc-btn { align-items: center; justify-content: center; width: 100%; height: 44px; text-transform: uppercase; display: flex !important; border: 1.5px solid !important; border-radius: 0px !important; background: transparent !important; font-weight: 700 !important; font-size: 11px !important; letter-spacing: 0.2em !important; box-shadow: none !important; }
+.aa-rd-wrap { counter-reset: aa-tiket 0; }
+.aa-rd-item { display: flex; justify-content: center; }
+.aa-tiket { position: relative; counter-increment: aa-tiket 1; outline: currentcolor dashed 1.5px; outline-offset: -8px; mask: radial-gradient(circle at 58px 0px, transparent 10px, black 10.5px) center top / 100% 51% no-repeat, radial-gradient(circle at 58px 100%, transparent 10px, black 10.5px) center bottom / 100% 51% no-repeat; filter: drop-shadow(rgba(0, 0, 0, 0.18) 0px 10px 10px); }
+.aa-tiket::before { content: ""; position: absolute; left: 57px; top: 12px; bottom: 12px; border-left: 2px dashed; opacity: 0.6; pointer-events: none; }
+.aa-tiket::after { content: "No. " counter(aa-tiket, decimal-leading-zero); position: absolute; left: 0px; top: 0px; bottom: 0px; width: 58px; display: flex; align-items: center; justify-content: center; writing-mode: vertical-rl; transform: rotate(180deg); font-family: monospace; font-size: 12px; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; opacity: 0.9; pointer-events: none; }
+.aa-rd-item:nth-child(2n+1) .aa-tiket { transform: rotate(-1deg); }
+.aa-rd-item:nth-child(2n) .aa-tiket { transform: rotate(1deg); }
+.aa-tombol-peta .btn-widget { border: 1.5px solid !important; background: transparent !important; border-radius: 0px !important; height: 34px !important; font-size: 10px !important; padding: 0px 14px !important; }
+.aa-tombol-garis-kotak .btn-widget { height: 46px; border: 1.5px solid !important; background: transparent !important; border-radius: 0px !important; }
+.aa-tombol-buka .obtn-widget { outline: currentcolor dashed 1.5px; outline-offset: -7px; filter: drop-shadow(rgba(0, 0, 0, 0.45) 0px 10px 10px); mask: radial-gradient(circle at 0px 50%, transparent 8px, black 8.5px) left center / 51% 100% no-repeat, radial-gradient(circle at 100% 50%, transparent 8px, black 8.5px) right center / 51% 100% no-repeat; border-radius: 0px !important; font-weight: 700 !important; font-size: 11px !important; letter-spacing: 0.24em !important; text-transform: uppercase !important; padding: 15px 38px !important; }
+.aa-tamu .gn-name { display: block; line-height: 1.15; }
+.aa-strip .gb-grid { grid-template-rows: repeat(4, auto); grid-auto-flow: column; column-gap: 34px; justify-content: center; grid-template-columns: 136px 136px !important; }
+.aa-strip .gb-gimg { height: 128px; box-sizing: border-box; object-fit: cover; border-style: solid; border-color: rgb(252, 249, 242); border-image: none; border-width: 3px 10px; background: rgb(252, 249, 242); filter: sepia(0.1); aspect-ratio: auto !important; border-radius: 0px !important; }
+.aa-strip .gb-gimg:nth-child(4n+1) { height: 135px; border-top-width: 10px; }
+.aa-strip .gb-gimg:nth-child(4n) { height: 160px; border-bottom-width: 35px; }
+.aa-strip .gb-gimg:nth-child(n+5) { transform: translateY(40px); }
+.aa-strip .gb-gimg:nth-child(n+9) { display: none !important; }
+.aa-strip .gb-grid { filter: drop-shadow(rgba(0, 0, 0, 0.45) 0px 14px 14px); }
+.aa-galeri-sisa .gb-gimg:nth-child(-n+8) { display: none !important; }
+.aa-galeri-sisa img { border-width: 5px 5px 16px; border-style: solid; border-color: rgb(252, 249, 242); border-image: none; box-shadow: rgba(0, 0, 0, 0.6) 0px 8px 14px -10px; box-sizing: border-box; }
+.aa-amp-punggung { mask: url("/assets/templates/ourwedding/d2c63a0416f578c564ad9f14.png") center center / 100% 100% no-repeat; }
+.aa-amp-punggung { isolation: isolate; }
+.aa-amp-punggung::before { content: ""; position: absolute; inset: 0px; background: url("/assets/templates/ourwedding/98bac683e1fb9fadab5bb146.jpg") center center / 100% 100% no-repeat; mix-blend-mode: hard-light; opacity: 0.9; pointer-events: none; }
+.aa-amp-lapis { mask: url("/assets/templates/ourwedding/5e908db74eda92db5e41c0b1.png") center center / 100% 100% no-repeat; }
+.aa-amp-lapis { isolation: isolate; }
+.aa-amp-lapis::before { content: ""; position: absolute; inset: 0px; background: url("/assets/templates/ourwedding/4f8576112613106fc527bf4f.jpg") center center / 100% 100% no-repeat; mix-blend-mode: hard-light; opacity: 0.92; pointer-events: none; }
+.aa-amp-saku { mask: url("/assets/templates/ourwedding/17e8d5e5222a093a076189d7.png") center center / 100% 100% no-repeat; }
+.aa-amp-saku { isolation: isolate; }
+.aa-amp-saku::before { content: ""; position: absolute; inset: 0px; background: url("/assets/templates/ourwedding/11a724e8f7d43becb60bc8bc.jpg") center center / 100% 100% no-repeat; mix-blend-mode: hard-light; opacity: 0.9; pointer-events: none; }
+.aa-segel { mask: url("/assets/templates/ourwedding/fd87da3a814f02e08e75570e.png") center center / 100% 100% no-repeat; }
+.aa-segel { isolation: isolate; }
+.aa-segel::before { content: ""; position: absolute; inset: 0px; background: url("/assets/templates/ourwedding/f2eb5ceb92d1e6f19033620e.jpg") center center / 100% 100% no-repeat; mix-blend-mode: hard-light; opacity: 1; pointer-events: none; }
+.aa-amp-bayang { mask: url("/assets/templates/ourwedding/e181950aa3c0a9056b206213.png") center center / 100% 100% no-repeat; pointer-events: none; background: rgba(0, 0, 0, 0.55) !important; }
+.aa-amp-saku-bayang { mask: url("/assets/templates/ourwedding/56fd13e2300378bebe207cf7.png") center center / 100% 100% no-repeat; pointer-events: none; background: rgba(0, 0, 0, 0.3) !important; }
+.aa-segel-bayang { mask: url("/assets/templates/ourwedding/1c26d89067532f854605d141.png") center center / 100% 100% no-repeat; pointer-events: none; background: rgba(0, 0, 0, 0.6) !important; }
+.aa-naik.animate__animated { animation-name: aa-naik; animation-duration: 1.2s; animation-timing-function: cubic-bezier(0.22, 0.7, 0.25, 1); }
+@keyframes aa-naik { 
+  0% { opacity: 0; transform: translate3d(0px, 34px, 0px); }
+  100% { opacity: 1; transform: none; }
+}
+.aa-booth.aa-naik.animate__animated { animation-name: aa-naik, aa-kilat-saja; animation-duration: 1.2s, 1.5s; }
+@keyframes aa-kilat-saja { 
+  0%, 62% { filter: brightness(1); }
+  70% { filter: brightness(2.6); }
+  100% { filter: brightness(1); }
+}
+.aa-kartu-amp { box-shadow: rgba(0, 0, 0, 0.16) 0px -1px 8px, rgba(0, 0, 0, 0.04) 0px 0px 0px 1px; border-radius: 2px; background-image: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)) !important; }
+.aa-kartu-amp::before { content: ""; position: absolute; inset: 104px 18px 0px; background: repeating-linear-gradient(transparent 0px, transparent 21px, currentcolor 21px, currentcolor 22px); opacity: 0.12; pointer-events: none; }
+.aa-kartu-amp::after { content: ""; position: absolute; left: 0px; right: 0px; top: 16px; height: 1.5px; background: currentcolor; opacity: 0.28; pointer-events: none; }
+.aa-kartu { position: relative; box-shadow: rgba(0, 0, 0, 0.45) 0px 16px 24px -14px, rgba(0, 0, 0, 0.14) 0px 1px 3px; background-image: linear-gradient(rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.45)) !important; }
+.aa-kartu::before { content: ""; position: absolute; inset: 30px 0px 0px; background: repeating-linear-gradient(transparent 0px, transparent 27px, currentcolor 27px, currentcolor 28px); opacity: 0.1; pointer-events: none; }
+.aa-kartu::after { content: ""; position: absolute; left: 0px; right: 0px; top: 22px; height: 1.5px; background: currentcolor; opacity: 0.3; pointer-events: none; }
+.aa-kutipan { position: relative; }
+.aa-hadiah .gw__tab { border-color: currentcolor !important; border-radius: 0px !important; }
+.aa-hadiah .gw__tab.is-active { background: var(--gift-accent) !important; color: rgba(255, 255, 255, 0.96) !important; box-shadow: none !important; }
+.aa-ucapan .message-wish { border-left: 3px solid !important; }
+.aa-ucapan input, .aa-ucapan textarea { background: rgba(255, 255, 255, 0.08) !important; border: 1px solid rgba(255, 255, 255, 0.28) !important; color: inherit !important; }
+.aa-ucapan input::placeholder, .aa-ucapan textarea::placeholder { color: inherit !important; opacity: 0.6; }
+.km { --km-paper: rgb(240, 231, 215) !important; --km-ink: rgb(43, 30, 22) !important; --km-accent: rgb(180, 83, 46) !important; --km-on-accent: rgb(240, 231, 215) !important; --km-line: rgba(59, 36, 23, 0.22) !important; --km-tint: rgb(228, 214, 192) !important; --km-mute: rgb(128, 112, 98) !important; }
+@media (prefers-reduced-motion: reduce) {
+  .animate__animated { animation: auto ease 0s 1 normal none running none !important; }
+}
+.aa-skala:not(.is-editor) { height: auto !important; }

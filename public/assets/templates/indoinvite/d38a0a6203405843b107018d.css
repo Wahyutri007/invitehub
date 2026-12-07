@@ -1,0 +1,20 @@
+@font-face {
+    font-family: 'Aristotelica Display Trial';
+    font-style: normal;
+    font-weight: 200;
+    src: local('Aristotelica Display Trial'), url(/assets/templates/indoinvite/7c7a04bbcb56161d43508971.woff) format('woff');
+}
+@font-face {
+    font-family: 'Aristotelica Display Trial';
+    font-style: normal;
+    font-weight: 600;
+    src: local('Aristotelica Display Trial'), url(/assets/templates/indoinvite/e587a0cbb40045fcc2c1f465.woff) format('woff');
+}
+@font-face {
+    font-family: 'Aristotelica Small Caps';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Aristotelica Small Caps'), url(/assets/templates/indoinvite/d100d5dfc894602d9aaec099.woff) format('woff');
+}
+
+

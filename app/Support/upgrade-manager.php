@@ -100,6 +100,19 @@ function upgrade_migration_registry(): array
             'runner' => static function (): void { ensure_template_library_schema(); },
             'health' => static fn(): bool => upgrade_table_exists('wedding_templates'),
         ],
+        'v4.9.1-template-design-fidelity' => [
+            'version' => '4.9.1',
+            'title' => 'Template Design Fidelity',
+            'description' => 'Menyimpan jejak template, warna desain, dan tipe acara agar hasil pakai template sama dengan preview admin.',
+            'runner' => static function (): void {
+                ensure_template_library_schema();
+                ensure_wedding_template_design_schema();
+            },
+            'health' => static fn(): bool => upgrade_column_exists('wedding_templates', 'event_type')
+                && upgrade_column_exists('weddings', 'selected_template_id')
+                && upgrade_column_exists('weddings', 'design_primary_color')
+                && upgrade_column_exists('weddings', 'design_secondary_color'),
+        ],
         'v5.0.1-package-discount' => [
             'version' => '5.0.1',
             'title' => 'Diskon & promotional pricing',
@@ -268,6 +281,7 @@ function upgrade_database_health_report(): array
         ['label' => 'Media assets', 'ok' => upgrade_table_exists('media_assets')],
         ['label' => 'Guest tracking', 'ok' => upgrade_column_exists('wedding_guests', 'visit_count')],
         ['label' => 'Template library', 'ok' => upgrade_table_exists('wedding_templates')],
+        ['label' => 'Template design fidelity', 'ok' => upgrade_column_exists('wedding_templates', 'event_type') && upgrade_column_exists('weddings', 'design_primary_color')],
         ['label' => 'Landing ads', 'ok' => upgrade_table_exists('landing_ads')],
         ['label' => 'Billing orders', 'ok' => upgrade_table_exists('billing_orders')],
         ['label' => 'Flexible duration', 'ok' => upgrade_column_exists('packages', 'duration_type')],

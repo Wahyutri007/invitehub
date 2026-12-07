@@ -1,0 +1,312 @@
+{
+  "status": "verifying",
+  "source": "https://our-wedding.link/design",
+  "provider": "ourwedding",
+  "batch": "resources/catalog/ourwedding/batch-001.json",
+  "templates": [
+    {
+      "provider": "ourwedding",
+      "source_id": 901938047,
+      "remote_id": "6b0ce9fb4be4a8f68606d0cc",
+      "source_slug": "senja-seine",
+      "name": "Senja Seine",
+      "source_url": "https://our-wedding.link/design/coba/senja-seine",
+      "event_type": "wedding",
+      "tags": [
+        "elegan",
+        "lukisan",
+        "malam"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 191318714,
+      "remote_id": "6b0ce9f9003437f6800c2c20",
+      "source_slug": "teratai-giverny",
+      "name": "Teratai Giverny",
+      "source_url": "https://our-wedding.link/design/coba/teratai-giverny",
+      "event_type": "wedding",
+      "tags": [
+        "floral",
+        "elegan",
+        "vintage"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 733009151,
+      "remote_id": "6afb4565a721e7ebce798d08",
+      "source_slug": "seri-kesuma",
+      "name": "Seri Kesuma",
+      "source_url": "https://our-wedding.link/design/coba/seri-kesuma",
+      "event_type": "wedding",
+      "tags": [
+        "adat",
+        "floral",
+        "elegan"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 508609173,
+      "remote_id": "6afa9338017695688c7ec630",
+      "source_slug": "velvet-overture",
+      "name": "Velvet Overture",
+      "source_url": "https://our-wedding.link/design/coba/velvet-overture",
+      "event_type": "wedding",
+      "tags": [
+        "elegan",
+        "vintage",
+        "floral",
+        "mewah"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1096656877,
+      "remote_id": "6afa48d71ebb5e2dcee3af2c",
+      "source_slug": "love-folio",
+      "name": "Love Folio",
+      "source_url": "https://our-wedding.link/design/coba/love-folio",
+      "event_type": "wedding",
+      "tags": [
+        "minimalis",
+        "elegan",
+        "modern"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 775728775,
+      "remote_id": "6ae6b5c40044e245bf1761d4",
+      "source_slug": "cinnabar-seal",
+      "name": "Cinnabar Seal",
+      "source_url": "https://our-wedding.link/design/coba/cinnabar-seal",
+      "event_type": "wedding",
+      "tags": [
+        "minimalis",
+        "elegan",
+        "klasik"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 364559769,
+      "remote_id": "6aa0552a25539b1a44b7bf45",
+      "source_slug": "n-film",
+      "name": "N Film",
+      "source_url": "https://our-wedding.link/design/coba/n-film",
+      "event_type": "wedding",
+      "tags": [
+        "dark",
+        "unik",
+        "modern",
+        "sinematik"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 140688648,
+      "remote_id": "6ae5191f631ae5018c446cb5",
+      "source_slug": "silver-gelatin",
+      "name": "Silver Gelatin",
+      "source_url": "https://our-wedding.link/design/coba/silver-gelatin",
+      "event_type": "wedding",
+      "tags": [
+        "minimalis",
+        "elegan",
+        "modern"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 114587978,
+      "remote_id": "6ae51a153c1a0a0a3488fcb7",
+      "source_slug": "cypress-linen",
+      "name": "Cypress & Linen",
+      "source_url": "https://our-wedding.link/design/coba/cypress-linen",
+      "event_type": "wedding",
+      "tags": [
+        "minimalis",
+        "elegan",
+        "floral"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1709845176,
+      "remote_id": "6ae5194b34762c02f36058aa",
+      "source_slug": "first-class-vows",
+      "name": "First Class Vows",
+      "source_url": "https://our-wedding.link/design/coba/first-class-vows",
+      "event_type": "wedding",
+      "tags": [
+        "vintage",
+        "unik",
+        "elegan"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 349396356,
+      "remote_id": "6ae51981db252804e204ac04",
+      "source_slug": "cerulean-postmark",
+      "name": "Cerulean Postmark",
+      "source_url": "https://our-wedding.link/design/coba/cerulean-postmark",
+      "event_type": "wedding",
+      "tags": [
+        "minimalis",
+        "elegan",
+        "mediterania"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 96419136,
+      "remote_id": "6ae46619abb48e8b0cf01882",
+      "source_slug": "my-lovely-future",
+      "name": "My Lovely Future",
+      "source_url": "https://our-wedding.link/design/coba/my-lovely-future",
+      "event_type": "wedding",
+      "tags": [
+        "vintage",
+        "retro",
+        "unik",
+        "kolase"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1268036341,
+      "remote_id": "6addaaae0badd7f8d2564b6f",
+      "source_slug": "kliping-asmara",
+      "name": "Kliping Asmara",
+      "source_url": "https://our-wedding.link/design/coba/kliping-asmara",
+      "event_type": "wedding",
+      "tags": [
+        "vintage",
+        "unik",
+        "retro",
+        "kolase"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 606065566,
+      "remote_id": "6ad22437489443838eb28770",
+      "source_slug": "love-line",
+      "name": "Love Line",
+      "source_url": "https://our-wedding.link/design/coba/love-line",
+      "event_type": "wedding",
+      "tags": [
+        "ilustrasi",
+        "lucu",
+        "minimalis"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 943554106,
+      "remote_id": "6ad53a29c7377c14946a0ef9",
+      "source_slug": "love-doodle",
+      "name": "Love Doodle",
+      "source_url": "https://our-wedding.link/design/coba/love-doodle",
+      "event_type": "wedding",
+      "tags": [
+        "lucu",
+        "ilustrasi",
+        "romantis"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 673743857,
+      "remote_id": "6ad1f693bc843a5070ef2f8e",
+      "source_slug": "satin-zaitun",
+      "name": "Satin Zaitun",
+      "source_url": "https://our-wedding.link/design/coba/satin-zaitun",
+      "event_type": "wedding",
+      "tags": [
+        "elegan",
+        "klasik"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1711282116,
+      "remote_id": "6ad1c46af8200284c6a80d05",
+      "source_slug": "simpligreen",
+      "name": "Simpligreen",
+      "source_url": "https://our-wedding.link/design/coba/simpligreen",
+      "event_type": "wedding",
+      "tags": [
+        "minimalis",
+        "elegan"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 328645855,
+      "remote_id": "6aa7f4c3d2b706f485233409",
+      "source_slug": "the-balinese-heritage",
+      "name": "The Balinese Heritage",
+      "source_url": "https://our-wedding.link/design/coba/the-balinese-heritage",
+      "event_type": "wedding",
+      "tags": [
+        "adat",
+        "floral",
+        "elegan"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 1948227394,
+      "remote_id": "6ab888e1099ae674b6f66631",
+      "source_slug": "boarding-pass",
+      "name": "Boarding Pass",
+      "source_url": "https://our-wedding.link/design/coba/boarding-pass",
+      "event_type": "wedding",
+      "tags": [
+        "minimalis",
+        "vintage"
+      ]
+    },
+    {
+      "provider": "ourwedding",
+      "source_id": 44311387,
+      "remote_id": "6a9e250cdc80423654ef74fc",
+      "source_slug": "romantic-gothic",
+      "name": "Romantic Gothic",
+      "source_url": "https://our-wedding.link/design/coba/romantic-gothic",
+      "event_type": "wedding",
+      "tags": [
+        "gothic",
+        "elegan",
+        "gelap"
+      ]
+    }
+  ],
+  "completed_source_ids": [
+    901938047,
+    191318714,
+    733009151,
+    508609173,
+    1096656877,
+    775728775,
+    364559769,
+    140688648,
+    114587978,
+    1709845176,
+    349396356,
+    96419136,
+    1268036341,
+    606065566,
+    943554106,
+    673743857,
+    1711282116,
+    328645855,
+    1948227394,
+    44311387
+  ],
+  "installed": false
+}

@@ -1,0 +1,147 @@
+.sk-borang * { font-family: var(--rsvp-btn-font, inherit) !important; }
+.sk-ucapan * { font-family: var(--wish-btn-font, inherit) !important; }
+.sk-hadiah * { font-family: var(--gift-btn-font, inherit) !important; }
+.sk-borang, .sk-ucapan, .sk-hadiah, .sk-kalender, .sk-hitung { align-self: stretch !important; font-size: 13px; }
+.sk-borang input, .sk-borang select, .sk-borang textarea, .sk-hadiah input, .sk-hadiah select, .sk-hadiah textarea { background: transparent !important; border-width: 0px 0px 1px !important; border-style: none none solid !important; border-color: currentcolor !important; border-image: none !important; border-radius: 0px !important; color: inherit !important; font-size: 13px !important; }
+.sk-borang input::placeholder, .sk-borang textarea::placeholder, .sk-hadiah input::placeholder, .sk-hadiah textarea::placeholder { color: inherit !important; opacity: 0.6; }
+.sk-borang label, .sk-borang p, .sk-hadiah p, .sk-hadiah label { color: inherit !important; }
+.sk-ucapan input, .sk-ucapan textarea { background: rgba(255, 255, 255, 0.55) !important; border: 1px solid rgba(0, 0, 0, 0.12) !important; border-radius: 2px !important; color: inherit !important; font-size: 13px !important; }
+.sk-borang button, .sk-ucapan button, .sk-hadiah button { font-weight: 600 !important; font-size: 11px !important; letter-spacing: 0.16em !important; text-transform: uppercase !important; border-radius: 999px !important; }
+.sk-hadiah .gw__btn { color: inherit !important; }
+.sk-borang .custom-control-label::before { border-color: currentcolor !important; background-color: transparent !important; box-shadow: none !important; }
+.sk-borang .custom-control-input:checked ~ .custom-control-label::before { background-color: currentcolor !important; }
+.sk-ucapan b { font-weight: 700; font-size: 14px; letter-spacing: 0.03em; color: inherit; }
+.sk-ucapan .message-wish { border-radius: 4px !important; box-shadow: none !important; }
+.sk-kalender .db-cal__title { font-size: 13px; letter-spacing: 0.3em; }
+.sk-tombol .btn-widget { height: 40px; align-items: center; justify-content: center; width: 100%; white-space: nowrap; box-sizing: border-box; font-weight: 600 !important; letter-spacing: 0.18em !important; padding: 0px 24px !important; display: inline-flex !important; }
+.sk-tombol-garis .btn-widget { border: 1px solid !important; background: transparent !important; }
+.sk-tombol .btn-widget:active, .sk-tombol-buka .obtn-widget:active { transform: scale(0.98); }
+.sk-hias:not(.is-editor) { pointer-events: none; }
+.sk-jeda { opacity: 0; }
+.sk-seksi { overflow-x: clip; }
+.sk-kertas::before { content: ""; position: absolute; inset: 0px; pointer-events: none; z-index: 0; background: url("/assets/templates/ourwedding/0199b1419b38f5c2fc1fdac6.png") 0px 0px / 360px 360px repeat, url("/assets/templates/ourwedding/a5634283d4fdc3294d8f2aaf.png") 0px 0px / 512px 512px repeat; }
+.sk-gambar, .sk-gambar img { background: transparent !important; }
+.sk-gambar:not(.is-editor), .sk-hias:not(.is-editor), .sk-grup-bunga:not(.is-editor), .sk-grup-pohon:not(.is-editor), .sk-lapis:not(.is-editor) { pointer-events: none; }
+.sk-langit { background: url("/assets/templates/ourwedding/4bc259cc381050780ca1c6c1.png") 0px 0px / 360px 360px repeat; mask-image: linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 55%, rgba(0, 0, 0, 0) 100%); }
+.sk-pita, .sk-pita-langit { background: url("/assets/templates/ourwedding/93603d6c6fe50968b2b66d82.png") 0px 0px / 120px 36px repeat-x; }
+.sk-pita-atas { background-size: 100px 30px; }
+.sk-garis-tekat { background-size: 60px 18px; opacity: 0.9; }
+.sk-sinar { mask: radial-gradient(closest-side, rgb(0, 0, 0) 50%, rgba(0, 0, 0, 0) 100%); }
+.sk-l-gunung .image-block { opacity: 0.5; }
+.sk-l-pohon-b .image-block { opacity: 0.42; }
+.sk-l-pohon-a .image-block { opacity: 0.6; }
+.sk-pv-pohon { opacity: 0.5; }
+.sk-l-kol .image-block { opacity: 0.9; }
+.sk-l-bedeng .image-block { opacity: 0.92; }
+.sk-l-garis .image-block { opacity: 0.55; }
+.sk-l-manggar .image-block { opacity: 0.85; }
+.sk-gambar .image-block__loading { display: none !important; }
+.sk-gambar .image-block img, .sk-gambar .image-block img.is-loading { opacity: 1 !important; transition: none !important; }
+.sk-paviliun { mask-image: linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 22%, rgb(0, 0, 0) 100%); }
+.sk-pintu { animation-timing-function: cubic-bezier(0.65, 0, 0.25, 1) !important; will-change: transform; }
+@media (max-aspect-ratio: 390 / 700) {
+  .sk-sampul { --wb-gt: 0px !important; }
+}
+.sk-pintu img { box-shadow: none !important; }
+@keyframes skPintuKiri { 
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(-104%, 0px, 0px); }
+}
+@keyframes skPintuKanan { 
+  0% { transform: translate3d(0px, 0px, 0px); }
+  100% { transform: translate3d(104%, 0px, 0px); }
+}
+.sk-tepi { opacity: 0; }
+.sk-pintu[style*="skPintu"] .sk-tepi { opacity: 1; }
+.sk-lapis-siap { will-change: transform, opacity; }
+@keyframes skNaik { 
+  0% { opacity: 0; transform: translate3d(0px, 40px, 0px); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes skNaikJauh { 
+  0% { opacity: 0; transform: translate3d(0px, 70px, 0px); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes skTurunKiri { 
+  0% { opacity: 0; transform: translate3d(-40px, -30px, 0px); }
+  38%, 100% { opacity: 1; transform: none; }
+}
+@keyframes skTurunKanan { 
+  0% { opacity: 0; transform: translate3d(40px, -30px, 0px); }
+  38%, 100% { opacity: 1; transform: none; }
+}
+@keyframes skMuncul { 
+  0% { opacity: 0; transform: translate3d(0px, 14px, 0px); }
+  100% { opacity: 1; transform: none; }
+}
+.sk-tangkai img { transform-origin: 50% 100%; }
+.sk-t-k img { animation: 6.2s ease-in-out 0s infinite alternate none running skTk; }
+.sk-t-n img { animation: 6.2s ease-in-out 0s infinite alternate none running skTn; }
+.sk-d1 img { animation-duration: 5.2s; animation-delay: -0.4s; }
+.sk-d2 img { animation-duration: 6.4s; animation-delay: -1.8s; }
+.sk-d3 img { animation-duration: 7.1s; animation-delay: -3.1s; }
+.sk-d4 img { animation-duration: 5.8s; animation-delay: -2.4s; }
+.sk-d5 img { animation-duration: 6.9s; animation-delay: -4.2s; }
+.sk-d6 img { animation-duration: 7.6s; animation-delay: -1.1s; }
+@keyframes skTk { 
+  0% { rotate: 0deg; }
+  100% { rotate: -3deg; }
+}
+@keyframes skTn { 
+  0% { rotate: 0deg; }
+  100% { rotate: 3.5deg; }
+}
+.sk-kupu img { animation: 7s ease-in-out 0s infinite alternate none running skKupu; }
+.sk-kupu-2 img { animation-duration: 9s; animation-direction: alternate-reverse; }
+@keyframes skKupu { 
+  0% { translate: 0px; rotate: -6deg; }
+  50% { translate: -22px -30px; rotate: 5deg; scale: 1 0.82; }
+  100% { translate: -48px -6px; rotate: -3deg; }
+}
+.sk-tumpuk { text-align: center; }
+.sk-emas .text-block-wrap { text-align: center; }
+@supports (color: color-mix(in srgb, red, blue)) and (-webkit-background-clip: text) {
+  .sk-emas .text-block { display: inline-block; max-width: 100%; padding: 16px 26px 20px; margin: -16px -26px -20px; background: linear-gradient(118deg, color-mix(in srgb, currentcolor 62%, black 38%) 0%, currentcolor 24%, color-mix(in srgb, currentcolor 48%, white 52%) 42%, color-mix(in srgb, currentcolor 86%, black 14%) 60%, color-mix(in srgb, currentcolor 78%, white 22%) 78%, color-mix(in srgb, currentcolor 66%, black 34%) 100%) text; -webkit-text-fill-color: transparent; }
+}
+.sk-inisial .text-block { white-space: nowrap; font-size: 0px !important; line-height: 0 !important; letter-spacing: 0px !important; }
+.sk-inisial.sk-emas .text-block { padding: 44px 48px; margin: -44px -48px; overflow: visible; }
+.sk-inisial, .sk-emas { overflow: visible !important; }
+.sk-inisial .text-block::first-letter { line-height: 1.12; text-transform: uppercase; }
+.sk-inisial-92 .text-block::first-letter { font-size: 92px; }
+.sk-inisial-110 .text-block::first-letter { font-size: 110px; }
+.sk-tamu .gn-name { display: block; line-height: 1.25; letter-spacing: 0.01em; font-weight: 500 !important; }
+.sk-tombol-buka .obtn-widget { font-family: Cinzel, serif; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; height: 44px; padding: 0px 26px; align-items: center; gap: 8px; display: inline-flex !important; border-radius: 999px !important; box-shadow: rgba(150, 70, 95, 0.65) 0px 12px 26px -14px !important; }
+.sk-tombol .btn-widget { height: 38px; font-family: Cinzel, serif; }
+.sk-tombol-ig .btn-widget { font-size: 12px !important; letter-spacing: 0.1em !important; text-transform: none !important; border-color: rgba(143, 165, 138, 0.7) !important; }
+.sk-tombol-lokasi .btn-widget { font-size: 11px !important; }
+.sk-kalender-tombol .atc-btn { font-family: Cinzel, serif; letter-spacing: 0.18em; text-transform: uppercase; font-size: 11px !important; padding: 9px 22px !important; border: 1px solid !important; border-radius: 999px !important; background: transparent !important; }
+.sk-hitung .db-countdown { display: flex; justify-content: center; gap: 10px; }
+.sk-hitung .db-sep { display: none; }
+.sk-hitung .db-cd { width: 66px; height: 72px; min-width: 0px; justify-content: center; border: 1px solid rgba(143, 165, 138, 0.8); outline: rgba(143, 165, 138, 0.45) solid 1px; outline-offset: 3px; background: rgba(251, 246, 230, 0.8); border-radius: 2px; }
+.sk-hitung .db-cd span { font-size: 26px !important; font-weight: 500 !important; line-height: 1.1 !important; }
+.sk-hitung .db-cd small { margin-top: 4px; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.75; font-family: Cinzel, serif !important; font-size: 9px !important; }
+.sk-kartu { position: relative; isolation: isolate; }
+.sk-kartu::before { content: ""; position: absolute; inset: 0px; z-index: -1; pointer-events: none; box-sizing: border-box; border-width: 58px; border-style: solid; border-color: transparent; border-image: url("/assets/templates/ourwedding/880f19b725c80926908654d4.png") 116 fill / 58px / 0 stretch; }
+.sk-kartu-isi { width: auto !important; align-self: stretch !important; }
+.sk-rd-item { align-self: stretch !important; width: auto !important; margin-left: 22px !important; margin-right: 22px !important; }
+.sk-rd-item + .sk-rd-item { margin-top: 22px; }
+.sk-foto-cerita, .sk-foto-cerita img { border-radius: 50% 50% 4px 4px / 30% 30% 4px 4px !important; }
+.sk-foto-cerita { box-shadow: rgb(251, 246, 230) 0px 0px 0px 4px, rgba(143, 165, 138, 0.6) 0px 0px 0px 5px, rgba(120, 90, 60, 0.3) 0px 14px 28px -12px; }
+.sk-st-item + .sk-st-item { margin-top: 30px; }
+.sk-st-item + .sk-st-item::before { content: ""; display: block; width: 46px; height: 46px; margin: 0px auto 26px; background: url("/assets/images/illustrated-invitations/couple-cover.webp") center center / contain no-repeat; }
+.sk-galeri { align-self: stretch !important; width: auto !important; margin-left: 26px !important; margin-right: 26px !important; }
+.sk-galeri .gb-grid { padding: 6px; grid-template-columns: 1fr 1fr !important; gap: 16px !important; }
+.sk-galeri .gb-gimg { height: auto; object-fit: cover; box-shadow: rgb(251, 246, 230) 0px 0px 0px 4px, rgba(143, 165, 138, 0.6) 0px 0px 0px 5px, rgba(120, 90, 60, 0.14) 0px 10px 22px; aspect-ratio: 3 / 4 !important; border-radius: 4px !important; }
+.sk-borang input, .sk-borang select, .sk-borang textarea, .sk-hadiah input, .sk-hadiah select, .sk-hadiah textarea { background: rgba(251, 246, 230, 0.8) !important; border: 1px solid rgba(143, 165, 138, 0.6) !important; border-radius: 2px !important; padding: 10px 14px !important; }
+.sk-seksi .sk-borang button.btn, .sk-seksi .sk-ucapan button.btn, .sk-seksi .sk-hadiah button { height: 44px; border-radius: 999px !important; font-family: Cinzel, serif !important; letter-spacing: 0.16em !important; font-size: 11.5px !important; font-weight: 500 !important; box-shadow: rgba(150, 70, 95, 0.7) 0px 12px 24px -16px !important; }
+.sk-ucapan .message-wish { border: 1px solid rgba(143, 165, 138, 0.55) !important; box-shadow: rgba(251, 246, 230, 0.9) 0px 0px 0px 3px !important; }
+.sk-hadiah .editable { text-align: center; }
+.km { --km-paper: rgb(247, 241, 225) !important; --km-ink: rgb(111, 90, 82) !important; --km-accent: rgb(201, 112, 138) !important; --km-on-accent: rgb(251, 246, 230) !important; --km-line: rgba(143, 165, 138, 0.45) !important; --km-tint: rgb(236, 226, 198) !important; --km-mute: rgb(139, 120, 108) !important; }
+.dl-desktop--center .dl-side--left { box-shadow: rgba(143, 165, 138, 0.55) -1px 0px inset, rgba(251, 246, 230, 0.9) -6px 0px inset, rgba(143, 165, 138, 0.35) -7px 0px inset; }
+.dl-desktop--center .dl-side--right { box-shadow: rgba(143, 165, 138, 0.55) 1px 0px inset, rgba(251, 246, 230, 0.9) 6px 0px inset, rgba(143, 165, 138, 0.35) 7px 0px inset; }
+@media (prefers-reduced-motion: reduce) {
+  .animate__animated { animation: auto ease 0s 1 normal none running none !important; }
+  .sk-tangkai img, .sk-kupu img { animation: auto ease 0s 1 normal none running none !important; }
+}
+.sk-skala:not(.is-editor) { height: auto !important; }
+.sk-alur-tengah { margin-left: auto !important; margin-right: auto !important; }

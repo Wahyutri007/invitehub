@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'Cinzel';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/dc0f16db2c5ab26b92b1268b.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Cinzel';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/74611732b017d0a60b1dec35.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Cinzel';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/f163e215fa6c0b1af2fafa8a.ttf") format('truetype');
+}

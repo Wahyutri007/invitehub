@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/5aa7ca7b492fd41907c4dc74.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/91908360ff31e7686e7be282.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/8d9453f9b5e4564022c7409f.ttf") format('truetype');
+}

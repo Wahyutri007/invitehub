@@ -1,5 +1,10 @@
 <?php
 dashboard_header($title);
+if (!$isAdmin) {
+    echo view('workspace.home', get_defined_vars())->render();
+    dashboard_footer();
+    return;
+}
 ?>
 <?php if ($isAdmin): ?>
 <section class="scope-switcher panel compact-panel">
@@ -18,7 +23,6 @@ dashboard_header($title);
 <section class="panel">
   <div class="panel-head">
     <div><h2><?= e($title) ?></h2><p><?= $isAllScope ? 'Kelola undangan dari seluruh tenant sebagai Super Admin.' : 'Buat, edit, dan bagikan undangan milik akun Anda.' ?></p></div>
-    <a class="btn btn-primary" href="<?= e(base_url('dashboard/weddings/create.php')) ?>">+ Buat Undangan</a>
   </div>
   <div class="table-wrap">
     <table>
@@ -41,7 +45,7 @@ dashboard_header($title);
             <a class="btn btn-small" href="<?= e(base_url('dashboard/responses.php?wedding_id=' . $w['id'])) ?>">Responses</a>
             <a class="btn btn-small" href="<?= e(base_url('dashboard/weddings/share.php?id=' . $w['id'])) ?>">Publish & Share</a>
             <?php if ($w['status'] === 'published'): ?><a class="btn btn-small" target="_blank" rel="noopener" href="<?= e(public_wedding_url($w['slug'])) ?>">Buka Publik</a><?php endif; ?>
-            <button class="btn btn-small btn-outline" type="button" data-catalog-preview-open data-preview-title="<?= e($w['title']) ?>" data-preview-url="<?= e(preview_wedding_url($w['slug']) . '&embed=1&_catalog=1') ?>" data-preview-full-url="<?= e(preview_wedding_url($w['slug'])) ?>">Preview</button>
+            <a class="btn btn-small btn-outline" href="<?= e(preview_wedding_url($w['slug'])) ?>" target="_blank" rel="noopener noreferrer" data-catalog-preview-open data-preview-title="<?= e($w['title']) ?>" data-preview-url="<?= e(preview_wedding_url($w['slug'])) ?>" data-preview-full-url="<?= e(preview_wedding_url($w['slug'])) ?>">Preview</a>
             <form method="post" action="<?= e(base_url('dashboard/weddings/delete.php')) ?>" onsubmit="return confirm('Hapus undangan ini?')" class="inline-form">
               <?= app_csrf_field() ?><input type="hidden" name="id" value="<?= e($w['id']) ?>"><input type="hidden" name="return_scope" value="<?= e($scope) ?>"><button class="btn btn-small btn-danger" type="submit">Hapus</button>
             </form>
@@ -52,5 +56,5 @@ dashboard_header($title);
     </table>
   </div>
 </section>
-@include('shared.invitation-preview-modal')
+
 <?php dashboard_footer(); ?>

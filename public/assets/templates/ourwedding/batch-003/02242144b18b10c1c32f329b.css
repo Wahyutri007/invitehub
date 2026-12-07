@@ -1,0 +1,23 @@
+#widget .shape { display: block !important; }
+.shape-fill { fill: rgb(254, 248, 238); }
+.quotes { padding: 1rem; font-size: 16px !important; }
+.female h4 b, .male h4 b { font-family: meylina; font-size: 24px; }
+.female, .male { background-image: url(/assets/templates/ourwedding/batch-003/c1d43bf245544a34152e3d0c.png), url(/assets/templates/ourwedding/batch-003/5d1345be98740c775afe869a.png); background-size: contain; background-repeat: no-repeat; background-position: center top, bottom; padding: 58px 1rem; }
+#quote { padding: 5px 0px !important; }
+#story .container { padding-top: 1rem; padding-left: 0px; padding-right: 0px; }
+.couple-wrapper .couple-img.couple_decor_20 { padding: 14% 17% 14% 19% !important; }
+.content-layout section h1 { background-image: url(/assets/templates/ourwedding/batch-003/0d499ac01cdf737e69fa866c.png); background-size: cover; background-position: center center; }
+#quote .quotes, #rsvp { border-width: 30px; border-style: solid; border-image: url(/assets/templates/ourwedding/batch-003/8d88128875148d90fe21b64a.png) 23% / 1 / 0 round; }
+@media not all and (min-resolution: 0.001dpcm) {@supports (-webkit-appearance:none) {#quote .quotes, #rsvp { border-image: url(/assets/templates/ourwedding/batch-003/1dec20bebb6d234c8587ebeb.png) 23% / 1 / 0 round; }
+#list-rundown, #wishes .wish_noimage_wrap { border-image: url(/assets/templates/ourwedding/batch-003/1dec20bebb6d234c8587ebeb.png) 23% / 1 / 0 round !important; }}}
+#galleries .container { background-image: url(/assets/templates/ourwedding/batch-003/3ad150682bd32b86a1376db8.png); background-size: cover; background-position: center top; background-repeat: no-repeat; }
+#galleries .container p { margin-bottom: 0px !important; }
+#days { background-image: url(/assets/templates/ourwedding/batch-003/3b7a5e02b118320cdb90fdf1.png); background-size: contain; background-position: center center; background-repeat: no-repeat; padding: 40px !important; }
+#countdown .wrapBtn { padding-bottom: 1rem; }
+#countdown .btn-calendar, #countdown .btn-info { background: transparent; border-color: rgb(87, 55, 17) !important; color: rgb(87, 55, 17) !important; }
+#rsvp { margin: 3rem 0px; }
+#list-rundown, #wishes .wish_noimage_wrap { margin-top: 1.5rem; border-width: 30px; border-style: solid; border-image: url(/assets/templates/ourwedding/batch-003/8d88128875148d90fe21b64a.png) 23% / 1 / 0 round; }
+#maps { padding-top: 0px !important; }
+#list-rundown { margin: 4rem 0px; }
+#list-rundown .item-rundown { background-image: url(/assets/templates/ourwedding/batch-003/808eb8837ab52b55cf38e5f6.png); background-size: contain; background-repeat: no-repeat; background-position: center bottom; padding-bottom: 4rem; }
+#wishes .wish_noimage_wrap { padding: 10px; overflow-x: hidden; }

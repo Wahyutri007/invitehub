@@ -1,0 +1,61 @@
+
+      
+      @font-face { 
+        font-family: 'honey-carrot'; 
+        src: local("__unavailable_source_font__"); 
+      } 
+      .font-title, .hover-title:hover, .after-title:after, .before-title:before {
+        font-family: 'honey-carrot' !important; 
+      }
+       
+      #bottom-bar .wrapper {
+        background-color: rgba(248,244,237,1) !important;
+      }
+      #quote, #live, #coupleProfile, #galleries, #weddingDetail, #story, #wishes, #footer, .premium #hours, .premium #minutes, .premium #seconds, .premium #days, .premium #rsvp, .btn-premium{
+        background-color: #f8f4ed;
+      }
+      .content-layout p, #also_inviting li {
+        color: #682738;
+      }
+      .content-layout h4, .content-layout h3, .content-layout h1, .btn-premium {
+        color: #a84860;
+      }
+      .content-layout .alert {
+        border-color: #a84860;
+        background-color: rgba(168,72,96,0.1);
+        color: #a84860;
+      }
+      .content-layout .btn.btn-outline-primary {
+        border-color: #a84860;
+        color: #a84860;
+      }
+      .content-layout .btn.btn-primary:not(.btn-calendar) {
+        background-color: rgba(168,72,96,1);
+        border-color: rgba(168,72,96,1);
+        color: rgba(248,244,237,1);
+      }
+      .content-layout .custom-file-label, .content-layout .form-control,.content-layout .form-control::placeholder {
+        color: rgba(104,39,56,0.5);
+      }
+      #wishes .text-container {
+        color: rgba(168,72,96,1);
+        background-color: rgba(248,244,237,1) !important;
+      }
+      .content-layout .music-control {
+        background-color: #a84860;
+        color: #f8f4ed;
+      }
+      #countdown ul li{
+        color: rgba(104,39,56,1)
+      }
+      #countdown ul li span{
+        color: rgba(168,72,96,1)
+      }
+      #bottom-bar .wrapper ul li a {
+        color: rgba(168,72,96,1) !important;
+      }
+      #bottom-bar .wrapper ul li a.active {
+        color: rgba(248,244,237,1) !important;
+        background-color: rgba(168,72,96,1) !important;
+      }
+      

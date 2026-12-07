@@ -1,0 +1,8 @@
+html { scroll-behavior: smooth; }
+.layout-nature-lax .profile-slider { z-index: 3; }
+.layout-nature-lax .profile-slider .item img { object-position: center top; }
+#gallery-slider.new-lax-template { height: 60vh; }
+#gallery-slider .owl-item { transition: 1s; }
+#gallery-slider .owl-item.active.first { margin-top: 35vh; }
+#gallery-slider .owl-item.active.mid { margin-top: 25vh; transform: scale(2); }
+.layout-nature-lax .image-separator-background .item { background-size: contain !important; background-repeat: no-repeat; }

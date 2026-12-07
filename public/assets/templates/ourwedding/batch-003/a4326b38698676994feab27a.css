@@ -1,0 +1,61 @@
+
+      
+      @font-face { 
+        font-family: 'brittney-signature'; 
+        src: local("__unavailable_source_font__"); 
+      } 
+      .font-title, .hover-title:hover, .after-title:after, .before-title:before {
+        font-family: 'brittney-signature' !important; 
+      }
+       
+      #bottom-bar .wrapper {
+        background-color: rgba(13,13,13,1) !important;
+      }
+      #quote, #live, #coupleProfile, #galleries, #weddingDetail, #story, #wishes, #footer, .premium #hours, .premium #minutes, .premium #seconds, .premium #days, .premium #rsvp, .btn-premium{
+        background-color: #0d0d0d;
+      }
+      .content-layout p, #also_inviting li {
+        color: #baa287;
+      }
+      .content-layout h4, .content-layout h3, .content-layout h1, .btn-premium {
+        color: #e2bc8d;
+      }
+      .content-layout .alert {
+        border-color: #e2bc8d;
+        background-color: rgba(226,188,141,0.1);
+        color: #e2bc8d;
+      }
+      .content-layout .btn.btn-outline-primary {
+        border-color: #e2bc8d;
+        color: #e2bc8d;
+      }
+      .content-layout .btn.btn-primary:not(.btn-calendar) {
+        background-color: rgba(226,188,141,1);
+        border-color: rgba(226,188,141,1);
+        color: rgba(13,13,13,1);
+      }
+      .content-layout .custom-file-label, .content-layout .form-control,.content-layout .form-control::placeholder {
+        color: rgba(186,162,135,0.5);
+      }
+      #wishes .text-container {
+        color: rgba(226,188,141,1);
+        background-color: rgba(13,13,13,1) !important;
+      }
+      .content-layout .music-control {
+        background-color: #e2bc8d;
+        color: #0d0d0d;
+      }
+      #countdown ul li{
+        color: rgba(186,162,135,1)
+      }
+      #countdown ul li span{
+        color: rgba(226,188,141,1)
+      }
+      #bottom-bar .wrapper ul li a {
+        color: rgba(226,188,141,1) !important;
+      }
+      #bottom-bar .wrapper ul li a.active {
+        color: rgba(13,13,13,1) !important;
+        background-color: rgba(226,188,141,1) !important;
+      }
+      

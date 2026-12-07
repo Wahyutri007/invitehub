@@ -1,0 +1,10 @@
+.pos-left[data-v-39c09aa0] { text-align: left; }
+.pos-center[data-v-39c09aa0] { text-align: center; }
+.pos-right[data-v-39c09aa0] { text-align: right; }
+.pos-block .obtn-widget[data-v-39c09aa0] { display: block; text-align: center; }
+.obtn-widget[data-v-39c09aa0], .open-button-block[data-v-39c09aa0] { border-radius: inherit; }
+.obtn-widget[data-v-39c09aa0] { display: inline-block; cursor: pointer; text-decoration: none; background: rgb(0, 123, 255); color: rgb(255, 255, 255); transition: opacity 0.15s; }
+.obtn-widget[data-v-39c09aa0]:hover { opacity: 0.9; text-decoration: none; }
+.size-sm[data-v-39c09aa0] { padding: 6px 14px; font-size: 13px; }
+.size-md[data-v-39c09aa0] { padding: 10px 22px; font-size: 15px; }
+.size-lg[data-v-39c09aa0] { padding: 14px 30px; font-size: 17px; }

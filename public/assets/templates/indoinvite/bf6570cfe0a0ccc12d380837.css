@@ -1,0 +1,14 @@
+@font-face {
+    font-family: 'Reem Kufi';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Reem Kufi'), url(data:,) format('woff');
+}
+@font-face {
+    font-family: 'Reem Kufi';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Reem Kufi'), url(/assets/templates/indoinvite/8bfdb82268c39a5170f03f08.woff) format('woff');
+}
+
+

@@ -1,0 +1,51 @@
+/* Source coordinates are captured at 390px; scale the complete art column. */
+.ow-preview .dynamic-layout { --ow-preview-scale: 1; overflow-x: clip; }
+.ow-preview .dynamic-layout [data-ow-demo-content][hidden],
+.ow-preview .dynamic-layout [data-ow-date][hidden] { display: none !important; }
+.ow-preview .dynamic-layout .dl-col { width: 390px !important; max-width: none !important; zoom: var(--ow-preview-scale); }
+.ow-preview .dynamic-layout .dl-col__cover { position: relative !important; width: 390px !important; max-width: none !important; height: var(--ow-cover-height,calc(100svh / var(--ow-preview-scale))) !important; min-height: var(--ow-cover-height,calc(100svh / var(--ow-preview-scale))); }
+.ow-preview .dynamic-layout [data-source-cover] [data-type="open_button"] { display: block !important; }
+.ow-preview.source-preview-closed .dynamic-layout .video-block[hideuntilopen="true"] { visibility: hidden !important; pointer-events: none !important; }
+.ow-preview.source-preview-closed .dynamic-layout [data-type="video"]:has([hideuntilopen="true"]) { visibility: hidden !important; pointer-events: none !important; }
+.ow-preview.source-preview-open .dynamic-layout .dl-col__content,
+.ow-preview.source-preview-builder .dynamic-layout .dl-col__content { display: block !important; visibility: visible !important; opacity: 1 !important; }
+.ow-preview.source-preview-closed .dynamic-layout .dl-col__content { display: none !important; }
+.ow-preview .dynamic-layout .wow,
+.ow-preview .dynamic-layout .ow-animation-visible { visibility: visible !important; opacity: 1 !important; }
+.ow-preview .dynamic-layout .wow:not(.ow-animation-visible) { animation: none !important; }
+.ow-preview .dynamic-layout .dl-music-btn { cursor: pointer; }
+.ow-preview .dynamic-layout [data-open-invite]:focus-visible,
+.ow-preview .dynamic-layout [data-ow-scroll]:focus-visible,
+.ow-preview .dynamic-layout [data-ow-gallery] [role="button"]:focus-visible,
+.ow-preview .dynamic-layout .ow-gallery-grid [role="button"]:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.ow-preview .dynamic-layout .ow-gallery-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; width: 100%; }
+.ow-preview .dynamic-layout .ow-gallery-grid img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; cursor: zoom-in; }
+.ow-preview .dynamic-layout .ow-gifts { display: grid; gap: 16px; width: 100%; }
+.ow-preview .dynamic-layout .ow-gift-card { padding: 18px; border: 1px solid currentColor; border-radius: 8px; text-align: center; overflow-wrap: anywhere; }
+.ow-preview .dynamic-layout .ow-gift-card > * + * { margin-top: 8px; }
+.ow-preview .dynamic-layout .ow-gift-card button { color: inherit; font: inherit; background: transparent; padding: 8px 16px; border: 1px solid currentColor; border-radius: 4px; cursor: pointer; }
+.ow-preview .dynamic-layout .ow-gift-qr { display: block; max-width: min(100%,180px); height: auto; margin-inline: auto; }
+.ow-preview .dynamic-layout .gift-widget [hidden] { display: none !important; }
+.ow-preview .dynamic-layout [data-ow-gift-preview] { padding: 18px; text-align: center; }
+.ow-preview .dynamic-layout .ow-countdown { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; text-align: center; }
+.ow-preview .dynamic-layout .ow-countdown span { display: block; }
+.ow-preview .dynamic-layout .ow-countdown-value { font-size: 1.7em; font-variant-numeric: tabular-nums; }
+.ow-preview .source-gallery-dialog { overflow: visible; }
+.ow-preview .source-gallery-dialog .ow-gallery-nav { position: absolute; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 42px; height: 52px; margin: 0; padding: 0; border: 0; border-radius: 4px; color: white; background: rgba(0,0,0,.55); font: 42px/1 sans-serif; cursor: pointer; }
+.ow-preview .source-gallery-dialog .ow-gallery-prev { left: 4px; right: auto; }
+.ow-preview .source-gallery-dialog .ow-gallery-next { right: 4px; left: auto; }
+.ow-preview .source-gallery-dialog .ow-gallery-nav[hidden] { display: none; }
+.ow-preview .source-gallery-dialog .ow-gallery-status { position: absolute; left: 0; right: 0; bottom: -30px; margin: 0; color: white; font: 13px/1.4 sans-serif; text-align: center; }
+@media (max-width: 767px) {
+  .ow-preview .dynamic-layout .dl-col { margin-inline: auto !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ow-preview .dynamic-layout .wow,
+  .ow-preview .dynamic-layout .animate__animated { visibility: visible !important; opacity: 1 !important; animation: none !important; }
+}
+.ow-info-dialog{width:min(92vw,480px);padding:18px 26px 32px!important;background:#f3ede2!important;color:#1d2a2d!important;text-align:center;font-family:Jost,sans-serif}
+.ow-info-dialog section{padding:24px 0;border-bottom:1px solid #1f5a6026}
+.ow-info-dialog section:last-child{border-bottom:0}
+.ow-info-dialog h2{font-family:"DM Serif Display",Georgia,serif;font-size:28px;line-height:1.2;margin:10px 0 18px;color:inherit}
+.ow-info-dialog p{font-size:14px;line-height:1.8;margin:12px 0;color:inherit;overflow-wrap:anywhere}
+.ow-info-dialog [data-source-detail-close]{min-height:44px;padding:8px 16px;border:1px solid #1f5a6055!important;border-radius:24px;background:#f3ede2!important;color:#1f5a60!important;font:14px/1.4 Jost,sans-serif!important}

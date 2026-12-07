@@ -121,6 +121,9 @@ CREATE TABLE IF NOT EXISTS weddings (
   id INT AUTO_INCREMENT PRIMARY KEY,
   user_id INT NOT NULL,
   theme_id INT DEFAULT NULL,
+  selected_template_id INT DEFAULT NULL,
+  design_primary_color VARCHAR(20) DEFAULT NULL,
+  design_secondary_color VARCHAR(20) DEFAULT NULL,
   title VARCHAR(180) NOT NULL,
   seo_title VARCHAR(180) DEFAULT NULL,
   seo_description VARCHAR(320) DEFAULT NULL,
@@ -144,6 +147,7 @@ CREATE TABLE IF NOT EXISTS weddings (
   visitor_count INT NOT NULL DEFAULT 0,
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  KEY idx_weddings_selected_template (selected_template_id),
   CONSTRAINT fk_weddings_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
   CONSTRAINT fk_weddings_theme FOREIGN KEY (theme_id) REFERENCES themes(id) ON DELETE SET NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
@@ -462,6 +466,7 @@ CREATE TABLE IF NOT EXISTS wedding_templates (
   name VARCHAR(140) NOT NULL,
   slug VARCHAR(160) NOT NULL UNIQUE,
   category VARCHAR(80) NOT NULL DEFAULT 'general',
+  event_type VARCHAR(60) NOT NULL DEFAULT 'wedding',
   description TEXT DEFAULT NULL,
   preview_image TEXT DEFAULT NULL,
   primary_color VARCHAR(20) NOT NULL DEFAULT '#b68b2d',
@@ -473,6 +478,7 @@ CREATE TABLE IF NOT EXISTS wedding_templates (
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   KEY idx_template_status_order (status, sort_order),
+  KEY idx_template_event_status (event_type, status, sort_order),
   CONSTRAINT fk_template_theme FOREIGN KEY (theme_id) REFERENCES themes(id) ON DELETE SET NULL,
   CONSTRAINT fk_template_creator FOREIGN KEY (created_by) REFERENCES users(id) ON DELETE SET NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

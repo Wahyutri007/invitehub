@@ -1,0 +1,462 @@
+[
+  {
+    "provider": "akaddigitech",
+    "source_id": 8916,
+    "name": "Menikah",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/menikah",
+    "preview_image": "assets/images/akaddigitech/previews/theme-8916.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#000000",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 25,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 5379,
+    "name": "Premium 01",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/premium",
+    "preview_image": "assets/images/akaddigitech/previews/theme-5379.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 16,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 5923,
+    "name": "Premium 03",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/premium03",
+    "preview_image": "assets/images/akaddigitech/previews/theme-5923.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 16,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 6051,
+    "name": "Premium 04",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/premium04",
+    "preview_image": "assets/images/akaddigitech/previews/theme-6051.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 16,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 10929,
+    "name": "Adat Banjar",
+    "event_type": "wedding",
+    "category": "cultural",
+    "source_url": "https://inv.akaddigitech.id/adat-banjar/",
+    "preview_image": "assets/images/akaddigitech/previews/theme-10929.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 24,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 10930,
+    "name": "Adat Dayak",
+    "event_type": "wedding",
+    "category": "cultural",
+    "source_url": "https://inv.akaddigitech.id/adat-dayak/",
+    "preview_image": "assets/images/akaddigitech/previews/theme-10930.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 24,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 10932,
+    "name": "Adat Melayu",
+    "event_type": "wedding",
+    "category": "cultural",
+    "source_url": "https://inv.akaddigitech.id/adat-melayu/",
+    "preview_image": "assets/images/akaddigitech/previews/theme-10932.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 24,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 10700,
+    "name": "Adat Palembang",
+    "event_type": "wedding",
+    "category": "cultural",
+    "source_url": "https://inv.akaddigitech.id/adat-palembang/",
+    "preview_image": "assets/images/akaddigitech/previews/theme-10700.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 24,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 21137,
+    "name": "Flower 1",
+    "event_type": "wedding",
+    "category": "floral",
+    "source_url": "https://inv.akaddigitech.id/flower-1",
+    "preview_image": "assets/images/akaddigitech/previews/theme-21137.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#202020",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 12,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 21138,
+    "name": "Flower 2",
+    "event_type": "wedding",
+    "category": "floral",
+    "source_url": "https://inv.akaddigitech.id/flower-2",
+    "preview_image": "assets/images/akaddigitech/previews/theme-21138.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#202020",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 12,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 21139,
+    "name": "Flower 3",
+    "event_type": "wedding",
+    "category": "floral",
+    "source_url": "https://inv.akaddigitech.id/flower-3",
+    "preview_image": "assets/images/akaddigitech/previews/theme-21139.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#202020",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 12,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 21140,
+    "name": "Flower 4",
+    "event_type": "wedding",
+    "category": "floral",
+    "source_url": "https://inv.akaddigitech.id/flower-4",
+    "preview_image": "assets/images/akaddigitech/previews/theme-21140.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#202020",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 12,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 2391,
+    "name": "Luxury Warm 01",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/luxury-warm/",
+    "preview_image": "assets/images/akaddigitech/previews/theme-2391.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 16,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 2319,
+    "name": "Luxury Cool 02",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/luxury-cool",
+    "preview_image": "assets/images/akaddigitech/previews/theme-2319.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 16,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 2212,
+    "name": "Luxury Monochrom 03",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/luxury-monocrom",
+    "preview_image": "assets/images/akaddigitech/previews/theme-2212.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 14,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 15527,
+    "name": "Nura 01",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/nura/",
+    "preview_image": "assets/images/akaddigitech/previews/theme-15527.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#000000",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 24,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 4919,
+    "name": "Elegant 01",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/elegant",
+    "preview_image": "assets/images/akaddigitech/previews/theme-4919.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 16,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 5045,
+    "name": "Elegant 02",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/elegant02",
+    "preview_image": "assets/images/akaddigitech/previews/theme-5045.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 12,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 5180,
+    "name": "Elegant 03",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/elegant03",
+    "preview_image": "assets/images/akaddigitech/previews/theme-5180.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 16,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "akaddigitech",
+    "source_id": 5245,
+    "name": "Elegant 04",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://inv.akaddigitech.id/elegant04",
+    "preview_image": "assets/images/akaddigitech/previews/theme-5245.webp",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#005e7c",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#ffffff",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 16,
+        "layers": []
+      }
+    }
+  }
+]

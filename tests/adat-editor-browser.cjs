@@ -1,0 +1,50 @@
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const {execFileSync}=require('node:child_process');
+const {chromium}=require('../storage/app/visual-tools/node_modules/playwright');
+const base='http://127.0.0.1:8017';
+const dir=path.resolve('storage/app/adat-reference/previews');
+execFileSync('php',['scripts/render-adat-editor-fixtures.php'],{stdio:'inherit'});
+const types={'.css':'text/css','.js':'text/javascript','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.svg':'image/svg+xml','.ttf':'font/ttf','.mp3':'audio/mpeg'};
+(async()=>{
+ const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--mute-audio']});
+ try{
+  const page=await browser.newPage({viewport:{width:390,height:844},reducedMotion:'reduce'});
+  await page.route(`${base}/**`,route=>{
+   const url=new URL(route.request().url());
+   if(url.pathname==='/__editor-parent')return route.fulfill({contentType:'text/html',body:'<iframe title="Preview editor" src="/__adat-builder" style="width:100%;height:800px;border:0"></iframe>'});
+   const fixtures={'/__adat-builder':'builder.html','/__adat-gallery':'gallery-frame.html','/__adat-applied':'applied.html'};
+   if(fixtures[url.pathname])return route.fulfill({contentType:'text/html',body:fs.readFileSync(path.join(dir,fixtures[url.pathname]))});
+   const file=url.pathname==='/uploads/adat-test.webp'?path.resolve('public/assets/images/nusantara/sumatera-barat/poster.png'):path.resolve('public','.'+decodeURIComponent(url.pathname));
+   if(file.startsWith(path.resolve('public')+path.sep)&&fs.existsSync(file)&&fs.statSync(file).isFile())return route.fulfill({contentType:types[path.extname(file)]||'application/octet-stream',body:fs.readFileSync(file)});
+   return route.abort();
+  });
+  await page.goto(`${base}/__editor-parent`);
+  const frame=page.frameLocator('iframe');
+  await frame.locator('[data-source-cover]').waitFor();
+  await page.evaluate(origin=>document.querySelector('iframe').contentWindow.postMessage({type:'adana-v44-state',basic:{bride_nickname:'Rani Update',groom_nickname:'Dimas Update'},blocks:[]},origin),base);
+  await frame.locator('[data-source-cover] [data-source-owner-field=bride_nickname]').filter({hasText:'Rani Update'}).waitFor();
+  assert.equal(await frame.locator('[data-source-content]').evaluate(n=>n.inert),false);
+  console.log('Editor: basic name updates reach the province template immediately');
+  await page.goto(`${base}/__adat-gallery`);
+  await page.setViewportSize({width:1440,height:1000});
+  const sizes=await page.locator('[data-gallery-slide]').first().evaluate(n=>({photo:n.querySelector('img').getBoundingClientRect().height,frame:n.querySelector('button').getBoundingClientRect().height}));
+  assert(Math.abs(sizes.photo-sizes.frame)<3, 'Photo must fill the carousel frame without the former grid sizing gap');
+  await page.locator('[data-gallery-open]').first().click();
+  assert.equal(await page.locator('.invitation-lightbox[open]').count(),1);
+  await page.keyboard.press('Escape');
+  console.log('Section gallery: customer photo opens and closes the local lightbox');
+  await page.setViewportSize({width:390,height:844});
+  await page.goto(`${base}/__adat-applied`);
+  await page.getByRole('button',{name:'Buka Undangan',exact:true}).click();
+  await page.waitForFunction(()=>document.documentElement.classList.contains('source-preview-open'));
+  assert.match(await page.locator('.adat-frame-photo').getAttribute('src'),/uploads\/adat-test/);
+  assert.match(await page.locator('.data_wanita_cli').innerText(),/Rani Test/);
+  assert.match(await page.locator('.data_pria_cli').innerText(),/Dimas Test/);
+  assert.equal(await page.locator('form[action*="api/rsvp.php"]').count(),1);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false);
+  await page.screenshot({path:path.join(dir,'applied-customer.png')});
+  console.log('Applied invitation: customer names/photos and local RSVP render without overflow');
+ } finally {await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1});

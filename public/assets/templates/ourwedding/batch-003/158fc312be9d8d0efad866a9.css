@@ -1,0 +1,29 @@
+#rsvp .text-center { padding: 1rem; }
+#countdown { margin-bottom: 2rem; }
+#also_inviting li { color: rgb(104, 39, 56); }
+#quote .quotes { font-size: 18px; background-color: rgb(168, 72, 96); color: rgb(248, 244, 237); padding: 10%; margin: 0px !important; }
+.shape { display: block !important; }
+.shape-fill { fill: rgb(248, 244, 237); }
+#quote .text-center img { width: 90%; }
+.female h4 b, .male h4 b { font-family: honey-carrot; font-weight: normal; }
+#coupleProfile, #weddingDetail, #live, #story { background-image: url(/assets/templates/ourwedding/batch-003/67f6699ca3f33f3fbb35a8c2.png); background-size: contain; }
+#galleries { background-image: url(/assets/templates/ourwedding/batch-003/37b6700ded2d73d4138ff754.png); background-size: contain; background-position: center top; background-repeat: no-repeat; }
+#galleries .container .text-center { margin-bottom: 0px !important; }
+#galleries .container { background-image: url(/assets/templates/ourwedding/batch-003/86e44da3bed9760279e5ff5e.png); background-size: cover; background-position: center bottom; background-repeat: no-repeat; }
+#countdown .btn-info, #countdown .btn-calendar { background-color: rgb(248, 244, 237); color: rgb(168, 72, 96); border-color: rgb(168, 72, 96); }
+#rsvp { margin-top: 1rem; }
+.lihat-lokasi { margin: 0px; padding-bottom: 1.5rem; }
+#minutes { border-right: 2px solid rgb(168, 72, 96); border-left: 2px solid rgb(168, 72, 96); }
+#days { background-image: url(/assets/templates/ourwedding/batch-003/86e44da3bed9760279e5ff5e.png); background-size: contain; background-position: center center; background-repeat: no-repeat; }
+#maps .google-maps { width: 90%; margin: 0px 5%; padding-top: 1rem !important; }
+#maps { padding-top: 2rem !important; }
+#adressWrapper { margin-top: 2rem; }
+#countdown .wrapBtn { padding-bottom: 1rem; }
+#list-rundown { border-width: 40px; border-style: solid; border-image: url(/assets/templates/ourwedding/batch-003/b455a62fcf651f8c805cdf70.png) 23% / 1 / 0 repeat; margin: 3rem 0px; }
+#wishes { background-image: url(/assets/templates/ourwedding/batch-003/9b0237154a1189f3240d92f9.png); }
+.wish_noimage_wrap { background: rgb(168, 72, 96); width: 90%; margin: 0.5rem auto; padding-top: 10px; padding-bottom: 10px; box-shadow: rgba(128, 128, 128, 0.68) 2px 3px 7px 0px; }
+.moment-list { padding-top: 1rem; }
+.wish_noimage_wrap p { color: rgb(248, 244, 237) !important; }
+.wishes { background: rgb(248, 244, 237); width: 90%; margin: 0.5rem auto; padding-top: 10px; padding-bottom: 10px; box-shadow: rgba(128, 128, 128, 0.68) 2px 3px 7px 0px; }
+#rsvp { background: rgb(168, 72, 96); width: 90%; margin: 2rem 5%; }
+#rsvp p { color: rgb(248, 244, 237); }

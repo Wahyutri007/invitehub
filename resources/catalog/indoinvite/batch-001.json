@@ -1,0 +1,3908 @@
+[
+  {
+    "source_id": 161,
+    "name": "Super-Classic",
+    "category": "floral",
+    "source_url": "https://indoinvite.com/s/1952/undangan/161?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-161.webp",
+    "accent_color": "#ae8f7a",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/indoinvite/media/ccf074f7402fe402964c.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#2e2e2e",
+        "heading_color": "#212121",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": {
+          "width": 180,
+          "height": 180,
+          "radius": "100px"
+        },
+        "layers": [
+          {
+            "x": 19.231,
+            "y": 10.467,
+            "width": 51.637,
+            "opacity": 1,
+            "rotation": -20,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/2ee454b5d2f2bcaa3f8e.webp"
+          },
+          {
+            "x": 80.769,
+            "y": 10.467,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/af471edc5ad61320fa26.webp"
+          },
+          {
+            "x": 19.231,
+            "y": 89.533,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/81b49ab4d50f325cd721.webp"
+          },
+          {
+            "x": 80.769,
+            "y": 89.533,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/0b6ec41e07f554e9155f.webp"
+          }
+        ]
+      },
+      "couple": {
+        "background_image": "assets/images/indoinvite/media/ccf074f7402fe402964c.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#212121",
+        "heading_color": "#212121",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 30,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 19.231,
+            "y": 6.27,
+            "width": 51.637,
+            "opacity": 1,
+            "rotation": -20,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/2ee454b5d2f2bcaa3f8e.webp"
+          },
+          {
+            "x": 80.769,
+            "y": 6.27,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/af471edc5ad61320fa26.webp"
+          }
+        ]
+      },
+      "events": {
+        "background_image": "assets/images/indoinvite/media/ccf074f7402fe402964c.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#2e2e2e",
+        "heading_color": "#212121",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 19.231,
+            "y": 95.527,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/81b49ab4d50f325cd721.webp"
+          },
+          {
+            "x": 80.769,
+            "y": 95.527,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/0b6ec41e07f554e9155f.webp"
+          }
+        ]
+      },
+      "story": {
+        "background_image": "",
+        "background_color": "#ae8f7a",
+        "text_color": "#2e2e2e",
+        "heading_color": "#212121",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 45,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "",
+        "background_color": "#ae8f7a",
+        "text_color": "#2e2e2e",
+        "heading_color": "#212121",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "assets/images/indoinvite/media/ccf074f7402fe402964c.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#393939",
+        "heading_color": "#212121",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "assets/images/indoinvite/media/ccf074f7402fe402964c.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#2e2e2e",
+        "heading_color": "#212121",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 32,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "footer": {
+        "background_image": "assets/images/indoinvite/media/26466077cf2fb3bc4240.webp",
+        "background_color": "#ae8f7a",
+        "text_color": "#2e2e2e",
+        "heading_color": "#212121",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": {
+          "width": 180,
+          "height": 180,
+          "radius": "100px"
+        },
+        "layers": []
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 79,
+    "name": "Elegan-Grey",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/79?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-79.webp",
+    "accent_color": "#928573",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#000000",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 43,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "couple": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading_color": "#000000",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 45,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 72.496,
+            "y": 39.287,
+            "width": 54.992,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/8b544b3cabd698ae7bc2.webp"
+          },
+          {
+            "x": 27.496,
+            "y": 74.655,
+            "width": 54.992,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/947e5624f7d542c273ea.webp"
+          }
+        ]
+      },
+      "events": {
+        "background_image": "",
+        "background_color": "#e1d6c7",
+        "text_color": "#212121",
+        "heading_color": "#000000",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "story": {
+        "background_image": "",
+        "background_color": "#e1d6c7",
+        "text_color": "#212121",
+        "heading_color": "#000000",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 40,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "",
+        "background_color": "#b3a99c",
+        "text_color": "#272727",
+        "heading_color": "#303333",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "assets/images/indoinvite/media/e1e5fb7add667c1399b8.jpg",
+        "background_color": "#303333",
+        "text_color": "#393939",
+        "heading_color": "#212121",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#303333",
+        "heading_color": "#928573",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 191,
+    "name": "Elegan-Grey-C",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/191?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-191.webp",
+    "accent_color": "#776e62",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#0d0d0d",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 43,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "couple": {
+        "background_image": "",
+        "background_color": "#f6fbfd",
+        "text_color": "#0d0d0d",
+        "heading_color": "#353535",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "events": {
+        "background_image": "assets/images/indoinvite/media/e1e5fb7add667c1399b8.jpg",
+        "background_color": "#e1d6c7",
+        "text_color": "#272727",
+        "heading_color": "#212121",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "story": {
+        "background_image": "",
+        "background_color": "#f6fbfd",
+        "text_color": "#0d0d0d",
+        "heading_color": "#928573",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 40,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#f6fbfd",
+        "text_color": "#fffaf3",
+        "heading_color": "#fffaf3",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "",
+        "background_color": "#776e62",
+        "text_color": "#fffaf3",
+        "heading_color": "#ffffff",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "",
+        "background_color": "#776e62",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "footer": {
+        "background_image": "",
+        "background_color": "#776e62",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_font_key": "sans",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 114,
+    "name": "Blue-Flowers",
+    "category": "floral",
+    "source_url": "https://indoinvite.com/s/1952/undangan/114?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-114.webp",
+    "accent_color": "#005189",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/indoinvite/media/69a1f327f34bb754e6f2.webp",
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#005189",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 65,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 50,
+            "y": 39.988,
+            "width": 80.769,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/3a97034fd9d8925d6318.png"
+          },
+          {
+            "x": 50,
+            "y": 92.237,
+            "width": 100,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/29aaca0ac2cf32dd6c4a.webp"
+          }
+        ]
+      },
+      "couple": {
+        "background_image": "assets/images/indoinvite/media/cf9a224bcc86ffd44368.webp",
+        "background_color": "#ffffff",
+        "text_color": "#202020",
+        "heading_color": "#828282",
+        "title_font_key": "ii-dfb7a5052532",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 14,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 50,
+            "y": 43.376,
+            "width": 80.769,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/3a97034fd9d8925d6318.png"
+          }
+        ]
+      },
+      "events": {
+        "background_image": "assets/images/indoinvite/media/5b9607883519defd9722.webp",
+        "background_color": "#ffffff",
+        "text_color": "#005189",
+        "heading_color": "#000000",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "story": {
+        "background_image": "assets/images/indoinvite/media/69a1f327f34bb754e6f2.webp",
+        "background_color": "#ffffff",
+        "text_color": "#005189",
+        "heading_color": "#000000",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "assets/images/indoinvite/media/5b9607883519defd9722.webp",
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#000000",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 14,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "assets/images/indoinvite/media/5b9607883519defd9722.webp",
+        "background_color": "#ffffff",
+        "text_color": "#393939",
+        "heading_color": "#005189",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 55,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "assets/images/indoinvite/media/5b9607883519defd9722.webp",
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#005189",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 45,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "footer": {
+        "background_image": "assets/images/indoinvite/media/cf9a224bcc86ffd44368.webp",
+        "background_color": "#ffffff",
+        "text_color": "#005189",
+        "heading_color": "#005189",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 65,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 50,
+            "y": 47.626,
+            "width": 80.769,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/3a97034fd9d8925d6318.png"
+          }
+        ]
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 134,
+    "name": "Pandora-Classic",
+    "category": "floral",
+    "source_url": "https://indoinvite.com/s/1952/undangan/134?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-134.webp",
+    "accent_color": "#ae8f7a",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/indoinvite/media/ccf074f7402fe402964c.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#54595f",
+        "heading_color": "#986a52",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 19.231,
+            "y": 10.467,
+            "width": 51.637,
+            "opacity": 1,
+            "rotation": -20,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/2ee454b5d2f2bcaa3f8e.webp"
+          },
+          {
+            "x": 80.769,
+            "y": 10.467,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/af471edc5ad61320fa26.webp"
+          },
+          {
+            "x": 19.231,
+            "y": 89.533,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/81b49ab4d50f325cd721.webp"
+          },
+          {
+            "x": 80.769,
+            "y": 89.533,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/0b6ec41e07f554e9155f.webp"
+          }
+        ]
+      },
+      "couple": {
+        "background_image": "assets/images/indoinvite/media/ccf074f7402fe402964c.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#212121",
+        "heading_color": "#8a6b57",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 32,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 50,
+            "y": 60.764,
+            "width": 76.923,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/8363a4e7e5021b1529ff.webp"
+          }
+        ]
+      },
+      "events": {
+        "background_image": "assets/images/indoinvite/media/ccf074f7402fe402964c.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#54595f",
+        "heading_color": "#54595f",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 19.231,
+            "y": 4.409,
+            "width": 51.637,
+            "opacity": 1,
+            "rotation": -20,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/2ee454b5d2f2bcaa3f8e.webp"
+          },
+          {
+            "x": 80.769,
+            "y": 4.409,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/af471edc5ad61320fa26.webp"
+          }
+        ]
+      },
+      "story": {
+        "background_image": "assets/images/indoinvite/media/ccf074f7402fe402964c.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#54595f",
+        "heading_color": "#54595f",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 45,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "",
+        "background_color": "#ae8f7a",
+        "text_color": "#272727",
+        "heading_color": "#212121",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 40,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "assets/images/indoinvite/media/0075cc3caaac1b110808.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#393939",
+        "heading_color": "#986a52",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 32,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "assets/images/indoinvite/media/ccf074f7402fe402964c.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#54595f",
+        "heading_color": "#986a52",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 32,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "footer": {
+        "background_image": "assets/images/indoinvite/media/26466077cf2fb3bc4240.webp",
+        "background_color": "#986a52",
+        "text_color": "#586472",
+        "heading_color": "#986a52",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-83ccc055903e",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 198,
+    "name": "Elegan-Nature",
+    "category": "floral",
+    "source_url": "https://indoinvite.com/s/1952/undangan/198?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-198.webp",
+    "accent_color": "#46392e",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#e1e6ed",
+        "text_color": "#1e1f1e",
+        "heading_color": "#1e1f1e",
+        "title_font_key": "serif",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 7.385,
+            "y": 25.308,
+            "width": 110.769,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/49aff4e3222eca660c11.webp"
+          },
+          {
+            "x": 99.998,
+            "y": 16.038,
+            "width": 129.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/ab58617244d123701298.webp"
+          },
+          {
+            "x": -0.002,
+            "y": 78.964,
+            "width": 119.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/5a098bc8b81335e01aa5.webp"
+          },
+          {
+            "x": 95.385,
+            "y": 75.308,
+            "width": 110.769,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/49aff4e3222eca660c11.webp"
+          }
+        ]
+      },
+      "couple": {
+        "background_image": "",
+        "background_color": "#e1e6ed",
+        "text_color": "#1e1f1e",
+        "heading_color": "#1e1f1e",
+        "title_font_key": "ii-186eaafc5804",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 16,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "events": {
+        "background_image": "",
+        "background_color": "#e1e6ed",
+        "text_color": "#1e1f1e",
+        "heading_color": "#1e1f1e",
+        "title_font_key": "serif",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 96.498,
+            "y": 2.343,
+            "width": 43.903,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/690527cfe4c962e34de3.webp"
+          },
+          {
+            "x": 21,
+            "y": 4.5,
+            "width": 70,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/0fc5e9174fa8518ffa90.webp"
+          },
+          {
+            "x": 50,
+            "y": 12.532,
+            "width": 138.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/3061a0d522704bfb8374.webp"
+          },
+          {
+            "x": 42.552,
+            "y": 17.542,
+            "width": 47.38,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/49aff4e3222eca660c11.webp"
+          },
+          {
+            "x": 79.868,
+            "y": 16.996,
+            "width": 41.454,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/5a098bc8b81335e01aa5.webp"
+          },
+          {
+            "x": 33.079,
+            "y": 16.696,
+            "width": 26.647,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/0c9ce98bf396a95cb1be.webp"
+          },
+          {
+            "x": 50,
+            "y": 25.565,
+            "width": 138.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/3061a0d522704bfb8374.webp"
+          },
+          {
+            "x": 42.552,
+            "y": 30.574,
+            "width": 47.38,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/49aff4e3222eca660c11.webp"
+          },
+          {
+            "x": 79.868,
+            "y": 30.553,
+            "width": 41.454,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/5a098bc8b81335e01aa5.webp"
+          },
+          {
+            "x": 33.079,
+            "y": 30.601,
+            "width": 26.647,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/0c9ce98bf396a95cb1be.webp"
+          },
+          {
+            "x": 50,
+            "y": 39.471,
+            "width": 138.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/3061a0d522704bfb8374.webp"
+          },
+          {
+            "x": 42.552,
+            "y": 44.079,
+            "width": 47.38,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/49aff4e3222eca660c11.webp"
+          },
+          {
+            "x": 79.868,
+            "y": 43.533,
+            "width": 41.454,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/5a098bc8b81335e01aa5.webp"
+          },
+          {
+            "x": 33.079,
+            "y": 43.233,
+            "width": 26.647,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/0c9ce98bf396a95cb1be.webp"
+          }
+        ]
+      },
+      "story": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#1e1f1e",
+        "heading_color": "#1e1f1e",
+        "title_font_key": "serif",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#1e1f1e",
+        "heading_color": "#1e1f1e",
+        "title_font_key": "serif",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 40,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "",
+        "background_color": "#e1e6ed",
+        "text_color": "#393939",
+        "heading_color": "#1e1f1e",
+        "title_font_key": "serif",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "",
+        "background_color": "#e1e6ed",
+        "text_color": "#1e1f1e",
+        "heading_color": "#1e1f1e",
+        "title_font_key": "serif",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "footer": {
+        "background_image": "",
+        "background_color": "#e1e6ed",
+        "text_color": "#1e1f1e",
+        "heading_color": "#1e1f1e",
+        "title_font_key": "serif",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 50,
+            "y": 5.52,
+            "width": 200,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/3061a0d522704bfb8374.webp"
+          },
+          {
+            "x": 97.002,
+            "y": 94.907,
+            "width": 25.994,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/0c9ce98bf396a95cb1be.webp"
+          },
+          {
+            "x": 56.002,
+            "y": 99.42,
+            "width": 19.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/847d1d417552c0d44953.webp"
+          },
+          {
+            "x": 88.002,
+            "y": 100,
+            "width": 39.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/690527cfe4c962e34de3.webp"
+          },
+          {
+            "x": 2.998,
+            "y": 94.907,
+            "width": 25.994,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/0c9ce98bf396a95cb1be.webp"
+          },
+          {
+            "x": 43.998,
+            "y": 99.42,
+            "width": 19.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/847d1d417552c0d44953.webp"
+          },
+          {
+            "x": 11.998,
+            "y": 100,
+            "width": 39.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/690527cfe4c962e34de3.webp"
+          }
+        ]
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 166,
+    "name": "Luxury-Burgundy-C",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/166?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-166.webp",
+    "accent_color": "#000000",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#531212",
+        "text_color": "#f0ece2",
+        "heading_color": "#f0ece2",
+        "title_font_key": "ii-cb48108ea0d1",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "couple": {
+        "background_image": "assets/images/indoinvite/media/573aa010de8b6306ad2a.jpg",
+        "background_color": "#f0ece2",
+        "text_color": "#161616",
+        "heading_color": "#531212",
+        "title_font_key": "ii-cb48108ea0d1",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 45,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "events": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#e3ded0",
+        "text_color": "#ffffff",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-cb48108ea0d1",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 45,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "story": {
+        "background_image": "assets/images/indoinvite/media/573aa010de8b6306ad2a.jpg",
+        "background_color": "#f0ece2",
+        "text_color": "#212121",
+        "heading_color": "#531212",
+        "title_font_key": "ii-cb48108ea0d1",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 40,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "assets/images/indoinvite/media/573aa010de8b6306ad2a.jpg",
+        "background_color": "#f0ece2",
+        "text_color": "#272727",
+        "heading_color": "#531212",
+        "title_font_key": "ii-cb48108ea0d1",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "",
+        "background_color": "#531212",
+        "text_color": "#fffaf3",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-cb48108ea0d1",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "",
+        "background_color": "#531212",
+        "text_color": "#f0ece2",
+        "heading_color": "#f0ece2",
+        "title_font_key": "ii-cb48108ea0d1",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 91,
+    "name": "Elegan-Gold",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/91?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-91.webp",
+    "accent_color": "#ae814c",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/indoinvite/media/d5e53bb86652fae8b609.jpg",
+        "background_color": "#fdf9f6",
+        "text_color": "#212121",
+        "heading_color": "#8b703a",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 40,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 50,
+            "y": 32.901,
+            "width": 64.103,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c6c1860c7fb932840d57.webp"
+          }
+        ]
+      },
+      "couple": {
+        "background_image": "assets/images/indoinvite/media/94a635a5556fa409133b.jpg",
+        "background_color": "#fdf9f6",
+        "text_color": "#212121",
+        "heading_color": "#8b703a",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 30,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 27.564,
+            "y": 5.981,
+            "width": 55.128,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/8c7bdc3c6df425c76499.webp"
+          },
+          {
+            "x": 82.051,
+            "y": 13.245,
+            "width": 35.897,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/89b986139f3dba4cc89d.webp"
+          },
+          {
+            "x": 50,
+            "y": 52.48,
+            "width": 76.923,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c6c1860c7fb932840d57.webp"
+          },
+          {
+            "x": 20.513,
+            "y": 92.475,
+            "width": 41.026,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/18cbc27020d7a0afb760.webp"
+          },
+          {
+            "x": 67.949,
+            "y": 94.001,
+            "width": 64.103,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/73e84b58c8c6084b9a2e.webp"
+          }
+        ]
+      },
+      "events": {
+        "background_image": "assets/images/indoinvite/media/29c48e5723a09742a4e9.jpg",
+        "background_color": "#fdf9f6",
+        "text_color": "#000000",
+        "heading_color": "#8b703a",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "story": {
+        "background_image": "assets/images/indoinvite/media/9d844d63c60128ef61b6.jpg",
+        "background_color": "#fdf9f6",
+        "text_color": "#212121",
+        "heading_color": "#000000",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "assets/images/indoinvite/media/9d844d63c60128ef61b6.jpg",
+        "background_color": "#8b703a",
+        "text_color": "#272727",
+        "heading_color": "#8b703a",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 30,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "assets/images/indoinvite/media/94a635a5556fa409133b.jpg",
+        "background_color": "#8b703a",
+        "text_color": "#393939",
+        "heading_color": "#8b703a",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 30,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "assets/images/indoinvite/media/13189cfb01480de31b10.webp",
+        "background_color": "#ffffff",
+        "text_color": "#272727",
+        "heading_color": "#000000",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 30,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "footer": {
+        "background_image": "assets/images/indoinvite/media/13189cfb01480de31b10.webp",
+        "background_color": "#ffffff",
+        "text_color": "#272727",
+        "heading_color": "#000000",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 30,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 30.128,
+            "y": 4.633,
+            "width": 60.256,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/8c7bdc3c6df425c76499.webp"
+          }
+        ]
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 32,
+    "name": "Bee-Classic",
+    "category": "floral",
+    "source_url": "https://indoinvite.com/s/1952/undangan/32?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-32.webp",
+    "accent_color": "#ae814c",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/indoinvite/media/899b18e4e2c4defe089b.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#303333",
+        "heading_color": "#303333",
+        "title_font_key": "ii-50034e327aef",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 28,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 19.231,
+            "y": 7.253,
+            "width": 46.879,
+            "opacity": 1,
+            "rotation": -20,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/d67f0febbe28fd274828.webp"
+          },
+          {
+            "x": 80.769,
+            "y": 7.253,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/4fe8b13e957862d6b4ba.webp"
+          },
+          {
+            "x": 19.231,
+            "y": 87.578,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/bae74b171efdb6e1b03a.webp"
+          },
+          {
+            "x": 80.769,
+            "y": 87.578,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/f66f1a41b22989add09c.webp"
+          }
+        ]
+      },
+      "couple": {
+        "background_image": "assets/images/indoinvite/media/899b18e4e2c4defe089b.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#212121",
+        "heading_color": "#303333",
+        "title_font_key": "ii-50034e327aef",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 30,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 19.231,
+            "y": 91.532,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/bae74b171efdb6e1b03a.webp"
+          },
+          {
+            "x": 80.769,
+            "y": 91.532,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/f66f1a41b22989add09c.webp"
+          }
+        ]
+      },
+      "events": {
+        "background_image": "assets/images/indoinvite/media/bf4ea47db3401201a58a.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#303333",
+        "heading_color": "#000000",
+        "title_font_key": "ii-50034e327aef",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 19.231,
+            "y": 2.944,
+            "width": 46.879,
+            "opacity": 1,
+            "rotation": -20,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/d67f0febbe28fd274828.webp"
+          },
+          {
+            "x": 80.769,
+            "y": 2.944,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/4fe8b13e957862d6b4ba.webp"
+          },
+          {
+            "x": 19.231,
+            "y": 94.958,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/bae74b171efdb6e1b03a.webp"
+          },
+          {
+            "x": 80.769,
+            "y": 94.958,
+            "width": 38.462,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "sway",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/f66f1a41b22989add09c.webp"
+          }
+        ]
+      },
+      "story": {
+        "background_image": "assets/images/indoinvite/media/bf4ea47db3401201a58a.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#303333",
+        "heading_color": "#000000",
+        "title_font_key": "ii-50034e327aef",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#272727",
+        "heading_color": "#303333",
+        "title_font_key": "ii-50034e327aef",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 30,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#393939",
+        "heading_color": "#303333",
+        "title_font_key": "ii-50034e327aef",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 30,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "assets/images/indoinvite/media/bf4ea47db3401201a58a.webp",
+        "background_color": "#fdf9f6",
+        "text_color": "#303333",
+        "heading_color": "#000000",
+        "title_font_key": "ii-50034e327aef",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 30,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 113,
+    "name": "Luxury-burgundy",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/113?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-113.webp",
+    "accent_color": "#000000",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#2f2f30",
+        "text_color": "#f0ece2",
+        "heading_color": "#f0ece2",
+        "title_font_key": "ii-cb48108ea0d1",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 43,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "couple": {
+        "background_image": "assets/images/indoinvite/media/573aa010de8b6306ad2a.jpg",
+        "background_color": "#f0ece2",
+        "text_color": "#212121",
+        "heading_color": "#212121",
+        "title_font_key": "ii-cb48108ea0d1",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 45,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "events": {
+        "background_image": "assets/images/indoinvite/media/573aa010de8b6306ad2a.jpg",
+        "background_color": "#e3ded0",
+        "text_color": "#2f2f30",
+        "heading_color": "#000000",
+        "title_font_key": "ii-cb48108ea0d1",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "story": {
+        "background_image": "assets/images/indoinvite/media/573aa010de8b6306ad2a.jpg",
+        "background_color": "#e3ded0",
+        "text_color": "#2f2f30",
+        "heading_color": "#000000",
+        "title_font_key": "ii-cb48108ea0d1",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 40,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "",
+        "background_color": "#f0e7cf",
+        "text_color": "#272727",
+        "heading_color": "#020b0f",
+        "title_font_key": "ii-cb48108ea0d1",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "",
+        "background_color": "#541b1f",
+        "text_color": "#fffaf3",
+        "heading_color": "#f0ece2",
+        "title_font_key": "ii-cb48108ea0d1",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "assets/images/indoinvite/media/573aa010de8b6306ad2a.jpg",
+        "background_color": "#2f2f30",
+        "text_color": "#2f2f30",
+        "heading_color": "#4c0101",
+        "title_font_key": "ii-cb48108ea0d1",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 523,
+    "name": "Luxury-Plum",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/523?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-523.webp",
+    "accent_color": "#f5ede1",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/indoinvite/media/18a5d1d1f5b3e8bd0762.webp",
+        "background_color": "#4a0606",
+        "text_color": "#e0a458",
+        "heading_color": "#f7f1e8",
+        "title_font_key": "ii-719ecb00d21c",
+        "body_font_key": "ii-52bb81e6ad70",
+        "title_size": 56,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 50,
+            "y": 48.213,
+            "width": 77.179,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/4b01211b89d0196a82ea.webp"
+          },
+          {
+            "x": 20.671,
+            "y": 41.03,
+            "width": 43.217,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/836c30a042c23d831f2e.webp"
+          },
+          {
+            "x": 77.009,
+            "y": 54.386,
+            "width": 44.764,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/b4b77f2e1b59b1cf140a.webp"
+          }
+        ]
+      },
+      "couple": {
+        "background_image": "assets/images/indoinvite/media/18a5d1d1f5b3e8bd0762.webp",
+        "background_color": "#4a0606",
+        "text_color": "#f7f1e8",
+        "heading_color": "#828282",
+        "title_font_key": "ii-52bb81e6ad70",
+        "body_font_key": "ii-a104061113d3",
+        "title_size": 16,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 50,
+            "y": 0.256,
+            "width": 100,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/683d9c1fc0deef3b674c.webp"
+          },
+          {
+            "x": 50,
+            "y": 15.133,
+            "width": 25.641,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c3bcbf74eaef8d0b37f5.webp"
+          }
+        ]
+      },
+      "events": {
+        "background_image": "assets/images/indoinvite/media/18a5d1d1f5b3e8bd0762.webp",
+        "background_color": "#4a0606",
+        "text_color": "#eadfd6",
+        "heading_color": "#f7f1e8",
+        "title_font_key": "ii-719ecb00d21c",
+        "body_font_key": "ii-52bb81e6ad70",
+        "title_size": 56,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 50,
+            "y": 0.144,
+            "width": 100,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/3caf889be5ba202a21ae.webp"
+          },
+          {
+            "x": 50,
+            "y": 10.407,
+            "width": 42.308,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c21812fa6cc46bc4db86.webp"
+          }
+        ]
+      },
+      "story": {
+        "background_image": "assets/images/indoinvite/media/18a5d1d1f5b3e8bd0762.webp",
+        "background_color": "#4a0606",
+        "text_color": "#eadfd6",
+        "heading_color": "#f7f1e8",
+        "title_font_key": "ii-719ecb00d21c",
+        "body_font_key": "ii-52bb81e6ad70",
+        "title_size": 56,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 50,
+            "y": 11.285,
+            "width": 48.079,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c21812fa6cc46bc4db86.webp"
+          }
+        ]
+      },
+      "gallery": {
+        "background_image": "assets/images/indoinvite/media/18a5d1d1f5b3e8bd0762.webp",
+        "background_color": "#4a0606",
+        "text_color": "#f7f1e8",
+        "heading_color": "#f7f1e8",
+        "title_font_key": "ii-719ecb00d21c",
+        "body_font_key": "ii-52bb81e6ad70",
+        "title_size": 56,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "assets/images/indoinvite/media/18a5d1d1f5b3e8bd0762.webp",
+        "background_color": "#4a0606",
+        "text_color": "#fffaf3",
+        "heading_color": "#f7f1e8",
+        "title_font_key": "ii-719ecb00d21c",
+        "body_font_key": "ii-52bb81e6ad70",
+        "title_size": 50,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "assets/images/indoinvite/media/5ffe81647be5bcab49eb.webp",
+        "background_color": "#4a0606",
+        "text_color": "#212121",
+        "heading_color": "#212121",
+        "title_font_key": "ii-719ecb00d21c",
+        "body_font_key": "ii-52bb81e6ad70",
+        "title_size": 56,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 50,
+            "y": 11.742,
+            "width": 47.009,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c21812fa6cc46bc4db86.webp"
+          },
+          {
+            "x": 50,
+            "y": 16.382,
+            "width": 22.222,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c3bcbf74eaef8d0b37f5.webp"
+          },
+          {
+            "x": 50,
+            "y": 31.995,
+            "width": 22.222,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c3bcbf74eaef8d0b37f5.webp"
+          },
+          {
+            "x": 50,
+            "y": 48.815,
+            "width": 22.222,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c3bcbf74eaef8d0b37f5.webp"
+          },
+          {
+            "x": 50,
+            "y": 63.806,
+            "width": 22.222,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c3bcbf74eaef8d0b37f5.webp"
+          }
+        ]
+      },
+      "footer": {
+        "background_image": "assets/images/indoinvite/media/5ffe81647be5bcab49eb.webp",
+        "background_color": "#4a0606",
+        "text_color": "#212121",
+        "heading_color": "#212121",
+        "title_font_key": "ii-719ecb00d21c",
+        "body_font_key": "ii-52bb81e6ad70",
+        "title_size": 56,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 50,
+            "y": 0.052,
+            "width": 100,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/683d9c1fc0deef3b674c.webp"
+          },
+          {
+            "x": 50,
+            "y": 31.147,
+            "width": 42.308,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c21812fa6cc46bc4db86.webp"
+          },
+          {
+            "x": 50,
+            "y": 33.127,
+            "width": 20,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c3bcbf74eaef8d0b37f5.webp"
+          },
+          {
+            "x": 50,
+            "y": 39.788,
+            "width": 20,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c3bcbf74eaef8d0b37f5.webp"
+          },
+          {
+            "x": 50,
+            "y": 46.963,
+            "width": 20,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c3bcbf74eaef8d0b37f5.webp"
+          },
+          {
+            "x": 50,
+            "y": 53.358,
+            "width": 20,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c3bcbf74eaef8d0b37f5.webp"
+          }
+        ]
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 522,
+    "name": "Soft-Adeline",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/522?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-522.webp",
+    "accent_color": "#000000",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#f1ece0",
+        "text_color": "#f1ece0",
+        "heading_color": "#f1ece0",
+        "title_font_key": "ii-112f82e7e7e2",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 36,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "couple": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#f1ece0",
+        "text_color": "#fffaf3",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-112f82e7e7e2",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 32,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "events": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#83706a",
+        "text_color": "#f1ece0",
+        "heading_color": "#f1ece0",
+        "title_font_key": "ii-112f82e7e7e2",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 34,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "story": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#83706a",
+        "text_color": "#fffaf3",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-186eaafc5804",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 16,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "",
+        "background_color": "#83706a",
+        "text_color": "#fffaf3",
+        "heading_color": "#f1ece0",
+        "title_font_key": "ii-112f82e7e7e2",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 34,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "",
+        "background_color": "#f1ece0",
+        "text_color": "#393939",
+        "heading_color": "#83706a",
+        "title_font_key": "ii-112f82e7e7e2",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 36,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "",
+        "background_color": "#f1ece0",
+        "text_color": "#3c3b38",
+        "heading_color": "#83706a",
+        "title_font_key": "ii-112f82e7e7e2",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 36,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "footer": {
+        "background_image": "",
+        "background_color": "#f1ece0",
+        "text_color": "#3c3b38",
+        "heading_color": "#83706a",
+        "title_font_key": "ii-112f82e7e7e2",
+        "body_font_key": "ii-186eaafc5804",
+        "title_size": 36,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 521,
+    "name": "Slide-Carousel-Brush",
+    "category": "slideshow",
+    "source_url": "https://indoinvite.com/s/1952/undangan/521?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-521.webp",
+    "accent_color": "#cb5b6d",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/indoinvite/media/144c03a97cddd139bca1.webp",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading_color": "#125378",
+        "title_font_key": "ii-abaae85b0c86",
+        "body_font_key": "ii-0b5dc29c799a",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 49.996,
+            "y": 5.049,
+            "width": 99.992,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/522ecde5e34c67444f93.webp"
+          },
+          {
+            "x": 6.41,
+            "y": 97.038,
+            "width": 12.821,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          },
+          {
+            "x": 22.5,
+            "y": 50,
+            "width": 45,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          },
+          {
+            "x": 77.5,
+            "y": 50,
+            "width": 45,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          },
+          {
+            "x": 22.5,
+            "y": 10.397,
+            "width": 45,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          },
+          {
+            "x": 77.5,
+            "y": 10.397,
+            "width": 45,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          },
+          {
+            "x": 22.5,
+            "y": 80.556,
+            "width": 45,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/cc5b68d63b2b82ee4ce3.webp"
+          },
+          {
+            "x": 77.5,
+            "y": 80.721,
+            "width": 45,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/de14211c435118884971.webp"
+          },
+          {
+            "x": 61.538,
+            "y": 23.697,
+            "width": 76.923,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          },
+          {
+            "x": 38.462,
+            "y": 23.697,
+            "width": 76.923,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          }
+        ]
+      },
+      "couple": {
+        "background_image": "assets/images/indoinvite/media/144c03a97cddd139bca1.webp",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading_color": "#125378",
+        "title_font_key": "ii-abaae85b0c86",
+        "body_font_key": "ii-0b5dc29c799a",
+        "title_size": 26,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "events": {
+        "background_image": "assets/images/indoinvite/media/144c03a97cddd139bca1.webp",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading_color": "#125378",
+        "title_font_key": "ii-abaae85b0c86",
+        "body_font_key": "ii-0b5dc29c799a",
+        "title_size": 24,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "story": {
+        "background_image": "assets/images/indoinvite/media/144c03a97cddd139bca1.webp",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading_color": "#125378",
+        "title_font_key": "ii-abaae85b0c86",
+        "body_font_key": "ii-0b5dc29c799a",
+        "title_size": 45,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "assets/images/indoinvite/media/144c03a97cddd139bca1.webp",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading_color": "#125378",
+        "title_font_key": "ii-abaae85b0c86",
+        "body_font_key": "ii-0b5dc29c799a",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "assets/images/indoinvite/media/144c03a97cddd139bca1.webp",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading_color": "#125378",
+        "title_font_key": "ii-abaae85b0c86",
+        "body_font_key": "ii-0b5dc29c799a",
+        "title_size": 30,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "assets/images/indoinvite/media/144c03a97cddd139bca1.webp",
+        "background_color": "#ffffff",
+        "text_color": "#252323",
+        "heading_color": "#125378",
+        "title_font_key": "ii-abaae85b0c86",
+        "body_font_key": "ii-0b5dc29c799a",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 520,
+    "name": "Slide-Carousel-Floral",
+    "category": "slideshow",
+    "source_url": "https://indoinvite.com/s/1952/undangan/520?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-520.webp",
+    "accent_color": "#062b5e",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/indoinvite/media/7a2042d19596ca2f9b39.webp",
+        "background_color": "#ffffff",
+        "text_color": "#fffaf3",
+        "heading_color": "#4982d2",
+        "title_font_key": "ii-abaae85b0c86",
+        "body_font_key": "ii-0b5dc29c799a",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 49.996,
+            "y": 9.519,
+            "width": 99.992,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/00446bdfa2444b514662.webp"
+          },
+          {
+            "x": 49.996,
+            "y": 92.406,
+            "width": 99.992,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/8a9bd642c55b1596802c.webp"
+          },
+          {
+            "x": 22.5,
+            "y": 50,
+            "width": 45,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          },
+          {
+            "x": 77.5,
+            "y": 50,
+            "width": 45,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          },
+          {
+            "x": 22.5,
+            "y": 10.397,
+            "width": 45,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          },
+          {
+            "x": 77.5,
+            "y": 10.397,
+            "width": 45,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          },
+          {
+            "x": 22.5,
+            "y": 89.603,
+            "width": 45,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          },
+          {
+            "x": 77.5,
+            "y": 89.603,
+            "width": 45,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          },
+          {
+            "x": 61.538,
+            "y": 23.697,
+            "width": 76.923,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          },
+          {
+            "x": 38.462,
+            "y": 23.697,
+            "width": 76.923,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp"
+          }
+        ]
+      },
+      "couple": {
+        "background_image": "assets/images/indoinvite/media/7a2042d19596ca2f9b39.webp",
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#4982d2",
+        "title_font_key": "ii-abaae85b0c86",
+        "body_font_key": "ii-0b5dc29c799a",
+        "title_size": 26,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "events": {
+        "background_image": "assets/images/indoinvite/media/7a2042d19596ca2f9b39.webp",
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#4982d2",
+        "title_font_key": "ii-abaae85b0c86",
+        "body_font_key": "ii-0b5dc29c799a",
+        "title_size": 24,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "story": {
+        "background_image": "assets/images/indoinvite/media/7a2042d19596ca2f9b39.webp",
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#4982d2",
+        "title_font_key": "ii-abaae85b0c86",
+        "body_font_key": "ii-0b5dc29c799a",
+        "title_size": 45,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "assets/images/indoinvite/media/7a2042d19596ca2f9b39.webp",
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#4982d2",
+        "title_font_key": "ii-abaae85b0c86",
+        "body_font_key": "ii-0b5dc29c799a",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "assets/images/indoinvite/media/7a2042d19596ca2f9b39.webp",
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#4982d2",
+        "title_font_key": "ii-abaae85b0c86",
+        "body_font_key": "ii-0b5dc29c799a",
+        "title_size": 30,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "assets/images/indoinvite/media/7a2042d19596ca2f9b39.webp",
+        "background_color": "#ffffff",
+        "text_color": "#fffaf3",
+        "heading_color": "#4982d2",
+        "title_font_key": "ii-abaae85b0c86",
+        "body_font_key": "ii-0b5dc29c799a",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 519,
+    "name": "Velvet-Majesty",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/519?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-519.webp",
+    "accent_color": "#4a0001",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#eeeeee",
+        "text_color": "#eeeeee",
+        "heading_color": "#eeeeee",
+        "title_font_key": "ii-42a7d50deda1",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 40,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "couple": {
+        "background_image": "",
+        "background_color": "#eeeeee",
+        "text_color": "#212121",
+        "heading_color": "#4a0001",
+        "title_font_key": "ii-301b350750af",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 45,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "events": {
+        "background_image": "",
+        "background_color": "#4a0001",
+        "text_color": "#eeeeee",
+        "heading_color": "#eeeeee",
+        "title_font_key": "ii-42a7d50deda1",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "story": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#eeeeee",
+        "text_color": "#fffaf3",
+        "heading_color": "#eeeeee",
+        "title_font_key": "ii-42a7d50deda1",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 48,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#eeeeee",
+        "text_color": "#fffaf3",
+        "heading_color": "#eeeeee",
+        "title_font_key": "ii-42a7d50deda1",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 32,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "",
+        "background_color": "#eeeeee",
+        "text_color": "#393939",
+        "heading_color": "#4a0001",
+        "title_font_key": "ii-42a7d50deda1",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "",
+        "background_color": "#4a0001",
+        "text_color": "#eeeeee",
+        "heading_color": "#eeeeee",
+        "title_font_key": "ii-42a7d50deda1",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "footer": {
+        "background_image": "",
+        "background_color": "#eeeeee",
+        "text_color": "#393939",
+        "heading_color": "#4a0001",
+        "title_font_key": "ii-42a7d50deda1",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 518,
+    "name": "Royale-Primary",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/518?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-518.webp",
+    "accent_color": "#b8860b",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/indoinvite/media/84f6f6bf8a6a5bcadcee.webp",
+        "background_color": "#000000",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_font_key": "ii-b0cccdd90fa4",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": {
+          "width": 158,
+          "height": 230,
+          "radius": "200px"
+        },
+        "layers": [
+          {
+            "x": 20.002,
+            "y": 83.168,
+            "width": 39.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/fd59124854c8a00d9a7e.webp"
+          },
+          {
+            "x": 79.998,
+            "y": 83.168,
+            "width": 39.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/fd59124854c8a00d9a7e.webp"
+          }
+        ]
+      },
+      "couple": {
+        "background_image": "assets/images/indoinvite/media/056c36b09c6207782025.webp",
+        "background_color": "#000000",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_font_key": "ii-b0cccdd90fa4",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 32,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 49.996,
+            "y": 3.327,
+            "width": 99.992,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/dc18493628a6da6090c2.webp"
+          },
+          {
+            "x": 3.143,
+            "y": 87.444,
+            "width": 54.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/7265a43c828739197ac7.webp"
+          },
+          {
+            "x": 96.857,
+            "y": 87.444,
+            "width": 54.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/7265a43c828739197ac7.webp"
+          }
+        ]
+      },
+      "events": {
+        "background_image": "assets/images/indoinvite/media/056c36b09c6207782025.webp",
+        "background_color": "#000000",
+        "text_color": "#fffaf3",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-b0cccdd90fa4",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 49.996,
+            "y": 1.78,
+            "width": 99.992,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/dc18493628a6da6090c2.webp"
+          },
+          {
+            "x": 23.502,
+            "y": 94.775,
+            "width": 46.995,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/fd59124854c8a00d9a7e.webp"
+          },
+          {
+            "x": 76.498,
+            "y": 94.775,
+            "width": 46.995,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/fd59124854c8a00d9a7e.webp"
+          }
+        ]
+      },
+      "story": {
+        "background_image": "assets/images/indoinvite/media/a4b5467368dda5f4fb90.webp",
+        "background_color": "#000000",
+        "text_color": "#828282",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-b0cccdd90fa4",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 48,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "assets/images/indoinvite/media/a4b5467368dda5f4fb90.webp",
+        "background_color": "#000000",
+        "text_color": "#828282",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-b0cccdd90fa4",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 32,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "assets/images/indoinvite/media/a4b5467368dda5f4fb90.webp",
+        "background_color": "#000000",
+        "text_color": "#fffaf3",
+        "heading_color": "#ffffff",
+        "title_font_key": "ii-b0cccdd90fa4",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "assets/images/indoinvite/media/056c36b09c6207782025.webp",
+        "background_color": "#000000",
+        "text_color": "#fffaf3",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-b0cccdd90fa4",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "footer": {
+        "background_image": "assets/images/indoinvite/media/a4b5467368dda5f4fb90.webp",
+        "background_color": "#000000",
+        "text_color": "#fffaf3",
+        "heading_color": "#ffffff",
+        "title_font_key": "ii-b0cccdd90fa4",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 49.996,
+            "y": 3.663,
+            "width": 99.992,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/dc18493628a6da6090c2.webp"
+          },
+          {
+            "x": 3.143,
+            "y": 87.469,
+            "width": 54.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/fd59124854c8a00d9a7e.webp"
+          },
+          {
+            "x": 96.857,
+            "y": 87.469,
+            "width": 54.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/fd59124854c8a00d9a7e.webp"
+          }
+        ]
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 517,
+    "name": "Pink-Victoria",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/517?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-517.webp",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/indoinvite/media/bf2df0367245dc8f6f17.webp",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading_color": "#000000",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 35,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 14.806,
+            "y": 36.264,
+            "width": 44.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/54e02de3c9f1c3ba7352.webp"
+          },
+          {
+            "x": 85.194,
+            "y": 36.264,
+            "width": 44.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/54e02de3c9f1c3ba7352.webp"
+          },
+          {
+            "x": 50,
+            "y": 47.478,
+            "width": 65,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c3782b67d9e1b8782908.webp"
+          }
+        ]
+      },
+      "couple": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#212121",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 30,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "events": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading_color": "#000000",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "story": {
+        "background_image": "assets/images/indoinvite/media/bf2df0367245dc8f6f17.webp",
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#000000",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 48,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "assets/images/indoinvite/media/bf2df0367245dc8f6f17.webp",
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#212121",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 32,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "assets/images/indoinvite/media/bf2df0367245dc8f6f17.webp",
+        "background_color": "#ffffff",
+        "text_color": "#393939",
+        "heading_color": "#212121",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading_color": "#000000",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "footer": {
+        "background_image": "assets/images/indoinvite/media/bf2df0367245dc8f6f17.webp",
+        "background_color": "#ffffff",
+        "text_color": "#393939",
+        "heading_color": "#212121",
+        "title_font_key": "ii-389145343210",
+        "body_font_key": "ii-d339f720de1f",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 516,
+    "name": "Bali-Grast",
+    "category": "nusantara",
+    "source_url": "https://indoinvite.com/s/1952/undangan/516?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-516.webp",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#222222",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_font_key": "ii-e718b2dd3e0a",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 40,
+        "photo_background": true,
+        "photo": {
+          "width": 158,
+          "height": 229,
+          "radius": "200px"
+        },
+        "layers": []
+      },
+      "couple": {
+        "background_image": "",
+        "background_color": "#222222",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_font_key": "ii-e718b2dd3e0a",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 32,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": -4.617,
+            "y": 4.045,
+            "width": 59.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/95cdcbdd456a328f3911.webp"
+          },
+          {
+            "x": 104.617,
+            "y": 4.045,
+            "width": 59.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/95cdcbdd456a328f3911.webp"
+          }
+        ]
+      },
+      "events": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#222222",
+        "heading_color": "#222222",
+        "title_font_key": "ii-e718b2dd3e0a",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "story": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#ffffff",
+        "text_color": "#fffaf3",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-e718b2dd3e0a",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 48,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#ffffff",
+        "text_color": "#fffaf3",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-e718b2dd3e0a",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 32,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "",
+        "background_color": "#222222",
+        "text_color": "#fffaf3",
+        "heading_color": "#ffffff",
+        "title_font_key": "ii-e718b2dd3e0a",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#222222",
+        "heading_color": "#222222",
+        "title_font_key": "ii-e718b2dd3e0a",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "footer": {
+        "background_image": "",
+        "background_color": "#222222",
+        "text_color": "#fffaf3",
+        "heading_color": "#ffffff",
+        "title_font_key": "ii-e718b2dd3e0a",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 42,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": -4.617,
+            "y": 4.139,
+            "width": 59.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/95cdcbdd456a328f3911.webp"
+          },
+          {
+            "x": 104.617,
+            "y": 4.139,
+            "width": 59.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/95cdcbdd456a328f3911.webp"
+          },
+          {
+            "x": 48.712,
+            "y": 96.958,
+            "width": 99.988,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/032b5eb8decfe7b0c473.webp"
+          }
+        ]
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 515,
+    "name": "Chic-Blue",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/515?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-515.webp",
+    "accent_color": "#212121",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#212121",
+        "title_font_key": "ii-a26c44620cb9",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 32,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 49.998,
+            "y": 15.868,
+            "width": 99.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/27e73b48a33fdb0742e4.webp"
+          },
+          {
+            "x": 17.997,
+            "y": 6.662,
+            "width": 21.995,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/63a67b15841ee98f71bd.webp"
+          },
+          {
+            "x": 80.499,
+            "y": 7.409,
+            "width": 24.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/a055a8d5731d7eecea6e.webp"
+          },
+          {
+            "x": 10.495,
+            "y": 44.557,
+            "width": 14.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/63a67b15841ee98f71bd.webp"
+          },
+          {
+            "x": 89.505,
+            "y": 44.557,
+            "width": 14.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/63a67b15841ee98f71bd.webp"
+          },
+          {
+            "x": 73.496,
+            "y": 9.793,
+            "width": 54.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/e488866ea1cd16c1fb14.png"
+          },
+          {
+            "x": 31.997,
+            "y": 28.906,
+            "width": 65.99,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/a0071c1826572188ee48.png"
+          },
+          {
+            "x": 72.498,
+            "y": 7.936,
+            "width": 9.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/6309a873ed65d573d3e7.png"
+          },
+          {
+            "x": 19.493,
+            "y": 35.565,
+            "width": 7.993,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/6309a873ed65d573d3e7.png"
+          },
+          {
+            "x": 65.002,
+            "y": 49.417,
+            "width": 8.994,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/6309a873ed65d573d3e7.png"
+          },
+          {
+            "x": 49.998,
+            "y": 90.25,
+            "width": 99.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/dfbaa4bf86524a3201f8.png"
+          },
+          {
+            "x": 0.499,
+            "y": 80.039,
+            "width": 14.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/6309a873ed65d573d3e7.png"
+          },
+          {
+            "x": 89.499,
+            "y": 93.303,
+            "width": 11.995,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/6309a873ed65d573d3e7.png"
+          },
+          {
+            "x": 24.501,
+            "y": 99.679,
+            "width": 49.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/c988474489d3c746001b.png"
+          },
+          {
+            "x": 75.497,
+            "y": 99.724,
+            "width": 50,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/257f37cb737dafd3e1c2.png"
+          },
+          {
+            "x": 49.998,
+            "y": 29.881,
+            "width": 55.244,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/8e04300a75f40a778aeb.png"
+          }
+        ]
+      },
+      "couple": {
+        "background_image": "assets/images/indoinvite/media/013cfe89e386d9ce5bf4.png",
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#233663",
+        "title_font_key": "ii-a26c44620cb9",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 25,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 49.996,
+            "y": 7.788,
+            "width": 99.992,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/d2b281d5d9299990cdd9.png"
+          },
+          {
+            "x": 17.999,
+            "y": 12.345,
+            "width": 44.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/b9764f3c537d01c9cf54.png"
+          },
+          {
+            "x": 78.996,
+            "y": 46.826,
+            "width": 44.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/22c62ce52ee4cf921c8f.png"
+          },
+          {
+            "x": 11,
+            "y": 19.113,
+            "width": 19.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/63a67b15841ee98f71bd.webp"
+          },
+          {
+            "x": 89,
+            "y": 54.242,
+            "width": 19.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/63a67b15841ee98f71bd.webp"
+          }
+        ]
+      },
+      "events": {
+        "background_image": "",
+        "background_color": "#233663",
+        "text_color": "#fffaf3",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-a26c44620cb9",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 48,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 78.996,
+            "y": 17.705,
+            "width": 44.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/22c62ce52ee4cf921c8f.png"
+          },
+          {
+            "x": 17.999,
+            "y": 80.135,
+            "width": 44.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/b9764f3c537d01c9cf54.png"
+          },
+          {
+            "x": 89,
+            "y": 20.509,
+            "width": 19.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/63a67b15841ee98f71bd.webp"
+          },
+          {
+            "x": 11,
+            "y": 82.53,
+            "width": 19.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/63a67b15841ee98f71bd.webp"
+          },
+          {
+            "x": 21.004,
+            "y": 1.748,
+            "width": 44.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/22c62ce52ee4cf921c8f.png"
+          }
+        ]
+      },
+      "story": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#ffffff",
+        "text_color": "#fffaf3",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-a26c44620cb9",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 32,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "assets/images/category-covers/wedding.jpg",
+        "background_color": "#ffffff",
+        "text_color": "#fffaf3",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-a26c44620cb9",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 48,
+        "photo_background": true,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "assets/images/indoinvite/media/013cfe89e386d9ce5bf4.png",
+        "background_color": "#ffffff",
+        "text_color": "#393939",
+        "heading_color": "#212121",
+        "title_font_key": "ii-a26c44620cb9",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 48,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "",
+        "background_color": "#233663",
+        "text_color": "#fffaf3",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-a26c44620cb9",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 48,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "footer": {
+        "background_image": "assets/images/indoinvite/media/013cfe89e386d9ce5bf4.png",
+        "background_color": "#ffffff",
+        "text_color": "#393939",
+        "heading_color": "#212121",
+        "title_font_key": "ii-a26c44620cb9",
+        "body_font_key": "ii-a39a7ffad4a3",
+        "title_size": 48,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 49.996,
+            "y": 7.092,
+            "width": 99.992,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/d2b281d5d9299990cdd9.png"
+          },
+          {
+            "x": 17.999,
+            "y": 11.241,
+            "width": 44.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/b9764f3c537d01c9cf54.png"
+          },
+          {
+            "x": 78.996,
+            "y": 42.639,
+            "width": 44.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/22c62ce52ee4cf921c8f.png"
+          },
+          {
+            "x": 11,
+            "y": 17.404,
+            "width": 19.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/63a67b15841ee98f71bd.webp"
+          },
+          {
+            "x": 89,
+            "y": 49.392,
+            "width": 19.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/63a67b15841ee98f71bd.webp"
+          }
+        ]
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  },
+  {
+    "source_id": 514,
+    "name": "Eternal-Voyage",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/514?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-514.webp",
+    "accent_color": "#000000",
+    "sections": {
+      "cover": {
+        "background_image": "assets/images/indoinvite/media/9253ae791a55bd51871b.webp",
+        "background_color": "#5b030a",
+        "text_color": "#ffffff",
+        "heading_color": "#f7f298",
+        "title_font_key": "ii-c84c80163560",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 40,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 19.742,
+            "y": 6.776,
+            "width": 39.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/5c5dbe3ce2d983204514.webp"
+          },
+          {
+            "x": 49.996,
+            "y": 87.48,
+            "width": 99.992,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/920505552e262c782bd6.webp"
+          }
+        ]
+      },
+      "couple": {
+        "background_image": "assets/images/indoinvite/media/a4b5467368dda5f4fb90.webp",
+        "background_color": "#5b030a",
+        "text_color": "#ffffff",
+        "heading_color": "#f7f298",
+        "title_font_key": "ii-c84c80163560",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 24,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 19.742,
+            "y": 2.747,
+            "width": 39.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/5c5dbe3ce2d983204514.webp"
+          },
+          {
+            "x": 80.254,
+            "y": 95.627,
+            "width": 39.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/46737152ee36c9eeda0f.webp"
+          }
+        ]
+      },
+      "events": {
+        "background_image": "assets/images/indoinvite/media/a4b5467368dda5f4fb90.webp",
+        "background_color": "#5b030a",
+        "text_color": "#ffffff",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-c84c80163560",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 40,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 19.742,
+            "y": 2.003,
+            "width": 39.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/5c5dbe3ce2d983204514.webp"
+          },
+          {
+            "x": 80.254,
+            "y": 97.09,
+            "width": 39.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/46737152ee36c9eeda0f.webp"
+          }
+        ]
+      },
+      "story": {
+        "background_image": "assets/images/indoinvite/media/a4b5467368dda5f4fb90.webp",
+        "background_color": "#5b030a",
+        "text_color": "#fffaf3",
+        "heading_color": "#f7f298",
+        "title_font_key": "ii-c84c80163560",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 32,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gallery": {
+        "background_image": "assets/images/indoinvite/media/a4b5467368dda5f4fb90.webp",
+        "background_color": "#5b030a",
+        "text_color": "#ffffff",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-c84c80163560",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 40,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "rsvp": {
+        "background_image": "assets/images/indoinvite/media/a4b5467368dda5f4fb90.webp",
+        "background_color": "#5b030a",
+        "text_color": "#fffaf3",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-c84c80163560",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 40,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "gifts": {
+        "background_image": "assets/images/indoinvite/media/a4b5467368dda5f4fb90.webp",
+        "background_color": "#5b030a",
+        "text_color": "#ffffff",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-c84c80163560",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 40,
+        "photo_background": false,
+        "photo": null,
+        "layers": []
+      },
+      "footer": {
+        "background_image": "assets/images/indoinvite/media/a4b5467368dda5f4fb90.webp",
+        "background_color": "#5b030a",
+        "text_color": "#fffaf3",
+        "heading_color": "#fffaf3",
+        "title_font_key": "ii-c84c80163560",
+        "body_font_key": "ii-dfb7a5052532",
+        "title_size": 40,
+        "photo_background": false,
+        "photo": null,
+        "layers": [
+          {
+            "x": 19.742,
+            "y": 3.741,
+            "width": 39.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/5c5dbe3ce2d983204514.webp"
+          },
+          {
+            "x": 80.254,
+            "y": 94.565,
+            "width": 39.996,
+            "opacity": 1,
+            "rotation": 0,
+            "flipX": false,
+            "animation": "none",
+            "zIndex": 2,
+            "src": "assets/images/indoinvite/media/46737152ee36c9eeda0f.webp"
+          }
+        ]
+      }
+    },
+    "adaptation": "Native editable blocks and local artwork; demo photographs replaced with local sample media; animations adapted to the local builder.",
+    "preview_origin": "local-source-browser-render"
+  }
+]

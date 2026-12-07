@@ -37,7 +37,9 @@ class InvitationTemplateCatalogTest extends TestCase
             $this->assertGreaterThanOrEqual(12, count($blocks));
             $this->assertLessThanOrEqual(18, count($blocks));
             $this->assertNotSame('none', $cover['style']['frame']['preset']);
-            $this->assertNotSame('none', $cover['style']['opening']['preset']);
+            $this->assertNotEmpty($cover['style']['regionalScene']);
+            $this->assertSame('cinematic', $cover['style']['regionalMotion']);
+            $this->assertCount(5, $cover['style']['decorations']);
             $this->assertSame($template['background_image'], $cover['style']['backgroundImage']);
             $this->assertNotSame($template['preview_image'], $cover['style']['backgroundImage']);
 

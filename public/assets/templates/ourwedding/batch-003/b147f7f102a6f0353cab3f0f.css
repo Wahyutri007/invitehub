@@ -1,0 +1,27 @@
+.content-layout section h1 { font-size: 45px; }
+#countdown .wrapBtn { padding-bottom: 1rem; }
+.quotes { font-size: 16px !important; }
+#also_inviting li { color: rgb(186, 162, 135); }
+#quote .container { background-color: rgb(13, 13, 13); width: 90%; margin: 0px auto; padding: 0px; border: 2px dotted rgb(226, 188, 141); }
+#coupleProfile { background-image: url(/assets/templates/ourwedding/batch-003/89e60aca0e00b50a59476012.png), url(/assets/templates/ourwedding/batch-003/2c08bec722238328f876a25e.png); background-size: contain; background-repeat: no-repeat; background-position: center top, center bottom; padding-bottom: 0px; }
+#coupleProfile .cover { padding-bottom: 25px; }
+.female h4 b, .male h4 b { font-family: brittney-signature; font-weight: normal; font-size: 36px; }
+#galleries { background-image: url(/assets/templates/ourwedding/batch-003/35f68917789b7ea1f1384a9d.png); background-size: contain; }
+#minutes { border-right: 2px solid rgb(226, 188, 141); border-left: 2px solid rgb(226, 188, 141); }
+#countdown .btn-calendar, #countdown .btn-info { background: transparent; border: 1px solid rgb(226, 188, 141); color: rgb(226, 188, 141); }
+#countdown { background-image: url(/assets/templates/ourwedding/batch-003/35f68917789b7ea1f1384a9d.png); background-size: contain; background-repeat: no-repeat; padding-top: 10px !important; }
+#rsvp { border: 2px dotted rgb(226, 188, 141); width: 90%; margin: 2rem 5%; padding-bottom: 20px; }
+#rsvp .text-center { padding: 1rem; }
+#countdown .tgl-acara { margin-bottom: 2rem; }
+#countdown ul { margin-bottom: 2rem; }
+#maps { width: 90%; margin: 0px 5%; }
+#adressWrapper { margin: 2rem 0px; }
+#maps { padding-top: 1rem !important; }
+#list-rundown { padding-top: 30px; margin: 2rem 0px; background-image: url(/assets/templates/ourwedding/batch-003/89e60aca0e00b50a59476012.png), url(/assets/templates/ourwedding/batch-003/2c08bec722238328f876a25e.png); background-size: contain; background-repeat: no-repeat; background-position: center top, center bottom; }
+#weddingDetail { padding-bottom: 0px; }
+.rundown .item-rundown { margin-top: 0px !important; }
+.wrapBtn { margin-bottom: 1.5rem; }
+.wish_noimage_wrap { border: 2px dotted rgb(226, 188, 141); width: 90%; padding: 1rem 0px; margin-bottom: 2rem; }
+#wishes { background-image: url(/assets/templates/ourwedding/batch-003/35f68917789b7ea1f1384a9d.png); background-size: contain; }
+#widget .shape { display: block !important; }
+.shape-fill { fill: rgb(13, 13, 13); }

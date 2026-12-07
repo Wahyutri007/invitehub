@@ -1,0 +1,22 @@
+.countdown-title .title-child, .story-title .title-child, .title-gallery h1 .title-child { display: block; line-height: 1; text-transform: capitalize; font-size: 40px; opacity: 0.7; margin-left: 2rem; margin-top: -30px; }
+.owl-item.active .item a .img-ratio { top: -3.5rem; }
+@media screen and (max-width: 550px) {
+  .story-title h1, .title-gallery h1 { margin-bottom: 2rem !important; }
+  .story-title h1 .title-child, .title-gallery h1 .title-child { font-size: 40px; }
+  .story-title .story-title .title-child, .title-gallery .story-title .title-child { left: -71px; }
+  #gallery-slider .owl-stage .owl-item:nth-child(2n) .item a .img-ratio { transition: 0.4s ease-in-out; top: 0px; }
+  #gallery-slider .owl-stage .owl-item.active .item a .img-ratio { top: -3.5rem; }
+}
+#profile { padding: 3rem; }
+#profile .container:first-child .photoProfile-wrap .photo-wrap, #profile .container:first-child .photoProfile-wrap .photo-wrap img { border-bottom-right-radius: 50%; }
+#profile .container:first-child .photoProfile-wrap .photo-wrap .border { border-bottom-right-radius: 50%; left: -15px; }
+#profile .container:first-child .profile-detail h2 { top: 45px; }
+#profile .container:nth-child(2) { justify-content: flex-end; }
+#profile .container:nth-child(2) .photoProfile-wrap .photo-wrap, #profile .container:nth-child(2) .photoProfile-wrap .photo-wrap img { border-bottom-left-radius: 50%; }
+#profile .container:nth-child(2) .photoProfile-wrap .photo-wrap .border { border-bottom-left-radius: 50%; right: -15px; }
+#profile .container:nth-child(2) .profile-detail h2 { top: 45px; right: 0px; }
+#profile .container .photoProfile-wrap .photo-wrap { position: relative; padding-bottom: 130%; }
+#profile .container .photoProfile-wrap .photo-wrap .border { content: ""; width: 100%; position: absolute; height: 100%; border: 1px solid rgb(255, 255, 255); top: 15px; z-index: 2; }
+#profile .container .profile-detail .wrap-title { position: relative; }
+#profile .container .profile-detail .wrap-title h1 { opacity: 0.2; }
+#profile .container .profile-detail .wrap-title h2 { position: absolute; z-index: 2; }

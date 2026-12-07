@@ -1,0 +1,6 @@
+.invitation-section-slot{display:block!important;position:relative!important;inset:auto!important;width:100%!important;max-width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;padding:0!important;margin:0!important;background:none!important;overflow:hidden!important}
+.invitation-section-slot[hidden]{display:none!important}
+.invitation-section-embed{display:block;width:100%;max-width:100%;height:844px;margin:0;border:0;overflow:hidden;background:transparent;box-sizing:border-box}
+.invitation-section-open-proxy{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:0!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap}
+[data-section-animation=none],[data-section-animation=none] :is([data-aos],.wow,.animated,.muncul,.muncul-kiri,.muncul-kanan,.zoom,.elementor-invisible){animation:none!important;transition:none!important;opacity:1!important;visibility:visible!important}
+@media(prefers-reduced-motion:reduce){[data-section-animation],[data-section-animation] *{animation:none!important;transition:none!important}}

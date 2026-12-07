@@ -1,0 +1,13 @@
+.galleriSection { position: relative; }
+.shapeGalleries, .shapeGalleries2 { position: absolute; width: 100%; display: none; bottom: -80px; transform: rotate(180deg); }
+.shapeGalleries2 { height: 40px; }
+#images-slider { margin-left: -1px; max-height: 80vh; overflow: hidden; }
+#images-slider .item { height: 80vh; }
+#images-slider .img-container { height: 100%; width: 100%; display: flex; justify-content: center; align-items: center; }
+#images-slider .img-container img { height: auto; }
+.layout-cover.is_preview.mobile .grid-masonry .gallery-item { width: 50%; float: left; padding: 1px; }
+.layout-cover.is_preview.mobile .grid-masonry .gallery-item img { width: 100%; }
+#sync2 .owl-nav { display: none; }
+#owl-slider.lazyload .owl-item { height: 65vh; background-color: rgb(238, 238, 238); position: relative; width: 100%; }
+#owl-slider.lazyload .img-wrap { width: 100%; height: 100%; background-size: cover; display: block; background-position: 50% center; position: absolute; top: 0px; left: 0px; }
+#owl-slider .owl-lazy { max-height: 100% !important; }

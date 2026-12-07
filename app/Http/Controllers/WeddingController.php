@@ -70,7 +70,7 @@ class WeddingController extends Controller
             $selectedTemplate = $selectedTemplateId ? find_wedding_template($selectedTemplateId) : null;
             $invitationTypes = invitation_type_catalog();
             $requestedInvitationType = (string)($_POST['invitation_type'] ?? $_GET['type'] ?? '');
-            if ($requestedInvitationType === '' && $selectedTemplate && ($selectedTemplate['event_type'] ?? 'general') !== 'general') $requestedInvitationType = (string)$selectedTemplate['event_type'];
+            if ($requestedInvitationType === '' && $selectedTemplate) $requestedInvitationType = (string)($selectedTemplate['event_type'] ?? 'general');
             $invitationType = normalize_invitation_type($requestedInvitationType ?: 'wedding');
             $invitationTypeConfig = $invitationTypes[$invitationType];
             $sectionDefaults = invitation_sections_for_type($invitationType, true);
@@ -84,16 +84,33 @@ class WeddingController extends Controller
                 $selectedTemplateId = 0;
                 flash('danger', 'Template tidak tersedia untuk paket akun Anda.');
             }
+
+            $templateSampleInvitation = $selectedTemplate ? template_sample_invitation($selectedTemplate) : null;
+            $templateSampleMeta = $templateSampleInvitation ? decode_builder_json($templateSampleInvitation['invitation_meta'] ?? '') : [];
+            $templateDefaultTitle = (string)($templateSampleInvitation['title'] ?? ($invitationTypeConfig['default_title'] ?? 'Undangan Acara'));
+            $templateDefaultPrimary = (string)($templateSampleMeta['primary_name'] ?? $templateSampleInvitation['bride_name'] ?? '');
+            $templateDefaultSecondary = (string)($templateSampleMeta['secondary_name'] ?? $templateSampleInvitation['groom_name'] ?? '');
+            $templateDefaultPrimaryNick = (string)($templateSampleInvitation['bride_nickname'] ?? $templateDefaultPrimary);
+            $templateDefaultSecondaryNick = (string)($templateSampleInvitation['groom_nickname'] ?? $templateDefaultSecondary);
+            $templateDefaultQuote = (string)($templateSampleInvitation['quote'] ?? '');
             
             $starterKeys = ['cover', 'intro', 'events', 'rsvp', 'footer'];
             $templateTitles = [];
+            $templateSectionContent = [];
             if ($selectedTemplate) {
                 $starterKeys = [];
                 foreach ($selectedTemplate['blocks'] as $block) {
                     $key = (string)$block['type'];
                     if (!isset($sectionDefaults[$key]) || in_array($key, $starterKeys, true)) continue;
                     $starterKeys[] = $key;
-                    $templateTitles[$key] = trim((string)($block['content']['title'] ?? $sectionDefaults[$key]['title']));
+                    $templateSectionContent[$key] = [
+                        'title' => trim((string)($block['content']['title'] ?? $sectionDefaults[$key]['title'])),
+                        'subtitle' => trim((string)($block['content']['subtitle'] ?? '')),
+                        'body' => trim((string)($block['content']['body'] ?? '')),
+                        'button_label' => trim((string)($block['content']['button_label'] ?? '')),
+                        'button_url' => trim((string)($block['content']['button_url'] ?? '')),
+                    ];
+                    $templateTitles[$key] = $templateSectionContent[$key]['title'];
                 }
             }
             
@@ -101,12 +118,21 @@ class WeddingController extends Controller
             $sort = 10;
             foreach ($starterKeys as $key) {
                 if (!isset($sectionDefaults[$key])) continue;
-                $starterPayload[] = [
+                $payload = [
                     'key' => $key,
                     'title' => $templateTitles[$key] ?? $sectionDefaults[$key]['title'],
                     'visible' => true,
                     'sort_order' => $sort,
                 ];
+                if (isset($templateSectionContent[$key])) {
+                    $payload += [
+                        'subtitle' => $templateSectionContent[$key]['subtitle'],
+                        'body' => $templateSectionContent[$key]['body'],
+                        'button_label' => $templateSectionContent[$key]['button_label'],
+                        'button_url' => $templateSectionContent[$key]['button_url'],
+                    ];
+                }
+                $starterPayload[] = $payload;
                 $sort += 10;
             }
             foreach ($sectionDefaults as $key => $section) {
@@ -735,7 +761,11 @@ class WeddingController extends Controller
             }
             
             $requestedPreview = getv('preview') === '1';
-            $stmt = db()->prepare("SELECT w.*, t.name AS theme_name, t.slug AS theme_slug, t.primary_color, t.secondary_color, t.is_premium AS theme_is_premium FROM weddings w LEFT JOIN themes t ON t.id=w.theme_id WHERE w.slug=? LIMIT 1");
+            $hasTemplateDesignColumns = wedding_template_design_columns_ready();
+            $designSelect = $hasTemplateDesignColumns
+                ? "COALESCE(NULLIF(w.design_primary_color,''), t.primary_color) AS primary_color, COALESCE(NULLIF(w.design_secondary_color,''), t.secondary_color) AS secondary_color, w.design_primary_color, w.design_secondary_color, w.selected_template_id,"
+                : "t.primary_color, t.secondary_color, NULL AS design_primary_color, NULL AS design_secondary_color, NULL AS selected_template_id,";
+            $stmt = db()->prepare("SELECT w.*, t.name AS theme_name, t.slug AS theme_slug, {$designSelect} t.is_premium AS theme_is_premium FROM weddings w LEFT JOIN themes t ON t.id=w.theme_id WHERE w.slug=? LIMIT 1");
             $stmt->execute([$slug]);
             $wedding = $stmt->fetch();
             $previewAllowed = $wedding ? can_preview_wedding($wedding) : false;
@@ -783,8 +813,8 @@ class WeddingController extends Controller
                     $wedding['theme_id'] = $freeTheme['id'];
                     $wedding['theme_name'] = $freeTheme['name'];
                     $wedding['theme_slug'] = $freeTheme['slug'];
-                    $wedding['primary_color'] = $freeTheme['primary_color'];
-                    $wedding['secondary_color'] = $freeTheme['secondary_color'];
+                    if (wedding_template_design_color((string)($wedding['design_primary_color'] ?? '')) === null) $wedding['primary_color'] = $freeTheme['primary_color'];
+                    if (wedding_template_design_color((string)($wedding['design_secondary_color'] ?? '')) === null) $wedding['secondary_color'] = $freeTheme['secondary_color'];
                     $wedding['theme_is_premium'] = 0;
                 }
             }
@@ -807,7 +837,7 @@ class WeddingController extends Controller
                     } elseif (!empty($wedding['access_pin_hash']) && password_verify((string)post('access_pin'), (string)$wedding['access_pin_hash'])) {
                         mark_wedding_pin_unlocked((int)$wedding['id']);
                         activity_log('wedding.pin.unlocked', 'Undangan dibuka menggunakan PIN.', null, [], 'wedding', (int)$wedding['id']);
-                        header('Location: ' . public_wedding_url((string)$wedding['slug'], $guestSlug ?: null));
+                        header('Location: ' . \App\Support\InvitationWorkspace::sideUrl(public_wedding_url((string)$wedding['slug'], $guestSlug ?: null), (string) getv('side', 'both')));
                         finish_response();
                     } else {
                         $pinError = 'PIN tidak sesuai.';
@@ -849,6 +879,9 @@ class WeddingController extends Controller
             $stmt = db()->prepare('SELECT * FROM wedding_events WHERE wedding_id=? ORDER BY FIELD(event_type,"akad","resepsi","lainnya")');
             $stmt->execute([$wedding['id']]);
             $events = $stmt->fetchAll();
+            $workspaceMeta = decode_builder_json($wedding['invitation_meta'] ?? '');
+            $invitationSide = \App\Support\InvitationWorkspace::resolveSide($workspaceMeta, $guest, (string) getv('side', 'both'));
+            $events = \App\Support\InvitationWorkspace::eventsForSide($events, $workspaceMeta, $invitationSide);
             $stmt = db()->prepare('SELECT * FROM wedding_galleries WHERE wedding_id=? ORDER BY sort_order ASC, id DESC');
             $stmt->execute([$wedding['id']]);
             $gallery = $stmt->fetchAll();
@@ -860,6 +893,7 @@ class WeddingController extends Controller
             $comments = $stmt->fetchAll();
             
             $blocks = get_wedding_blocks((int)$wedding['id'], !$isBuilder);
+            $wedding = wedding_apply_block_palette($wedding, $blocks);
             $definitions = default_wedding_blocks();
             $invitationProfile = invitation_profile($wedding);
             $mainDate = $events[0]['event_date'] ?? date('Y-m-d');

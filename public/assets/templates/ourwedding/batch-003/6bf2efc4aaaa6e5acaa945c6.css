@@ -1,0 +1,61 @@
+
+      
+      @font-face { 
+        font-family: 'meylina'; 
+        src: local("__unavailable_source_font__"); 
+      } 
+      .font-title, .hover-title:hover, .after-title:after, .before-title:before {
+        font-family: 'meylina' !important; 
+      }
+       
+      #bottom-bar .wrapper {
+        background-color: rgba(251,215,223,1) !important;
+      }
+      #quote, #live, #coupleProfile, #galleries, #weddingDetail, #story, #wishes, #footer, .premium #hours, .premium #minutes, .premium #seconds, .premium #days, .premium #rsvp, .btn-premium{
+        background-color: #fbd7df;
+      }
+      .content-layout p, #also_inviting li {
+        color: #975c26;
+      }
+      .content-layout h4, .content-layout h3, .content-layout h1, .btn-premium {
+        color: #7d532c;
+      }
+      .content-layout .alert {
+        border-color: #7d532c;
+        background-color: rgba(125,83,44,0.1);
+        color: #7d532c;
+      }
+      .content-layout .btn.btn-outline-primary {
+        border-color: #7d532c;
+        color: #7d532c;
+      }
+      .content-layout .btn.btn-primary:not(.btn-calendar) {
+        background-color: rgba(125,83,44,1);
+        border-color: rgba(125,83,44,1);
+        color: rgba(251,215,223,1);
+      }
+      .content-layout .custom-file-label, .content-layout .form-control,.content-layout .form-control::placeholder {
+        color: rgba(151,92,38,0.5);
+      }
+      #wishes .text-container {
+        color: rgba(125,83,44,1);
+        background-color: rgba(251,215,223,1) !important;
+      }
+      .content-layout .music-control {
+        background-color: #7d532c;
+        color: #fbd7df;
+      }
+      #countdown ul li{
+        color: rgba(151,92,38,1)
+      }
+      #countdown ul li span{
+        color: rgba(125,83,44,1)
+      }
+      #bottom-bar .wrapper ul li a {
+        color: rgba(125,83,44,1) !important;
+      }
+      #bottom-bar .wrapper ul li a.active {
+        color: rgba(251,215,223,1) !important;
+        background-color: rgba(125,83,44,1) !important;
+      }
+      

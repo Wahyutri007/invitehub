@@ -1,0 +1,462 @@
+[
+  {
+    "source_id": 393,
+    "name": "Baby-Boss",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/393?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-393.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#000000",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading_color": "#000000",
+        "title_size": 43,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 112,
+    "name": "Baby-Dino",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/112?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-112.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#272727",
+    "sections": {
+      "cover": {
+        "background_color": "#000000",
+        "text_color": "#272727",
+        "heading_color": "#272727",
+        "title_size": 16,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 101,
+    "name": "Baby-SpongeBob",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/101?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-101.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#f0e33f",
+    "sections": {
+      "cover": {
+        "background_color": "#000000",
+        "text_color": "#272727",
+        "heading_color": "#f0e33f",
+        "title_size": 35,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 73,
+    "name": "Baby-Cloud",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/73?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-73.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#272727",
+    "sections": {
+      "cover": {
+        "background_color": "#000000",
+        "text_color": "#272727",
+        "heading_color": "#272727",
+        "title_size": 16,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 69,
+    "name": "Baby-Neon",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/69?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-69.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#1e1e1e",
+    "sections": {
+      "cover": {
+        "background_color": "#fdf9f6",
+        "text_color": "#828282",
+        "heading_color": "#1e1e1e",
+        "title_size": 50,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 21,
+    "name": "Bee-Blue",
+    "event_type": "aqiqah",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/36769/undangan/21?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-21.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_size": 14,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 58,
+    "name": "Baby-Astronot",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/58?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-58.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#828282",
+    "sections": {
+      "cover": {
+        "background_color": "#fdf9f6",
+        "text_color": "#828282",
+        "heading_color": "#828282",
+        "title_size": 16,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 54,
+    "name": "Baby-Cars",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/54?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-54.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#828282",
+    "sections": {
+      "cover": {
+        "background_color": "#8bd9fe",
+        "text_color": "#828282",
+        "heading_color": "#828282",
+        "title_size": 16,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 44,
+    "name": "Baby-Truck",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/44?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-44.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#828282",
+    "sections": {
+      "cover": {
+        "background_color": "#ff9849",
+        "text_color": "#828282",
+        "heading_color": "#828282",
+        "title_size": 16,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 33,
+    "name": "Baby-Sweet",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/33?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-33.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_size": 16,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 25,
+    "name": "Simple-Time",
+    "event_type": "aqiqah",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/36769/undangan/25?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-25.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_color": "#f7e9dc",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_size": 16,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 34,
+    "name": "Bee-Paper",
+    "event_type": "aqiqah",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/36769/undangan/34?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-34.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#303333",
+    "sections": {
+      "cover": {
+        "background_color": "#fdf9f6",
+        "text_color": "#272727",
+        "heading_color": "#303333",
+        "title_size": 20,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 395,
+    "name": "Islamic-One",
+    "event_type": "aqiqah",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/36769/undangan/395?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-395.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#295670",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#295670",
+        "heading_color": "#295670",
+        "title_size": 33,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 406,
+    "name": "Eternal-Islamic",
+    "event_type": "aqiqah",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/36769/undangan/406?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-406.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#a88000",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#2b2b2b",
+        "heading_color": "#a88000",
+        "title_size": 24,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 26,
+    "name": "Simple-Islamic",
+    "event_type": "aqiqah",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/36769/undangan/26?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-26.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_color": "#f7eddf",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_size": 16,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 35,
+    "name": "Bee-Purple",
+    "event_type": "aqiqah",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/36769/undangan/35?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-35.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#303333",
+    "sections": {
+      "cover": {
+        "background_color": "#fdf9f6",
+        "text_color": "#272727",
+        "heading_color": "#303333",
+        "title_size": 20,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 127,
+    "name": "Bee-Gold",
+    "event_type": "aqiqah",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/36769/undangan/127?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-127.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#cba657",
+    "sections": {
+      "cover": {
+        "background_color": "#fdf9f6",
+        "text_color": "#272727",
+        "heading_color": "#cba657",
+        "title_size": 42,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 108,
+    "name": "Bee-Floral",
+    "event_type": "aqiqah",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/36769/undangan/108?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-108.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ac8e6c",
+    "sections": {
+      "cover": {
+        "background_color": "#dedecf",
+        "text_color": "#ac8e6c",
+        "heading_color": "#ac8e6c",
+        "title_size": 42,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 78,
+    "name": "Bee-Yellow",
+    "event_type": "aqiqah",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/36769/undangan/78?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-78.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#303333",
+    "sections": {
+      "cover": {
+        "background_color": "#feeab5",
+        "text_color": "#272727",
+        "heading_color": "#303333",
+        "title_size": 20,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  },
+  {
+    "source_id": 37,
+    "name": "Bee-Natural",
+    "event_type": "aqiqah",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/36769/undangan/37?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-37.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#272727",
+    "sections": {
+      "cover": {
+        "background_color": "#fdf9f6",
+        "text_color": "#272727",
+        "heading_color": "#272727",
+        "title_size": 16,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup, sample content and local assets; owner child/family bindings and local invitation interactions."
+  }
+]

@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/6b1476e1c29f6e0b6eca8d7a.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/c3f5de7848b4d5eabc779954.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/templates/ourwedding/a4f4c3ac91d028dfe2aa2d51.ttf") format('truetype');
+}

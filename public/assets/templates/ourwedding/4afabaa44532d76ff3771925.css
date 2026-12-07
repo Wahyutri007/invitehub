@@ -1,0 +1,3 @@
+#owl-cover { opacity: 1; }
+#owl-cover, #owl-cover .owl-item, #owl-cover .owl-stage, #owl-cover .owl-stage-outer { height: 100%; }
+.style-mobile .video-background { transform: scale(0.5); transform-origin: 0px 0px; }

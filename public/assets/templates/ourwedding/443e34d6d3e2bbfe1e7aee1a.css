@@ -1,0 +1,78 @@
+.cl-borang * { font-family: var(--rsvp-btn-font, inherit) !important; }
+.cl-ucapan * { font-family: var(--wish-btn-font, inherit) !important; }
+.cl-hadiah * { font-family: var(--gift-btn-font, inherit) !important; }
+.cl-borang, .cl-ucapan, .cl-hadiah, .cl-kalender, .cl-hitung { align-self: stretch !important; font-size: 13px; }
+.cl-borang input, .cl-borang select, .cl-borang textarea, .cl-hadiah input, .cl-hadiah select, .cl-hadiah textarea { background: transparent !important; border-width: 0px 0px 1px !important; border-style: none none solid !important; border-color: currentcolor !important; border-image: none !important; border-radius: 0px !important; color: inherit !important; font-size: 13px !important; }
+.cl-borang input::placeholder, .cl-borang textarea::placeholder, .cl-hadiah input::placeholder, .cl-hadiah textarea::placeholder { color: inherit !important; opacity: 0.6; }
+.cl-borang label, .cl-borang p, .cl-hadiah p, .cl-hadiah label { color: inherit !important; }
+.cl-ucapan input, .cl-ucapan textarea { background: rgba(255, 255, 255, 0.55) !important; border: 1px solid rgba(0, 0, 0, 0.12) !important; border-radius: 0px !important; color: inherit !important; font-size: 13px !important; }
+.cl-borang button, .cl-ucapan button, .cl-hadiah button { font-weight: 600 !important; font-size: 11px !important; letter-spacing: 0.16em !important; text-transform: uppercase !important; border-radius: 0px !important; }
+.cl-hadiah .gw__btn { color: rgba(255, 255, 255, 0.96) !important; }
+.cl-borang .custom-control-label::before { border-color: currentcolor !important; background-color: transparent !important; box-shadow: none !important; }
+.cl-borang .custom-control-input:checked ~ .custom-control-label::before { background-color: currentcolor !important; }
+.cl-ucapan b { font-weight: 700; font-size: 14px; letter-spacing: 0.03em; color: inherit; }
+.cl-ucapan .message-wish { border-radius: 0px !important; box-shadow: none !important; }
+.cl-kalender .db-cal__title { font-size: 13px; letter-spacing: 0.3em; }
+.cl-tombol .btn-widget { height: 40px; align-items: center; justify-content: center; width: 100%; white-space: nowrap; box-sizing: border-box; font-weight: 600 !important; letter-spacing: 0.18em !important; padding: 0px 24px !important; display: inline-flex !important; }
+.cl-tombol-garis .btn-widget { border: 1px solid !important; background: transparent !important; }
+.cl-tombol .btn-widget:active, .cl-tombol-buka .obtn-widget:active { transform: scale(0.98); }
+.cl-hias:not(.is-editor) { pointer-events: none; }
+.cl-jeda { opacity: 0; }
+.cl-seksi, .cl-seksi > .wb-children { overflow: clip visible !important; }
+.cl-kertas { mix-blend-mode: overlay; opacity: 0.42; pointer-events: none; }
+.cl-hias-gb:not(.is-editor), .cl-hias:not(.is-editor), .cl-rona { pointer-events: none; }
+.cl-sulur-a { mask: url("/assets/templates/ourwedding/070e6ffa1e175903fedaf76f.png") center center / 100% 100% no-repeat; }
+.cl-sulur-a-c { mask: url("/assets/templates/ourwedding/1ec027110ac8d9848dc389e4.png") center center / 100% 100% no-repeat; }
+.cl-sulur-b { mask: url("/assets/templates/ourwedding/0e5d7de4a40bd3d59f3c8b60.png") center center / 100% 100% no-repeat; }
+.cl-sulur-b-c { mask: url("/assets/templates/ourwedding/4f1ab5da5d2e73d4d2a8dcff.png") center center / 100% 100% no-repeat; }
+.cl-ukel { mask: url("/assets/templates/ourwedding/49d829070a3348bbefcaf1cf.png") center center / 100% 100% no-repeat; }
+.cl-bintang { mask: url("/assets/templates/ourwedding/c8a63f36ab4b7b81af44f8e7.png") center center / 100% 100% no-repeat; }
+.cl-ranting { mask: url("/assets/templates/ourwedding/25a357e0b791a9ad42bdbeed.png") center center / 100% 100% no-repeat; }
+.cl-ranting-c { mask: url("/assets/templates/ourwedding/5668e69fbbc5beb046f892f5.png") center center / 100% 100% no-repeat; }
+.cl-garis-vila { mask: url("/assets/templates/ourwedding/5012b5800d8ecec6e03d1589.png") center center / 100% 100% no-repeat; }
+.cl-ikon-gantungan { mask: url("/assets/templates/ourwedding/e9f173890ff8f10cb0ada556.png") center center / 100% 100% no-repeat; }
+.cl-ikon-bel { mask: url("/assets/templates/ourwedding/3f12ffb651f50b939e98dfd7.png") center center / 100% 100% no-repeat; }
+.cl-ikon-mobil { mask: url("/assets/templates/ourwedding/e0f7f431495bda4db63120ce.png") center center / 100% 100% no-repeat; }
+.cl-garis-rambut { pointer-events: none; }
+.cl-inisial .text-block { white-space: nowrap; font-size: 0px !important; line-height: 1 !important; }
+.cl-inisial .text-block::first-letter { font-size: var(--cl-ini, 46px); line-height: 1; }
+.cl-oval img, .cl-oval .image-block { border-radius: 50% !important; }
+.cl-oval-garis { border: 1px solid; border-radius: 50%; pointer-events: none; }
+.cl-bw img { filter: grayscale(1) contrast(1.04) brightness(1.02); }
+.cl-hangat img { filter: sepia(0.14) saturate(0.9); }
+.cl-lengkung img, .cl-lengkung .image-block { border-radius: 135px / 135px 135px 70px 70px !important; }
+.cl-lengkung-garis { border-width: 1px 1px 0px; border-style: solid solid none; border-color: currentcolor; border-image: none; border-radius: 149px 149px 0px 0px; pointer-events: none; mask: linear-gradient(black 35%, transparent 72%); }
+.cl-cerita-gbr img, .cl-cerita-gbr .image-block { border-radius: 100px 100px 0px 0px !important; }
+.cl-sepia img { filter: sepia(0.55) saturate(0.6) contrast(0.95) brightness(1.03); }
+.cl-cetak .image-block { filter: drop-shadow(rgba(0, 0, 0, 0.18) 0px 8px 10px) drop-shadow(rgba(0, 0, 0, 0.12) 0px 1px 2px); }
+.cl-kertas-kartu { box-shadow: rgba(0, 0, 0, 0.3) 0px 10px 18px -10px; pointer-events: none; background-image: linear-gradient(rgba(0, 0, 0, 0.04), rgba(0, 0, 0, 0.04)) !important; }
+.cl-vila img { pointer-events: none; }
+.cl-hitung .db-countdown { gap: 6px !important; }
+.cl-hitung .db-cd { min-width: 62px !important; }
+.cl-hitung .db-cd span { line-height: 1.1; font-size: 34px !important; font-weight: 400 !important; }
+.cl-hitung .db-cd small { margin-top: 6px; letter-spacing: 0.26em; text-transform: uppercase; opacity: 0.72; font-size: 9.5px !important; }
+.cl-hitung .db-sep { opacity: 0.35; font-weight: 300 !important; }
+.cl-simpan .atc-btn { align-items: center; justify-content: center; width: 100%; height: 40px; text-transform: uppercase; display: flex !important; border: 1px solid !important; border-radius: 0px !important; background: transparent !important; font-weight: 400 !important; font-size: 10.5px !important; letter-spacing: 0.28em !important; box-shadow: none !important; }
+.cl-tombol-kotak .btn-widget { border: 1px solid !important; background: transparent !important; border-radius: 0px !important; height: 38px !important; font-weight: 400 !important; letter-spacing: 0.3em !important; }
+.cl-tombol-buka .obtn-widget { border-radius: 0px !important; font-weight: 400 !important; font-size: 11px !important; letter-spacing: 0.3em !important; text-transform: uppercase !important; padding: 14px 34px !important; box-shadow: none !important; }
+.cl-tamu .gn-name { display: block; line-height: 1.2; letter-spacing: 0.06em; }
+.cl-rd-item + .cl-rd-item::before { content: ""; display: block; width: 56px; height: 1px; margin: 40px auto 36px; background: currentcolor; opacity: 0.4; }
+.cl-kapital-kecil .text-block { font-variant: small-caps; }
+.cl-galeri .gb-grid { grid-auto-rows: 172px; grid-auto-flow: dense; display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 6px !important; }
+.cl-galeri .gb-gimg { object-fit: cover; filter: sepia(0.22) saturate(0.82); width: 100% !important; height: 100% !important; aspect-ratio: auto !important; border-radius: 0px !important; }
+.cl-galeri .gb-gimg:nth-child(6n+1) { grid-area: span 2 / 1; }
+.cl-galeri .gb-gimg:nth-child(6n+2), .cl-galeri .gb-gimg:nth-child(6n+3) { grid-column: 2; }
+.cl-galeri .gb-gimg:nth-child(6n+4), .cl-galeri .gb-gimg:nth-child(6n+5) { grid-column: 1; }
+.cl-galeri .gb-gimg:nth-child(6n) { grid-area: span 2 / 2; }
+.cl-borang input, .cl-borang select, .cl-borang textarea { border: 1px solid color-mix(in srgb, currentcolor 26%, transparent 74%) !important; background: rgba(255, 255, 255, 0.22) !important; padding: 10px 12px !important; }
+.cl-borang label { letter-spacing: 0.04em; }
+.cl-borang button { height: 42px; padding: 0px 30px !important; letter-spacing: 0.3em !important; font-weight: 400 !important; }
+.cl-ucapan .message-wish { border: 1px solid color-mix(in srgb, currentcolor 16%, transparent 84%) !important; }
+.cl-hadiah .gw__tab { border-color: currentcolor !important; border-radius: 0px !important; }
+.cl-hadiah .gw__tab.is-active { background: var(--gift-accent) !important; color: rgba(255, 255, 255, 0.96) !important; box-shadow: none !important; }
+.km { --km-paper: rgb(238, 232, 222) !important; --km-ink: rgb(74, 68, 55) !important; --km-accent: rgb(102, 98, 69) !important; --km-on-accent: rgb(238, 232, 222) !important; --km-line: rgba(74, 68, 55, 0.2) !important; --km-tint: rgb(226, 219, 207) !important; --km-mute: rgb(130, 122, 108) !important; }
+@media (prefers-reduced-motion: reduce) {
+  .animate__animated { animation: auto ease 0s 1 normal none running none !important; }
+}
+.cl-skala:not(.is-editor) { height: auto !important; }
+.cl-alur-tengah { margin-left: auto !important; margin-right: auto !important; }

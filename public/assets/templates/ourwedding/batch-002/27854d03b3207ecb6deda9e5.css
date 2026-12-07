@@ -1,0 +1,5 @@
+.item-section .image-separator-background { position: relative; }
+.detail-wrapper legend { font-size: 1.2rem; }
+.detail-wrapper .custom-control-label { font-size: 1.2rem; padding-top: 3px; font-weight: 700; text-transform: capitalize; }
+.cd-detail .will-join, .cd-detail p.padding-balance { display: none; }
+.cd-detail .btn { font-size: 14px !important; }

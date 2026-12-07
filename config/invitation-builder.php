@@ -26,6 +26,18 @@ return [
             'sample_secondary' => 'Nama Pria',
             'uses_secondary' => true,
         ],
+        'khitanan' => [
+            'label' => 'Khitanan',
+            'default_title' => 'Undangan Khitanan',
+            'cover_title' => 'Tasyakuran Khitanan',
+            'cover_subtitle' => 'Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Anda untuk menghadiri tasyakuran khitanan putra kami.',
+            'primary_label' => 'Nama anak',
+            'secondary_label' => 'Nama orang tua / keluarga',
+            'profile_title' => 'Putra Kami',
+            'sample_primary' => 'Nama Anak',
+            'sample_secondary' => 'Keluarga',
+            'uses_secondary' => false,
+        ],
         'aqiqah' => [
             'label' => 'Aqiqah',
             'default_title' => 'Undangan Aqiqah',
@@ -170,6 +182,7 @@ return [
         'calligraphy' => ['label' => 'Lucida Calligraphy', 'stack' => '"Lucida Calligraphy","Segoe Script",cursive'],
         'handwriting' => ['label' => 'Segoe Handwriting', 'stack' => '"Segoe Print","Comic Sans MS",cursive'],
         'copperplate' => ['label' => 'Copperplate Display', 'stack' => 'Copperplate,"Copperplate Gothic Light",Georgia,serif'],
+        ...require __DIR__.'/imported-template-fonts.php',
     ],    'decoration_animations' => [
         'none' => 'Tanpa animasi',
         'float' => 'Melayang lembut',

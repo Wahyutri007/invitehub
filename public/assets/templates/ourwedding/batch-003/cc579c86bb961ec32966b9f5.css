@@ -1,0 +1,40 @@
+#rsvp { padding: 2rem 1rem; }
+#also_inviting li { color: rgb(116, 111, 99); }
+#list-rundown { padding: 2rem 0px; }
+#welcome .wrapper .wrap-overlay { max-width: 74%; margin: auto; padding: 1rem; }
+#welcome .wrapper .text-wrapper .couple-name h1 { text-align: left; line-height: 1 !important; }
+#welcome .wrapper .text-wrapper { text-align: left !important; }
+#welcome .wrapper .text-wrapper .cover_photo { width: 60% !important; }
+#wedding-of, #date-text { text-align: left !important; }
+#button-open { text-align: left; left: 0px; width: 100%; border-radius: 5px !important; }
+#quote { background-color: rgb(131, 126, 98); }
+.quotes { font-style: unset !important; line-height: 1.5 !important; color: rgb(255, 255, 255) !important; font-weight: 400 !important; }
+#coupleProfile h4 b { font-family: gfont-Lato; }
+h1 { font-size: 30px !important; }
+#coupleProfile p { font-size: 14px; }
+#coupleProfile .couple-separator-and h1 { margin: 2rem 0px; font-size: 3rem !important; }
+#story { background-color: rgb(131, 126, 98); }
+#story h1, #story p { color: rgb(255, 255, 255); }
+#countdown li#days { padding: 1em; text-transform: uppercase; text-align: center; display: inline-block !important; font-size: 1em !important; }
+#countdown li#days span { font-size: 1em !important; }
+#countdown li { background-color: rgb(131, 126, 98); }
+#countdown li span b, #countdown li b { color: rgb(255, 255, 255); font-family: gfont-Lato; font-weight: 500; }
+#countdown li span b { font-size: 22px !important; }
+#countdown li b { font-size: 14px !important; }
+#countdown .btn-calendar, #countdown .btn-info { border-color: rgb(131, 126, 98); border-radius: 5px !important; background-color: rgb(131, 126, 98) !important; }
+#rsvp { border: 4px double rgb(131, 126, 98); width: 90%; margin: 2rem auto 0px; border-radius: 5px; }
+#rsvp .btn-success { background-color: rgb(131, 126, 98); border-color: rgb(255, 255, 255); font-family: gfont-Lato !important; }
+#rsvp .btn-success b { font-family: gfont-Lato !important; }
+.btn-lokasi, .rundown .btn, #pay .btn { border-radius: 5px !important; }
+.btn-lokasi { color: rgb(255, 255, 255) !important; border-color: rgb(255, 255, 255) !important; }
+#adressWrapper { background-color: rgb(131, 126, 98); margin: 3rem 0px; }
+.adress p { color: rgb(255, 255, 255); font-size: 14px; }
+.adress { padding-bottom: 2rem; }
+.google-maps { width: 90%; margin: 0px auto 1rem; }
+#also_inviting li { font-family: gfont-Lato; margin-bottom: 10px !important; }
+#section-bottom { background-color: rgb(131, 126, 98); }
+#instagram-filter, #wishes, #pay .cover, #live { background-color: rgb(131, 126, 98) !important; }
+#instagram-filter h1, #instagram-filter p, #wishes h1, #wishes p, #pay .cover h1, #pay .cover p, #live p, #live h1 { color: rgb(255, 255, 255) !important; }
+#wishes input, #wishes textarea { background-color: rgb(255, 255, 255); color: rgb(116, 111, 99); }
+#wishes .btn, #pay .btn, #live .btn { border-color: rgb(255, 255, 255); border-radius: 5px !important; }
+#welcome .wrapper .wrap-overlay.middle .text-wrapper { width: 100%; }

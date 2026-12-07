@@ -1,0 +1,45 @@
+.gc-borang * { font-family: var(--rsvp-btn-font, inherit) !important; }
+.gc-ucapan * { font-family: var(--wish-btn-font, inherit) !important; }
+.gc-hadiah * { font-family: var(--gift-btn-font, inherit) !important; }
+.gc-borang, .gc-ucapan, .gc-hadiah, .gc-kalender, .gc-hitung { align-self: stretch !important; font-size: 13px; }
+.gc-borang input, .gc-borang select, .gc-borang textarea, .gc-hadiah input, .gc-hadiah select, .gc-hadiah textarea { background: transparent !important; border-width: 0px 0px 1px !important; border-style: none none solid !important; border-color: currentcolor !important; border-image: none !important; border-radius: 0px !important; color: inherit !important; font-size: 13px !important; }
+.gc-borang input::placeholder, .gc-borang textarea::placeholder, .gc-hadiah input::placeholder, .gc-hadiah textarea::placeholder { color: inherit !important; opacity: 0.6; }
+.gc-borang label, .gc-borang p, .gc-hadiah p, .gc-hadiah label { color: inherit !important; }
+.gc-ucapan input, .gc-ucapan textarea { background: rgba(255, 255, 255, 0.55) !important; border: 1px solid rgba(0, 0, 0, 0.12) !important; border-radius: 14px !important; color: inherit !important; font-size: 13px !important; }
+.gc-borang button, .gc-ucapan button, .gc-hadiah button { font-weight: 600 !important; font-size: 11px !important; letter-spacing: 0.16em !important; text-transform: uppercase !important; border-radius: 999px !important; }
+.gc-hadiah .gw__btn { color: rgba(255, 255, 255, 0.95) !important; }
+.gc-borang .custom-control-label::before { border-color: currentcolor !important; background-color: transparent !important; box-shadow: none !important; }
+.gc-borang .custom-control-input:checked ~ .custom-control-label::before { background-color: currentcolor !important; }
+.gc-ucapan b { font-weight: 700; font-size: 14px; letter-spacing: 0.03em; color: inherit; }
+.gc-ucapan .message-wish { border-radius: 14px !important; box-shadow: none !important; }
+.gc-kalender .db-cal__title { font-size: 13px; letter-spacing: 0.3em; }
+.gc-tombol .btn-widget { height: 40px; align-items: center; justify-content: center; width: 100%; white-space: nowrap; box-sizing: border-box; font-weight: 600 !important; letter-spacing: 0.18em !important; padding: 0px 24px !important; display: inline-flex !important; }
+.gc-tombol-garis .btn-widget { border: 1px solid !important; background: transparent !important; }
+.gc-tombol .btn-widget:active, .gc-tombol-buka .obtn-widget:active { transform: scale(0.98); }
+.gc-hias:not(.is-editor) { pointer-events: none; }
+.gc-jeda { opacity: 0; }
+.gc-goyang { animation: 1.2s steps(1) 0s infinite normal none running gc-goyang; transform-origin: 50% 80%; }
+.gc-goyang-b { animation-delay: -0.6s; }
+@keyframes gc-goyang { 
+  0% { transform: rotate(-0.5deg) translate(0px, 0px); }
+  33% { transform: rotate(0.4deg) translate(0.5px, -0.5px); }
+  66% { transform: rotate(-0.2deg) translate(-0.5px, 0.5px); }
+}
+.gc-denyut { animation: 1.6s ease-in-out 0s infinite normal none running gc-denyut; }
+@keyframes gc-denyut { 
+  0%, 100% { transform: scale(1) rotate(-8deg); }
+  50% { transform: scale(1.18) rotate(6deg); }
+}
+.gc-hias-gbr:not(.is-editor) { pointer-events: none; }
+.gc-tamu .gn-name { display: block; line-height: 1.15; }
+.gc-tombol-buka .obtn-widget { font-family: inherit; font-weight: 600 !important; font-size: 11px !important; letter-spacing: 0.24em !important; text-transform: uppercase !important; padding: 13px 34px !important; border-radius: 999px !important; box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 0px, rgba(0, 0, 0, 0.6) 0px 12px 22px -14px !important; }
+.gc-pil .btn-widget { border-radius: 999px !important; box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 0px !important; }
+.gc-cerita-item { min-height: 196px; }
+.gc-cerita-item .gc-cerita-teks { margin-left: 55% !important; margin-right: 24px !important; }
+.gc-cerita-item:nth-child(2n) .gc-cerita-teks { margin-left: 24px !important; margin-right: 55% !important; }
+.gc-cerita-item:nth-child(2n) .gc-cerita-teks, .gc-cerita-item:nth-child(2n) .gc-cerita-teks * { text-align: right !important; }
+.gc-cerita-item:nth-child(2n) .gc-cerita-gbr { left: auto !important; right: 30px !important; }
+.km { --km-paper: rgb(245, 242, 236) !important; --km-ink: rgb(27, 27, 27) !important; --km-accent: rgb(27, 27, 27) !important; --km-on-accent: rgb(245, 242, 236) !important; --km-line: rgba(27, 27, 27, 0.2) !important; --km-tint: rgb(236, 232, 224) !important; --km-mute: rgb(110, 110, 110) !important; }
+@media (prefers-reduced-motion: reduce) {
+  .animate__animated, .gc-goyang, .gc-denyut { animation: auto ease 0s 1 normal none running none !important; }
+}

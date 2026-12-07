@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'Ibarra Real Nova';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/indoinvite/a201b27691b3d24d975cd5c6.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Rouge Script';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/indoinvite/2b83d7bdc49de4cc4f9aa7ba.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Waterfall';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/indoinvite/606173b2a7115bc6d4997673.ttf") format('truetype');
+}

@@ -1,0 +1,32 @@
+@font-face {
+    font-family: 'Lora';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Lora'), url(/assets/templates/indoinvite/3bc43ba899347aa88365a7c2.woff) format('woff');
+}
+@font-face {
+    font-family: 'Lora';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Lora'), url(/assets/templates/indoinvite/c0928dacbd9d2510384b991b.woff) format('woff');
+}
+@font-face {
+    font-family: 'Lora';
+    font-style: italic;
+    font-weight: 400;
+    src: local('Lora'), url(/assets/templates/indoinvite/0567df8cf133b804b0bbceb7.woff) format('woff');
+}
+@font-face {
+    font-family: 'Lora';
+    font-style: normal;
+    font-weight: 700;
+    src: local('Lora'), url(/assets/templates/indoinvite/6dccb9bd5d3721cefeb7901f.woff) format('woff');
+}
+@font-face {
+    font-family: 'Lora';
+    font-style: italic;
+    font-weight: 700;
+    src: local('Lora'), url(/assets/templates/indoinvite/61644e8f2444937ca48314fb.woff) format('woff');
+}
+
+

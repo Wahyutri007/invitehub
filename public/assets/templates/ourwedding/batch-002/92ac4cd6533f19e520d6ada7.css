@@ -1,0 +1,11 @@
+.dl-brand[data-v-5b5fc47e] { padding: 26px 16px 30px; text-align: center; font-size: 12px; line-height: 1.5; }
+.dl-brand__by[data-v-5b5fc47e] { margin: 0px 0px 6px; opacity: 0.6; letter-spacing: 0.04em; }
+.dl-brand__link[data-v-5b5fc47e] { display: block; }
+.dl-brand__link[data-v-5b5fc47e], .dl-brand__link[data-v-5b5fc47e]:hover { color: inherit; text-decoration: none; }
+.dl-brand__name[data-v-5b5fc47e] { display: block; margin: 2px 0px 0px; font-size: 13px; letter-spacing: 0.02em; }
+.dl-brand__name a[data-v-5b5fc47e], .dl-brand__name a[data-v-5b5fc47e]:hover { color: inherit; text-decoration: none; }
+.dl-brand__name a[data-v-5b5fc47e]:hover { opacity: 0.85; }
+.dl-brand__name span[data-v-5b5fc47e] { color: rgb(246, 56, 84); }
+.dl-brand__icons[data-v-5b5fc47e] { display: flex; justify-content: center; align-items: center; gap: 16px; margin: 12px 0px 0px; }
+.dl-brand__icons a[data-v-5b5fc47e] { display: block; line-height: 0; }
+.dl-brand__icons img[data-v-5b5fc47e] { display: block; width: 46px; height: 46px; object-fit: contain; }

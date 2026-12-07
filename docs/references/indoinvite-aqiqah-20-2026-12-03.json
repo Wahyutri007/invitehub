@@ -1,0 +1,206 @@
+{
+  "status": "installed",
+  "source_url": "https://indoinvite.com/khitanan-dan-aqiqah",
+  "catalog_url": "https://indoinvite.com/hasil/36769?contoh=1",
+  "event_type": "aqiqah",
+  "excluded_other_session_ids": [
+    161,
+    79,
+    191,
+    114,
+    134,
+    198,
+    166,
+    91,
+    32,
+    113,
+    523,
+    522,
+    521,
+    520,
+    519,
+    518,
+    517,
+    516,
+    515,
+    514,
+    513,
+    512,
+    511,
+    510,
+    509,
+    508,
+    507,
+    506,
+    505,
+    504,
+    503,
+    502,
+    501,
+    500,
+    498,
+    497,
+    496,
+    495,
+    494,
+    493,
+    492,
+    490,
+    489,
+    488,
+    487,
+    486,
+    485,
+    484,
+    483,
+    482
+  ],
+  "templates": [
+    {
+      "source_id": 393,
+      "name": "Baby-Boss",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1738036759.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/393?contoh=1"
+    },
+    {
+      "source_id": 112,
+      "name": "Baby-Dino",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Baby-Dino-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/112?contoh=1"
+    },
+    {
+      "source_id": 101,
+      "name": "Baby-SpongeBob",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Baby-SpongeBob-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/101?contoh=1"
+    },
+    {
+      "source_id": 73,
+      "name": "Baby-Cloud",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Baby-Cloud-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/73?contoh=1"
+    },
+    {
+      "source_id": 69,
+      "name": "Baby-Neon",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Baby-Neon-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/69?contoh=1"
+    },
+    {
+      "source_id": 21,
+      "name": "Bee-Blue",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Bee-Blue-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/21?contoh=1"
+    },
+    {
+      "source_id": 58,
+      "name": "Baby-Astronot",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Baby-Astronot-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/58?contoh=1"
+    },
+    {
+      "source_id": 54,
+      "name": "Baby-Cars",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Baby-Cars-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/54?contoh=1"
+    },
+    {
+      "source_id": 44,
+      "name": "Baby-Truck",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Baby-Truck-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/44?contoh=1"
+    },
+    {
+      "source_id": 33,
+      "name": "Baby-Sweet",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Baby-Sweet-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/33?contoh=1"
+    },
+    {
+      "source_id": 25,
+      "name": "Simple-Time",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Simple-Time-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/25?contoh=1"
+    },
+    {
+      "source_id": 34,
+      "name": "Bee-Paper",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Bee-Paper-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/34?contoh=1"
+    },
+    {
+      "source_id": 395,
+      "name": "Islamic-One",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1739764509.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/395?contoh=1"
+    },
+    {
+      "source_id": 406,
+      "name": "Eternal-Islamic",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1744009622.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/406?contoh=1"
+    },
+    {
+      "source_id": 26,
+      "name": "Simple-Islamic",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Simple-Islamic-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/26?contoh=1"
+    },
+    {
+      "source_id": 35,
+      "name": "Bee-Purple",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Bee-Purple-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/35?contoh=1"
+    },
+    {
+      "source_id": 127,
+      "name": "Bee-Gold",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/Bee-Gold.jpg",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/127?contoh=1"
+    },
+    {
+      "source_id": 108,
+      "name": "Bee-Floral",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Bee-Floral-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/108?contoh=1"
+    },
+    {
+      "source_id": 78,
+      "name": "Bee-Yellow",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Bee-Yellow-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/78?contoh=1"
+    },
+    {
+      "source_id": 37,
+      "name": "Bee-Natural",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Bee-Natural-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/37?contoh=1"
+    }
+  ],
+  "excluded_unavailable": [
+    {
+      "source_id": 63,
+      "reason": "Required source ornament BHW-atas.webp returns HTTP404 during capture"
+    },
+    {
+      "source_id": 22,
+      "reason": "Required source image green-right.png1 returns HTTP404"
+    },
+    {
+      "source_id": 18,
+      "reason": "Required source image green-right.png1 returns HTTP404"
+    },
+    {
+      "source_id": 15,
+      "reason": "Required source image green-left.png1 returns HTTP404"
+    }
+  ],
+  "batch": "resources/catalog/indoinvite/batch-aqiqah-003.json",
+  "verification": {
+    "php_tests": 49,
+    "assertions": 10677,
+    "batch_apply_edit_rollback": 20,
+    "staging_viewports": 40,
+    "installed_previews": 40
+  }
+}

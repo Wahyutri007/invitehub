@@ -1,0 +1,15 @@
+#also_inviting li { color: rgb(227, 195, 125); }
+#galleries { background-image: url("/assets/templates/ourwedding/batch-003/ff9366a595f0d9ac9736d50a.png"); background-size: contain; background-repeat: no-repeat; }
+#quote, #coupleProfile { margin-bottom: 1rem; }
+.content-layout.cover { background-color: rgb(246, 230, 203) !important; }
+#adressWrapper { border-bottom: 1rem solid rgb(246, 230, 203); padding: 2rem 0px; margin-bottom: 0px !important; }
+#rsvp .text-center { padding: 1rem; }
+#rsvp { background-color: rgb(34, 38, 49); margin-top: 1rem; }
+#weddingDetail { padding-top: 0px; padding-bottom: 1rem; border-top: 1rem solid rgb(246, 230, 203); }
+#maps { background-color: rgb(34, 38, 49); width: 90%; margin: 0px 5%; padding-top: 1rem !important; }
+.top-acara { width: 100%; height: 100px; background-size: contain; background-repeat: no-repeat; background-position-x: center; background-image: url("/assets/templates/ourwedding/batch-003/7657201ced97463bb1e55ca3.png"); }
+#list-rundown { padding: 1rem 0px; }
+#list-rundown, #live, #bottom-rundown, .wrapBtn { padding-bottom: 2rem; border-bottom: 1rem solid rgb(246, 230, 203); }
+.btn-calendar, .btn-info { background-color: rgb(231, 184, 112) !important; border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important; color: rgb(34, 38, 49) !important; }
+#days { background-image: url("/assets/templates/ourwedding/batch-003/9d50ad6f3c69c9b63e0c3f36.png"); background-size: cover; background-repeat: no-repeat; }
+#rsvp { padding-top: 3rem; background-image: url("/assets/templates/ourwedding/batch-003/ff9366a595f0d9ac9736d50a.png"); background-position-x: center; background-size: contain; background-repeat: no-repeat; }

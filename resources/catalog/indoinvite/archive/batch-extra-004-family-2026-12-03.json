@@ -1,0 +1,462 @@
+[
+  {
+    "source_id": 476,
+    "name": "Sonic-City",
+    "event_type": "khitanan",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/488777/undangan/476?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-476.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_size": 37.5,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 461,
+    "name": "Plant-Zombie",
+    "event_type": "khitanan",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/488777/undangan/461?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-461.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#0cbb00",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#0cbb00",
+        "title_size": 35,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 459,
+    "name": "New-Party",
+    "event_type": "khitanan",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/488777/undangan/459?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-459.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ea9e1e",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#ea9e1e",
+        "title_size": 35,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 454,
+    "name": "New-Sky",
+    "event_type": "khitanan",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/488777/undangan/454?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-454.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_size": 35,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 451,
+    "name": "Fantasy-Green",
+    "event_type": "khitanan",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/488777/undangan/451?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-451.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#a68304",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#181818",
+        "heading_color": "#a68304",
+        "title_size": 40,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 449,
+    "name": "Thinker-Bell",
+    "event_type": "khitanan",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/488777/undangan/449?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-449.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#c6b420",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#c6b420",
+        "title_size": 40,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 448,
+    "name": "One-Piece",
+    "event_type": "khitanan",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/488777/undangan/448?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-448.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#613319",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#613319",
+        "title_size": 40,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 444,
+    "name": "My-Melody",
+    "event_type": "khitanan",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/488777/undangan/444?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-444.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#893351",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#893351",
+        "title_size": 30,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 456,
+    "name": "New-Arabic",
+    "event_type": "khitanan",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/488777/undangan/456?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-456.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#828282",
+        "heading_color": "#ffffff",
+        "title_size": 25,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 325,
+    "name": "Green-Cars-C",
+    "event_type": "khitanan",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/488777/undangan/325?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-325.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#a0cf31",
+    "sections": {
+      "cover": {
+        "background_color": "#000000",
+        "text_color": "#000000",
+        "heading_color": "#a0cf31",
+        "title_size": 40,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 301,
+    "name": "Customs-Anime-C",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/301?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-301.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#534431",
+    "sections": {
+      "cover": {
+        "background_color": "#f1edea",
+        "text_color": "#534431",
+        "heading_color": "#534431",
+        "title_size": 40,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 294,
+    "name": "Happy-Football-C",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/294?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-294.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#37436c",
+    "sections": {
+      "cover": {
+        "background_color": "#fdf9f6",
+        "text_color": "#ffffff",
+        "heading_color": "#37436c",
+        "title_size": 40,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 237,
+    "name": "Creative-Rainbow",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/237?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-237.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#156a8a",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#28282b",
+        "heading_color": "#156a8a",
+        "title_size": 30,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 193,
+    "name": "Super-Football",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/193?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-193.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#00529f",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading_color": "#00529f",
+        "title_size": 30,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 169,
+    "name": "Minimalist-BasketBall",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/169?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-169.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#4b94bf",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#272727",
+        "heading_color": "#4b94bf",
+        "title_size": 30,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 61,
+    "name": "Pandora-Jungle",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/61?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-61.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_color": "#020d17",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_size": 20,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 60,
+    "name": "Honey-Momo",
+    "event_type": "aqiqah",
+    "category": "kids",
+    "source_url": "https://indoinvite.com/s/36769/undangan/60?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-60.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#f3c855",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#f3c855",
+        "title_size": 28,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 144,
+    "name": "White-Arabic",
+    "event_type": "aqiqah",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/36769/undangan/144?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-144.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#272727",
+    "sections": {
+      "cover": {
+        "background_color": "#000000",
+        "text_color": "#272727",
+        "heading_color": "#272727",
+        "title_size": 16,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 28,
+    "name": "Simple-Java",
+    "event_type": "aqiqah",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/36769/undangan/28?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-28.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_size": 16,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 481,
+    "name": "Lentera-Taqwa",
+    "event_type": "aqiqah",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/36769/undangan/481?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-481.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#f8f4ed",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#828282",
+        "heading_color": "#f8f4ed",
+        "title_size": 32,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable child/family fields, local invitation interactions."
+  }
+]

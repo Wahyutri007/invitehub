@@ -1,0 +1,10 @@
+.trigger-custom-design { display: none !important; }
+.game-java .dialog-wrap .form-control { border-radius: 0.4rem; padding: 1rem 0.75rem !important; font-size: 1rem !important; background-color: rgb(232, 232, 232) !important; }
+.game-java .dialog-wrap .col-form-label, .game-java .dialog-wrap .custom-control-label { font-size: 1rem !important; padding-top: 0px !important; }
+.game-java .dialog-wrap .container { padding: 0px !important; }
+.game-java .dialog-wrap #story-vertical .item-story-v .content-story-v .content-story-title { line-height: 1.5; font-size: 2rem; position: relative !important; }
+.game-java .dialog-wrap .content-story { font-size: 1rem !important; }
+.game-java .dialog-wrap .content-story-footer { display: none !important; }
+.game-java .dialog-wrap h3 { text-align: center; font-size: 3rem; line-height: 1; }
+.game-java .dialog-wrap p { text-align: center; padding: 0px 1.5rem; font-size: 1rem !important; }
+.game-java .crew-dialog .dialog-wrap p { text-align: left; }

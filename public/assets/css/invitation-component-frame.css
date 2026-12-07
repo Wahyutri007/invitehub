@@ -1,0 +1,30 @@
+@font-face{font-family:Component Sans;src:url('../fonts/indoinvite/cf4b8930b864b43373e0.ttf') format('truetype');font-display:swap}
+html.invitation-section-frame,html.invitation-section-frame body{height:auto!important;min-height:0!important;margin:0!important;padding:0!important;overflow-x:hidden!important;overflow-y:hidden!important;box-sizing:border-box;width:100%!important;max-width:100%!important}
+.invitation-section-frame :is(.container1,.pages1,.page1,#wrapperUndangan,.scrollableUndangan,.layout-cover,.dl-col__content){height:auto!important;min-height:0!important;max-height:none!important;transform:none!important;overflow:visible!important;margin:0!important}
+.invitation-section-frame [data-source-content]{display:block!important;visibility:visible!important;pointer-events:auto!important}
+.invitation-section-frame [data-section-root]{position:relative!important;inset:auto!important;max-width:100%!important;visibility:visible!important;opacity:1!important}
+.invitation-section-frame [data-section-root][hidden]{display:none!important}
+.invitation-section-frame :is([data-aos],.wow,.animate__animated,.elementor-invisible,.muncul,.muncul-kiri,.muncul-kanan,.zoom){opacity:1!important;visibility:visible!important;transform:none!important}
+.invitation-section-frame :is(.akad-audio-control,.music-control,.music-toggle,#menu_id,.splide-menu,.animasi-ucapan){display:none!important}
+.invitation-section-frame .galery_cli{display:block!important}
+.invitation-section-frame [data-section-root]:has(dialog[open]){height:auto!important;min-height:0!important}
+.invitation-section-frame dialog[open]{position:relative!important;inset:auto!important;box-sizing:border-box;width:calc(100% - 32px)!important;max-width:calc(100% - 32px)!important;max-height:none!important;margin:16px auto!important;padding:20px!important;color:#35252f;background:#fff;border:1px solid #ded2d8;border-radius:14px;font:16px/1.6 Component Sans,Arial,sans-serif;overflow-wrap:anywhere}
+.invitation-section-frame dialog .ow-gift-card{padding:16px 0}.invitation-section-frame dialog .ow-gift-card p{margin:8px 0}
+.invitation-section-frame img{max-width:100%}
+.invitation-section-frame [data-section-root] :is(input,textarea,select){box-sizing:border-box;max-width:100%;min-width:0}
+.invitation-section-frame [data-section-root] :is(h1,h2,h3,p){overflow-wrap:anywhere}
+.invitation-section-frame [data-section-root] form{min-width:0;max-width:100%}
+.invitation-section-frame [data-source-owner-body]{white-space:pre-line}
+.invitation-section-frame .layout-cover{display:block!important}
+.component-section{box-sizing:border-box;width:100%;max-width:620px!important;margin:auto;padding:48px 24px!important;color:#2b2028;font:16px/1.7 Component Sans,Arial,sans-serif;text-align:center;min-height:0!important}
+.component-section *{box-sizing:border-box}.component-section h1,.component-section h2,.component-section h3{color:inherit;font-family:Georgia,serif;line-height:1.25;margin:0 0 18px;overflow-wrap:anywhere}.component-section h1{font-size:38px}.component-section h2{font-size:32px}.component-section h3{font-size:24px}.component-section p{font:inherit;margin:12px 0;white-space:pre-line}.component-subtitle{opacity:.75}.component-copy{text-align:inherit;white-space:normal;overflow-wrap:anywhere}
+.component-section :is(button,.component-button){display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;margin:10px auto;padding:10px 20px;border:1px solid currentColor;border-radius:24px;background:transparent;color:inherit;font:inherit;font-size:14px;text-decoration:none;cursor:pointer}
+.component-section :is(button,a,input,textarea,select):focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.component-cover{min-height:844px!important;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:36px 24px!important;gap:12px}
+.component-cover .component-cover-image{width:100%;height:390px;object-fit:cover;border-radius:120px 120px 8px 8px;display:block;margin:0 auto 15px}.component-cover p{margin:0}.component-cover h1{margin:0}
+.component-profiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.component-profiles img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:100px 100px 6px 6px;margin:20px 0}.component-profiles h3{font-size:24px}.component-profiles p{font-size:14px}
+.component-event{padding:22px 0;border-top:1px solid #8884}.component-event:first-of-type{border-top:0}.component-form{display:grid;gap:14px;text-align:left}.component-form label{display:grid;gap:6px;font-size:14px}.component-form :is(input,select,textarea){width:100%;min-height:44px;padding:10px 12px;border:1px solid #a8a4a0;border-radius:6px;background:#fff;color:#292329;font:inherit}.component-countdown{font-variant-numeric:tabular-nums;font-size:22px;padding:16px}
+.component-qr{display:table;background:white;padding:14px;margin:24px auto;border-radius:6px}.component-qr img,.component-qr canvas{display:block;max-width:100%}.component-agenda{text-align:left;margin:24px 0}.component-agenda article{padding:16px 0;border-top:1px solid #8883}.component-agenda p{margin:5px 0 0;font-size:14px}
+.invitation-section-frame body[data-section-motion=none] [data-section-root] *{animation:none!important;transition:none!important}
+@media(max-width:340px){.component-section{padding-inline:18px!important}.component-profiles{gap:14px}.component-profiles h3{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.invitation-section-frame *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

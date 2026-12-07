@@ -1,0 +1,6 @@
+.darkMode p[data-v-5af8b6ab] { color: rgb(255, 255, 255); }
+#rsvp .will-join[data-v-5af8b6ab] { padding-bottom: 1rem; border-bottom: 1px solid rgb(228, 228, 228); }
+#rsvp .list-rsvp[data-v-5af8b6ab] { text-align: center; vertical-align: middle; padding-left: 0px; margin-bottom: 10px; max-height: 269px; overflow: hidden; }
+#rsvp .list-rsvp.isload[data-v-5af8b6ab] { max-height: inherit; }
+#rsvp .list-rsvp .avatar-item[data-v-5af8b6ab] { width: 50px; height: 50px; list-style: none; display: inline-block; font-weight: 900; border-radius: 50%; padding-top: 12px; margin-right: 5px; }
+#rsvp .list-rsvp .btn-success[data-v-5af8b6ab] { background-color: transparent !important; }

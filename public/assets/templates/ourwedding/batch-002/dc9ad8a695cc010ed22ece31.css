@@ -1,0 +1,4 @@
+.text-block-wrap[data-v-1585c810] { position: relative; }
+.text-block[data-v-1585c810] { margin: 0px; white-space: pre-wrap; word-break: break-word; }
+.text-block.is-editing[data-v-1585c810] { outline: rgb(0, 123, 255) dashed 2px; outline-offset: 2px; cursor: text; }
+.text-arch[data-v-1585c810] { display: inline-block; max-width: 100%; height: auto; overflow: visible; }

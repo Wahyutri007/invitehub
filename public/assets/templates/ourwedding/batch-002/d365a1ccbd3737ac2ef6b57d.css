@@ -1,0 +1,46 @@
+.main-page { position: relative; }
+.main-page::before { content: ""; position: fixed; inset: 0px; z-index: 60; pointer-events: none; opacity: 0.42; mix-blend-mode: multiply; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.38'/%3E%3C/svg%3E"); }
+.main-page img { filter: grayscale(1) contrast(1.06); }
+.np-half { position: relative; overflow: hidden; }
+.np-half::after { content: ""; position: absolute; inset: 0px; z-index: 4; pointer-events: none; mix-blend-mode: multiply; opacity: 0.5; background-image: radial-gradient(circle, rgba(25, 23, 21, 0.62) 0.9px, transparent 1.15px); background-size: 3.2px 3.2px; }
+.np-bw { filter: grayscale(1) contrast(1.04); }
+.np-halfbg { position: relative; }
+.np-halfbg::after { content: ""; position: absolute; inset: 0px; z-index: 1; pointer-events: none; mix-blend-mode: multiply; opacity: 0.45; background-image: radial-gradient(circle, rgba(25, 23, 21, 0.6) 1px, transparent 1.3px); background-size: 3.6px 3.6px; }
+.np-clip { box-shadow: rgba(25, 23, 21, 0.18) 0px 7px 20px; }
+.np-cols .text-block { column-count: 2; column-gap: 18px; hyphens: auto; text-align: justify !important; }
+.np-drop .text-block::first-letter { float: left; font-family: "Playfair Display", serif; font-weight: 700; font-size: 56px; line-height: 0.76; padding: 6px 8px 0px 0px; color: rgb(25, 23, 21); }
+@keyframes np-ticker { 
+  0% { transform: translateX(0px); }
+  100% { transform: translateX(-50%); }
+}
+.np-ticker { overflow: hidden; background: rgb(25, 23, 21); padding: 6px 0px; }
+.np-ticker .text-block { display: inline-block; white-space: nowrap; animation: 26s linear 0s infinite normal none running np-ticker; will-change: transform; }
+@media (prefers-reduced-motion: reduce) {
+  .np-ticker .text-block { animation: auto ease 0s 1 normal none running none; }
+}
+.np-stamp .text-block { display: inline-block; transform: rotate(-7deg); border: 2px solid rgba(25, 23, 21, 0.5); padding: 7px 14px; color: rgba(25, 23, 21, 0.62); box-shadow: rgba(25, 23, 21, 0.28) 0px 0px 0px 1px inset; }
+.np-barcode { background-image: repeating-linear-gradient(90deg, rgb(25, 23, 21) 0px, rgb(25, 23, 21) 2px, transparent 2px, transparent 4px, rgb(25, 23, 21) 4px, rgb(25, 23, 21) 5px, transparent 5px, transparent 8px, rgb(25, 23, 21) 8px, rgb(25, 23, 21) 11px, transparent 11px, transparent 13px); }
+.np-quote .text-block { margin: 0px; }
+.np-dateline .db-text { font-size: 7.5px; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; }
+.np-cd .db-countdown { gap: 0px; justify-content: space-between; width: 100%; }
+.np-cd .db-sep { display: none; }
+.np-cd .db-cd { background: none; border: 0px; padding: 0px; min-width: 0px; flex: 1 1 0%; }
+.np-cd .db-cd span { font-size: 32px; line-height: 1; color: rgb(244, 241, 233); font-weight: 400; }
+.np-cd .db-cd small { display: block; font-size: 8px; letter-spacing: 0.22em; text-transform: uppercase; color: rgba(244, 241, 233, 0.72); margin-top: 7px; }
+.np-cal .db-cal { background: none; border: 0px; box-shadow: none; padding: 0px; border-radius: 0px; }
+.np-cal .db-cal__title { font-family: Montserrat, sans-serif; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: rgb(25, 23, 21); margin: 10px 0px 12px; }
+.np-cal .db-cal__head { color: rgb(107, 102, 96); letter-spacing: 0.1em; text-transform: uppercase; }
+.np-cal .db-cal__num { color: rgb(25, 23, 21); }
+.np-wishes .wish_noimage_wrap { background: none !important; box-shadow: none !important; border-radius: 0px !important; padding: 0px !important; border: 0px !important; }
+.np-wishes .item-wish { background: none !important; border-width: 0px 0px 1px !important; border-style: none none solid !important; border-color: currentcolor currentcolor rgba(25, 23, 21, 0.22) !important; border-image: none !important; border-radius: 0px !important; box-shadow: none !important; padding: 14px 0px !important; margin: 0px !important; }
+.np-wishes .col-2, .np-wishes .avatar-item { display: none !important; }
+.np-wishes .col-10 { flex: 0 0 100% !important; max-width: 100% !important; padding: 0px !important; }
+.np-wishes .row { margin: 0px !important; }
+.np-wishes .message-wish { background: none transparent !important; box-shadow: none !important; border: 0px !important; border-radius: 0px !important; padding: 0px !important; }
+.np-wishes .message-wish::before, .np-wishes .message-wish::after, .np-wishes .arrow-left::before, .np-wishes .arrow-left::after { display: none !important; content: none !important; }
+.np-wishes .message-wish p { font-family: "PT Serif", serif !important; font-size: 12px !important; line-height: 1.8 !important; color: rgb(43, 40, 37) !important; margin: 0px !important; }
+.np-wishes .message-wish b { display: block; margin-bottom: 2px; font-family: Montserrat, sans-serif !important; font-size: 10px !important; font-weight: 600 !important; letter-spacing: 0.2em !important; text-transform: uppercase !important; color: rgb(25, 23, 21) !important; }
+.np-wishes .message-wish p:first-child { letter-spacing: 0.06em; font-family: Montserrat, sans-serif !important; font-size: 9.5px !important; line-height: 1.5 !important; color: rgb(107, 102, 96) !important; margin-bottom: 6px !important; }
+.np-rsvp .btn, .np-wishes .btn, .np-gift .btn { text-transform: uppercase; letter-spacing: 0.18em; font-size: 11px; border-radius: 0px !important; }
+.np-rsvp .custom-control-label::before { border-color: rgb(25, 23, 21) !important; }
+.np-rsvp .custom-control-input:checked ~ .custom-control-label::before { background-color: rgb(25, 23, 21) !important; border-color: rgb(25, 23, 21) !important; }

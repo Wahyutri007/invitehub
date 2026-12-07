@@ -1,0 +1,15 @@
+.game-iso .iso-card .form-control { border-radius: 10px; box-shadow: rgba(122, 77, 44, 0.16) 0px 2px 4px inset; transition: border-color 0.18s, box-shadow 0.18s; padding: 0.85rem 0.8rem !important; font-size: 0.95rem !important; color: rgb(36, 26, 18) !important; background: rgb(251, 244, 226) !important; border: 2px solid rgba(58, 36, 21, 0.35) !important; }
+.game-iso .iso-card .form-control::placeholder { color: rgb(163, 144, 122); }
+.game-iso .iso-card .form-control:focus { border-color: rgb(176, 125, 36) !important; box-shadow: rgba(122, 77, 44, 0.16) 0px 2px 4px inset, rgba(224, 174, 74, 0.4) 0px 0px 0px 3px !important; }
+.game-iso .iso-card .custom-control-input:checked ~ .custom-control-label::before { background: rgb(84, 143, 38) !important; border-color: rgb(58, 36, 21) !important; }
+.game-iso .iso-card .custom-control-label::before { border: 2px solid rgba(58, 36, 21, 0.4); background: rgb(251, 244, 226); }
+.game-iso .iso-card .alert { border: 2px solid rgba(58, 36, 21, 0.28); border-radius: 10px; font-size: 0.85rem; }
+.game-iso .iso-card .custom-control-label { font-size: 0.9rem !important; }
+.game-iso .iso-card .col-form-label { font-size: 0.85rem !important; padding-top: 0px !important; }
+.game-iso .iso-card .container { padding: 0px !important; }
+.game-iso .iso-card p { font-size: 0.9rem; }
+.game-iso .iso-card h3 { text-align: center; }
+.game-iso .iso-card .iso-radio .custom-control { text-align: left; margin-bottom: 0.3rem; }
+.game-iso .iso-card #story-vertical .item-story-v .content-story-v .content-story-title { font-size: 1.5rem; line-height: 1.3; position: relative !important; }
+.game-iso .iso-card .content-story { font-size: 0.9rem !important; }
+.game-iso .iso-card .content-story-footer, .trigger-custom-design { display: none !important; }

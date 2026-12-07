@@ -1,0 +1,29 @@
+<?php
+
+// Existing photo paths selected for illustration replacement on 4 December 2026.
+// Hashes identify the old paths without copying photographs or invitation records.
+return [
+    'replaced_photo_hashes' => [
+        0 => '01d5aa78cfd21af3e19999ac3be36c33a30cb863e9c628deb059a00bbd8c1329',
+        2 => '219162ae6d8729f613a3a36513e8b79229371473c4d92b995b21c11ecdb68305',
+        3 => '28770ea6cb3f58f3f362836bff1bc9d926a97bfec5f7619cee8f573889215b78',
+        4 => '2a540b9856ea84434ab9bf4cc63a63df356b64ec1015a1300da0438cbe631e85',
+        5 => '32915c9f856c5cddda35f6c06eaa939ecc7515e634bd66cc29dcbfbfce6d8dc9',
+        6 => '3684443f259d38c6b939ee57b9bd16614a1c24d8879ec3229577ab5749abb159',
+        7 => '597f4c986516842f3730362cd488f73e98cab414cffd8b30940f50cf8a1aa893',
+        8 => '5b5cba27c98872b65e240476c3927194749ff3f6d95360c27ae6d5c3cfaa9f21',
+        9 => '5f5680ee204345621a2766ba7232f0a373fdf98190084871b2e3d1a806bfc3f8',
+        11 => '6e2f582e949a62384425439fd6e76bae5768fe600c4083cfcc6d1c92e275523d',
+        12 => '96aee4f6e292206841e9afae5c22696999b834512bcaec628d9b76172cf17948',
+        13 => '9be90072103ac7dd01741bbf5e03e4b899371872965361f493691b7d77213de3',
+        14 => '9bfa2d8267def35a5dda1f23ad49b85ef9a47d6b41cf96624b8b84184610a3e3',
+        15 => 'a31d71f8fa843d02ebb62fbb2c058cbd2eeeab473443d06c65320c1aa7ae3a76',
+        16 => 'aa47c3e88af720e24597db9421af6a96dfe5d26d52e6804be388e8b007479d4e',
+        17 => 'af580cccfc1891ca08d97449175205f7127aa05e714bcbf8034fe0eb64c95ec2',
+        18 => 'c4c1cb72994686d670dfb850b3434ee19000daab4c531227a15316eb157f5e06',
+        19 => 'd46ae77c2d73184e2a3e9b7cfb335d5d634dba495cebac9a2cc01717d3b97728',
+        21 => 'e1475e35901a1c18b243e9ed6aa9998b3667be60f6c12e541cb2ccaf0232b0c8',
+        22 => 'eececadd0eb3ffb690393bac7250d3efae5306baa339e8dac35afd5dd25a50ef',
+        23 => 'fef3c86cbcaf9a01a016513dd96515d9fb18f0e0e0fe4f22f5a42e82e81bcce2',
+    ],
+];

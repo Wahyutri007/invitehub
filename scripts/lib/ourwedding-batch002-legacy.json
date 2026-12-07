@@ -1,0 +1,53 @@
+{
+  "scopes": [
+    "data-v-196413a6",
+    "data-v-28263841",
+    "data-v-cdd837c4",
+    "data-v-7d3865f3",
+    "data-v-4098b78f",
+    "data-v-aeddd9de",
+    "data-v-33df03a8",
+    "data-v-d94959b2",
+    "data-v-3e4436ba",
+    "data-v-5af8b6ab",
+    "data-v-84f4adda",
+    "data-v-c1798df2",
+    "data-v-36a96654",
+    "data-v-7a29b67e"
+  ],
+  "fonts": [
+    "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "-regular-light",
+    "brittney-signature",
+    "-regular-black",
+    "-regular-regular"
+  ],
+  "ancestors": [
+    {
+      "tag": "div",
+      "attributes": {
+        "id": "main-wrap",
+        "class": "cover no-scroll",
+        "data-v-196413a6": ""
+      }
+    },
+    {
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "tag": "div",
+      "attributes": {
+        "id": "__layout"
+      }
+    },
+    {
+      "tag": "div",
+      "attributes": {
+        "id": "__nuxt"
+      }
+    }
+  ],
+  "styleSheets": 50,
+  "css_path": "/assets/templates/ourwedding/batch-003/49c5faad42e85d9340f78996.css"
+}

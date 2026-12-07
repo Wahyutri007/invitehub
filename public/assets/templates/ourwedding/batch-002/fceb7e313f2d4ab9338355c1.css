@@ -1,0 +1,31 @@
+.tema-fr .fr-form .form-group, .tema-fr .fr-live .form-group { margin-bottom: 10px; }
+.tema-fr .fr-form .form-control, .tema-fr .fr-live .form-control { height: auto; border-radius: 26px; padding: 13px 18px !important; border: 1px dashed rgb(0, 0, 0) !important; background: transparent !important; box-shadow: none !important; font-family: Marcellus, Georgia, serif !important; font-size: 16px !important; color: rgb(0, 0, 0) !important; }
+.tema-fr .fr-form .form-control::placeholder, .tema-fr .fr-live .form-control::placeholder { color: rgba(0, 0, 0, 0.5); font-size: 10.5px; letter-spacing: 0.26em; text-transform: uppercase; }
+.tema-fr .fr-form .form-control:focus, .tema-fr .fr-live .form-control:focus { border-style: solid !important; }
+.tema-fr .fr-form .form-control[readonly], .tema-fr .fr-live .form-control[readonly] { opacity: 0.65; }
+.tema-fr .fr-form textarea.form-control, .tema-fr .fr-live textarea.form-control { border-radius: 16px; resize: none; }
+.tema-fr .fr-form .custom-select, .tema-fr .fr-live .custom-select { height: auto; padding: 13px 18px; border-radius: 26px; border: 1px dashed rgb(0, 0, 0); background-color: transparent; box-shadow: none; font-family: Marcellus, Georgia, serif; font-size: 16px; color: rgb(0, 0, 0); }
+.tema-fr .fr-form .custom-select:invalid, .tema-fr .fr-live .custom-select:invalid { color: rgba(0, 0, 0, 0.5); font-size: 10.5px; letter-spacing: 0.26em; text-transform: uppercase; }
+.tema-fr .fr-form .custom-select:invalid option, .tema-fr .fr-live .custom-select:invalid option { color: rgb(0, 0, 0); font-size: 16px; letter-spacing: 0px; text-transform: none; }
+.tema-fr .fr-form .col-form-label, .tema-fr .fr-form legend, .tema-fr .fr-live .col-form-label, .tema-fr .fr-live legend { letter-spacing: 0.26em; text-transform: uppercase; color: rgb(0, 0, 0); font-family: Marcellus, Georgia, serif !important; font-size: 10.5px !important; padding: 4px 0px 8px !important; }
+.tema-fr .fr-form .custom-control, .tema-fr .fr-live .custom-control { margin-bottom: 8px; }
+.tema-fr .fr-form .custom-control-label, .tema-fr .fr-live .custom-control-label { color: rgb(0, 0, 0); padding-top: 1px; font-family: Marcellus, Georgia, serif !important; font-size: 15px !important; }
+.tema-fr .fr-form .custom-control-label::before, .tema-fr .fr-live .custom-control-label::before { border: 1px solid rgb(0, 0, 0) !important; background: transparent !important; box-shadow: none !important; }
+.tema-fr .fr-form .custom-control-input:checked ~ .custom-control-label::before, .tema-fr .fr-live .custom-control-input:checked ~ .custom-control-label::before { background: rgb(0, 0, 0) !important; }
+.tema-fr .fr-form .form-text, .tema-fr .fr-live .form-text { font-family: Marcellus, Georgia, serif; font-size: 12px; color: rgba(0, 0, 0, 0.6) !important; }
+.tema-fr .fr-form .alert, .tema-fr .fr-live .alert { border-radius: 6px; border: 1px dashed rgb(0, 0, 0); background: transparent; color: rgb(0, 0, 0); font-family: Marcellus, Georgia, serif; font-size: 14px; padding: 10px 14px; margin: 0px; }
+.tema-fr .fr-form #card-rsvp, .tema-fr .fr-live #card-rsvp { padding: 14px; text-align: center; }
+.tema-fr .fr-form #card-rsvp canvas, .tema-fr .fr-live #card-rsvp canvas { max-width: 100%; height: auto !important; }
+.tema-fr .fr-form #card-rsvp h3, .tema-fr .fr-live #card-rsvp h3 { text-transform: uppercase; letter-spacing: -0.02em; font: 600 22px / 1 Urbanist, sans-serif !important; color: rgb(0, 0, 0) !important; }
+.tema-fr .fr-form #card-rsvp p, .tema-fr .fr-live #card-rsvp p { font-family: Marcellus, Georgia, serif; color: rgb(0, 0, 0); }
+.tema-fr .fr-live { padding: 22px 16px 20px; text-align: center; }
+.tema-fr .fr-live .container { padding: 0px; }
+.tema-fr .fr-live h1 { letter-spacing: -0.02em; text-transform: uppercase; margin-bottom: 12px; font: 600 28.8px / 23px Urbanist, sans-serif !important; color: rgb(0, 0, 0) !important; }
+.tema-fr .fr-live p { font-size: 15px; line-height: 1.6; font-family: Marcellus, Georgia, serif !important; color: rgb(0, 0, 0) !important; }
+.tema-fr .fr-live .btn { letter-spacing: 0.15em; text-transform: uppercase; background: rgb(0, 0, 0) !important; border-color: rgb(0, 0, 0) !important; color: rgb(250, 247, 239) !important; border-radius: 4px !important; font: 600 12px / 1 Urbanist, sans-serif !important; padding: 14px 20px !important; }
+.tema-fr .fr-video > .cover, .tema-fr .fr-video iframe { width: 100%; }
+.tema-fr .fr-video > .cover { border-radius: 26px 22px 28px 20px / 22px 28px 20px 26px; overflow: hidden; background: rgb(20, 18, 16); }
+.tema-fr .fr-video iframe { display: block; aspect-ratio: 16 / 9; height: auto; border: 0px; }
+.tema-fr .fr-serif p { margin: 0px 0px 0.6em; }
+.tema-fr .fr-serif p:last-child { margin-bottom: 0px; }
+.trigger-custom-design { display: none !important; }

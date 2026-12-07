@@ -1,0 +1,7 @@
+.fp-watermark { display: none !important; }
+.section { height: 100vh; }
+.content-area .galleriSection { float: none !important; }
+.content-area .galleriSection #owl-slider .item { height: 50vh; }
+.content-area .cover { float: none; }
+.rsvp-button .will-join { display: none; }
+.rsvp-button button { border: 2px solid rgb(192, 146, 86); background: rgb(101, 65, 35); padding: 1rem 2rem; font-size: 22px; }

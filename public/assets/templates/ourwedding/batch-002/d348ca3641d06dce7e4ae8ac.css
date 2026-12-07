@@ -1,0 +1,12 @@
+.trigger-custom-design { display: none !important; }
+.game-java-v2 .v2-card .form-control { border-radius: 12px; padding: 0.85rem 1rem !important; font-size: 1rem !important; background-color: rgb(239, 238, 234) !important; border: 0px !important; }
+.game-java-v2 .v2-card .col-form-label, .game-java-v2 .v2-card .custom-control-label { font-size: 1rem !important; padding-top: 0px !important; }
+.game-java-v2 .v2-card .container { padding: 0px !important; }
+.game-java-v2 .v2-card .story-sec #story .title-text { display: none !important; }
+.game-java-v2 .v2-card #story-vertical .item-story-v .content-story-v .content-story-title { line-height: 1.5; font-size: 1.6rem; position: relative !important; }
+.game-java-v2 .v2-card .content-story { font-size: 1rem !important; }
+.game-java-v2 .v2-card .content-story-footer { display: none !important; }
+.game-java-v2 .v2-card h3 { text-align: center; line-height: 1.2; }
+.game-java-v2 .v2-card p { font-size: 1rem !important; text-align: center; }
+.game-java-v2 .crew-dialog .v2-card p { text-align: center; }
+.game-java-v2 .crew-dialog .v2-card .v2-account__address, .game-java-v2 .gift-dialog .v2-card .v2-account p { text-align: left; }

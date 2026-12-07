@@ -94,6 +94,38 @@ class InvitationSpecialAssetsTest extends TestCase
         $this->assertSame('petals', $experience['ambientEffect']);
     }
 
+    public function test_slide_transition_catalog_contains_one_hundred_searchable_presets(): void
+    {
+        $transitions = builder_slide_transition_catalog();
+
+        $this->assertCount(100, $transitions);
+        $this->assertCount(100, array_unique(array_column($transitions, 'id')));
+        $this->assertSame('rumah-gadang', $transitions[0]['family']);
+        $this->assertSame('cahaya', $transitions[99]['family']);
+
+        $transition = normalize_builder_slide_transition([
+            'slideTransition' => 'slide-transition-100',
+            'slideTransitionDuration' => 99,
+        ]);
+        $this->assertSame('slide-transition-100', $transition['slideTransition']);
+        $this->assertSame('cahaya', $transition['slideTransitionFamily']);
+        $this->assertSame(10, $transition['slideTransitionVariant']);
+        $this->assertSame(2.4, $transition['slideTransitionDuration']);
+
+        $none = normalize_builder_slide_transition(['slideTransition' => 'tidak-valid']);
+        $this->assertSame('none', $none['slideTransition']);
+    }
+
+    public function test_slide_transition_picker_renders_all_one_hundred_presets(): void
+    {
+        $html = view('shared.builder-slide-transition-inspector')->render();
+
+        $this->assertSame(100, substr_count($html, 'data-v70-transition-card'));
+        $this->assertStringContainsString('Rumah Gadang Halus', $html);
+        $this->assertStringContainsString('Cahaya Dramatis', $html);
+        $this->assertStringContainsString('data-v70-transition="none"', $html);
+    }
+
     public function test_photo_items_are_safely_normalized_for_free_position_editor(): void
     {
         $items = normalize_builder_media_items([[

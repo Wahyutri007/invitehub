@@ -3,8 +3,10 @@
 namespace App\Http\Controllers;
 
 use App\Services\PageResponder;
+use App\Support\DesignCatalog;
 use FilesystemIterator;
 use finfo;
+use Illuminate\Http\Exceptions\HttpResponseException;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
 use PDO;
@@ -774,7 +776,32 @@ class DashboardController extends Controller
             if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 verify_csrf();
                 $template = find_wedding_template((int)post('template_id'));
-                $mode = in_array(post('mode', 'design'), ['design', 'full'], true) ? post('mode', 'design') : 'design';
+                $action = (string)post('action');
+
+                if ($action === 'create_from_template') {
+                    if (!$template || $template['status'] !== 'active') {
+                        flash('danger', 'Template tidak tersedia.');
+                    } elseif (!template_user_can_access($template, $user)) {
+                        flash('danger', 'Template premium tersedia untuk paket Basic dan Premium.');
+                    } elseif (!can_create_wedding($user)) {
+                        flash('danger', 'Limit undangan paket Anda sudah tercapai. Silakan upgrade paket melalui admin.');
+                    } else {
+                        try {
+                            $newWeddingId = create_wedding_from_template_for_user($template, $user);
+                            activity_log('wedding.created', 'Undangan dibuat dari katalog template.', (int)$user['id'], ['template_id' => (int)$template['id']], 'wedding', $newWeddingId);
+                            flash('success', 'Template "' . $template['name'] . '" sudah disalin ke draft. Klik teks di canvas atau drag gambar ke area media untuk mengubah isi.');
+                            app_redirect('dashboard/weddings/edit.php?id=' . $newWeddingId . '#builder');
+                        } catch (HttpResponseException $redirect) {
+                            throw $redirect;
+                        } catch (Throwable $error) {
+                            error_log('Create from template failed: ' . $error->getMessage());
+                            flash('danger', 'Template gagal disiapkan untuk editor. Periksa database lalu coba kembali.');
+                        }
+                    }
+                    app_redirect('dashboard/templates.php');
+                }
+
+                $mode = is_super_admin($user) && post('mode') === 'full' ? 'full' : 'design';
             
                 if (!$wedding || !$template || $template['status'] !== 'active') {
                     flash('danger', 'Template atau undangan tidak tersedia.');
@@ -784,8 +811,10 @@ class DashboardController extends Controller
                     try {
                         apply_wedding_template((int)$wedding['id'], $template, $mode);
                         $label = $mode === 'full' ? 'layout beserta contoh konten' : 'desain dan urutan layout';
-                        flash('success', 'Template “' . $template['name'] . '” berhasil diterapkan: ' . $label . '.');
+                        flash('success', 'Template "' . $template['name'] . '" berhasil diterapkan: ' . $label . '.');
                         app_redirect('dashboard/weddings/edit.php?id=' . $wedding['id'] . '#builder');
+                    } catch (HttpResponseException $redirect) {
+                        throw $redirect;
                     } catch (Throwable $error) {
                         error_log('Apply template failed: ' . $error->getMessage());
                         flash('danger', 'Template gagal diterapkan. Periksa database lalu coba kembali.');
@@ -794,9 +823,12 @@ class DashboardController extends Controller
                 app_redirect('dashboard/templates.php' . ($wedding ? '?wedding_id=' . $wedding['id'] : ''));
             }
             
-            $templateCatalog = paginate_wedding_template_catalog(true, $_GET, 12);
-            if ($weddingId > 0) $templateCatalog['query']['wedding_id'] = $weddingId;
-            $templates = $templateCatalog['items'];
+            $catalogInput = $_GET;
+            if ($wedding && !isset($catalogInput['event']) && !isset($catalogInput['type'])) {
+                $catalogInput['type'] = $wedding['invitation_type'] ?? 'wedding';
+            }
+            if ($weddingId > 0) $catalogInput['wedding_id'] = $weddingId;
+            $designCatalog = DesignCatalog::build(get_wedding_templates(true), $catalogInput);
             $invitationTypes = invitation_type_catalog();
             
             $data = get_defined_vars();
@@ -817,22 +849,12 @@ class DashboardController extends Controller
                 finish_response('Template tidak ditemukan atau sudah tidak aktif.');
             }
 
-            $eventType = normalize_invitation_type((string)($template['event_type'] ?? 'general'));
+            $sampleInvitation = template_sample_invitation($template);
+            $eventType = normalize_invitation_type((string)$sampleInvitation['invitation_type']);
             $typeConfig = invitation_type_catalog()[$eventType];
-            $samplePrimary = trim((string)($typeConfig['sample_primary'] ?? 'Nama Acara')) ?: 'Nama Acara';
-            $sampleSecondary = trim((string)($typeConfig['sample_secondary'] ?? ''));
-            $sampleInvitation = [
-                'title' => (string)($typeConfig['default_title'] ?? $template['name']),
-                'invitation_type' => $eventType,
-                'invitation_meta' => json_encode([
-                    'primary_name' => $samplePrimary,
-                    'secondary_name' => $sampleSecondary,
-                ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
-                'bride_name' => $samplePrimary,
-                'groom_name' => $sampleSecondary,
-                'bride_nickname' => $samplePrimary,
-                'groom_nickname' => $sampleSecondary,
-            ];
+            $sampleMeta = decode_builder_json($sampleInvitation['invitation_meta'] ?? '');
+            $samplePrimary = trim((string)($sampleMeta['primary_name'] ?? $sampleInvitation['bride_name'] ?? 'Nama Acara')) ?: 'Nama Acara';
+            $sampleSecondary = trim((string)($sampleMeta['secondary_name'] ?? $sampleInvitation['groom_name'] ?? ''));
 
             $invitationProfile = invitation_profile($sampleInvitation);
             $definitions = default_wedding_blocks();

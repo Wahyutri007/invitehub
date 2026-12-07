@@ -1,0 +1,51 @@
+.ct-borang * { font-family: var(--rsvp-btn-font, inherit) !important; }
+.ct-ucapan * { font-family: var(--wish-btn-font, inherit) !important; }
+.ct-hadiah * { font-family: var(--gift-btn-font, inherit) !important; }
+.ct-borang, .ct-ucapan, .ct-hadiah, .ct-kalender, .ct-hitung { align-self: stretch !important; font-size: 13px; }
+.ct-borang input, .ct-borang select, .ct-borang textarea, .ct-hadiah input, .ct-hadiah select, .ct-hadiah textarea { background: transparent !important; border-width: 0px 0px 1px !important; border-style: none none solid !important; border-color: currentcolor !important; border-image: none !important; border-radius: 0px !important; color: inherit !important; font-size: 13px !important; }
+.ct-borang input::placeholder, .ct-borang textarea::placeholder, .ct-hadiah input::placeholder, .ct-hadiah textarea::placeholder { color: inherit !important; opacity: 0.6; }
+.ct-borang label, .ct-borang p, .ct-hadiah p, .ct-hadiah label { color: inherit !important; }
+.ct-ucapan input, .ct-ucapan textarea { background: rgba(255, 255, 255, 0.55) !important; border: 1px solid rgba(0, 0, 0, 0.12) !important; border-radius: 12px !important; color: inherit !important; font-size: 13px !important; }
+.ct-borang button, .ct-ucapan button, .ct-hadiah button { font-weight: 600 !important; font-size: 11px !important; letter-spacing: 0.16em !important; text-transform: uppercase !important; border-radius: 999px !important; }
+.ct-hadiah .gw__btn { color: rgba(255, 255, 255, 0.95) !important; }
+.ct-borang .custom-control-label::before { border-color: currentcolor !important; background-color: transparent !important; box-shadow: none !important; }
+.ct-borang .custom-control-input:checked ~ .custom-control-label::before { background-color: currentcolor !important; }
+.ct-ucapan b { font-weight: 700; font-size: 14px; letter-spacing: 0.03em; color: inherit; }
+.ct-ucapan .message-wish { border-radius: 14px !important; box-shadow: none !important; }
+.ct-kalender .db-cal__title { font-size: 13px; letter-spacing: 0.3em; }
+.ct-tombol .btn-widget { height: 40px; align-items: center; justify-content: center; width: 100%; white-space: nowrap; box-sizing: border-box; font-weight: 600 !important; letter-spacing: 0.18em !important; padding: 0px 24px !important; display: inline-flex !important; }
+.ct-tombol-garis .btn-widget { border: 1px solid !important; background: transparent !important; }
+.ct-tombol .btn-widget:active, .ct-tombol-buka .obtn-widget:active { transform: scale(0.98); }
+.ct-hias:not(.is-editor) { pointer-events: none; }
+.ct-jeda { opacity: 0; }
+.ct-goyang { animation: 1.3s steps(1) 0s infinite normal none running ct-goyang; transform-origin: 50% 70%; }
+.ct-goyang-b { animation-delay: -0.65s; }
+@keyframes ct-goyang { 
+  0% { transform: rotate(-3deg) translate(0px, 0px); }
+  33% { transform: rotate(2deg) translate(0.6px, -0.6px); }
+  66% { transform: rotate(-1deg) translate(-0.6px, 0.6px); }
+}
+.ct-denyut { animation: 1.5s ease-in-out 0s infinite normal none running ct-denyut; }
+@keyframes ct-denyut { 
+  0%, 100% { transform: scale(1) rotate(-6deg); }
+  50% { transform: scale(1.18) rotate(5deg); }
+}
+.ct-hias:not(.is-editor) { pointer-events: none; }
+.ct-tamu .gn-name { display: block; line-height: 1.15; }
+.ct-tombol-buka .obtn-widget { font-family: inherit; font-weight: 700 !important; font-size: 12px !important; letter-spacing: 0.12em !important; padding: 13px 30px !important; border-radius: 999px !important; box-shadow: rgba(0, 0, 0, 0.18) 0px 4px 0px, rgba(0, 0, 0, 0.6) 0px 14px 24px -14px !important; }
+.ct-pil-tombol .btn-widget { border-width: 1.5px !important; }
+.ct-kalender { background: rgba(255, 255, 255, 0.9); border-radius: 10px; overflow: hidden; padding: 0px 8px 10px; box-shadow: rgba(90, 15, 20, 0.55) 0px 12px 26px -16px; align-self: auto !important; }
+.ct-kalender .db-cal__title { background: currentcolor; margin: 0px -8px 8px; padding: 7px 0px; letter-spacing: 0.14em; }
+.ct-kalender .db-cal__title, .ct-kalender .db-cal__title *, .ct-kalender .db-cal__cell.sel { -webkit-text-fill-color: rgba(255, 255, 255, 0.96); }
+.ct-kalender .db-cal__cell.sel { color: inherit !important; }
+.ct-rd-item { min-height: 128px; }
+.ct-rd-item .ct-rd-teks { margin-left: 56% !important; margin-right: 22px !important; }
+.ct-rd-item:nth-child(2n) .ct-rd-teks { margin-left: 22px !important; margin-right: 56% !important; }
+.ct-rd-item:nth-child(2n) .ct-rd-teks, .ct-rd-item:nth-child(2n) .ct-rd-teks * { text-align: right !important; }
+.ct-rd-item:nth-child(2n) .ct-rd-gbr { left: auto !important; right: 34px !important; }
+.ct-hitung { align-self: center !important; }
+.ct-hitung .db-cd small { font-family: var(--rsvp-btn-font, inherit); text-transform: lowercase; letter-spacing: 0.04em; }
+.km { --km-paper: rgb(247, 241, 230) !important; --km-ink: rgb(94, 85, 82) !important; --km-accent: rgb(163, 22, 31) !important; --km-on-accent: rgb(247, 241, 230) !important; --km-line: rgba(163, 22, 31, 0.25) !important; --km-tint: rgb(240, 230, 218) !important; --km-mute: rgb(130, 120, 116) !important; }
+@media (prefers-reduced-motion: reduce) {
+  .animate__animated, .ct-goyang, .ct-denyut { animation: auto ease 0s 1 normal none running none !important; }
+}

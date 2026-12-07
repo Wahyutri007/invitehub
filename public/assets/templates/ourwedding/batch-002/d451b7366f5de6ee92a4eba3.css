@@ -1,0 +1,10 @@
+.pos-left[data-v-12b488b9] { text-align: left; }
+.pos-center[data-v-12b488b9] { text-align: center; }
+.pos-right[data-v-12b488b9] { text-align: right; }
+.pos-block .btn-widget[data-v-12b488b9] { display: block; text-align: center; }
+.btn-widget[data-v-12b488b9], .button-block[data-v-12b488b9] { border-radius: inherit; }
+.btn-widget[data-v-12b488b9] { display: inline-block; cursor: pointer; text-decoration: none; background: rgb(0, 123, 255); color: rgb(255, 255, 255); transition: opacity 0.15s; }
+.btn-widget[data-v-12b488b9]:hover { opacity: 0.9; text-decoration: none; }
+.size-sm[data-v-12b488b9] { padding: 6px 14px; font-size: 13px; }
+.size-md[data-v-12b488b9] { padding: 10px 22px; font-size: 15px; }
+.size-lg[data-v-12b488b9] { padding: 14px 30px; font-size: 17px; }

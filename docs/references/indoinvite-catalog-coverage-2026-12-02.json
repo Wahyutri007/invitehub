@@ -1,0 +1,88 @@
+{
+  "observed_on": "2026-12-02",
+  "scope": "13 public catalogs directly linked from the homepage, including the separately inventoried wedding catalog; theme IDs only, not implementations.",
+  "wedding_catalog_url": "https://indoinvite.com/hasil/1952?contoh=1",
+  "wedding_catalog_count": 477,
+  "other_catalogs": [
+    {
+      "url": "https://indoinvite.com/hasil/12810?contoh=1",
+      "preview_count": 0,
+      "status": "no_previews",
+      "note": "No preview IDs could be extracted; catalog completeness is undetermined."
+    },
+    {
+      "url": "https://indoinvite.com/hasil/15686?contoh=1&filter=dewasa",
+      "preview_count": 477,
+      "additional_ids": [],
+      "missing_wedding_ids": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://indoinvite.com/hasil/230197?contoh=1&filter=natal",
+      "preview_count": 477,
+      "additional_ids": [],
+      "missing_wedding_ids": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://indoinvite.com/hasil/25426?contoh=1&filter=muslim",
+      "preview_count": 0,
+      "status": "no_previews",
+      "note": "No preview IDs could be extracted; catalog completeness is undetermined."
+    },
+    {
+      "url": "https://indoinvite.com/hasil/27032?contoh=1",
+      "status": "error",
+      "error_type": "HTTPError",
+      "note": "No preview IDs could be extracted; catalog completeness is undetermined."
+    },
+    {
+      "url": "https://indoinvite.com/hasil/34719?contoh=1",
+      "preview_count": 477,
+      "additional_ids": [],
+      "missing_wedding_ids": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://indoinvite.com/hasil/36050?contoh=1&filter=anak",
+      "preview_count": 477,
+      "additional_ids": [],
+      "missing_wedding_ids": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://indoinvite.com/hasil/36769?contoh=1",
+      "preview_count": 477,
+      "additional_ids": [],
+      "missing_wedding_ids": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://indoinvite.com/hasil/36799?contoh=1&filter=formal",
+      "preview_count": 477,
+      "additional_ids": [],
+      "missing_wedding_ids": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://indoinvite.com/hasil/38716?contoh=1&filter=muslim",
+      "preview_count": 0,
+      "status": "no_previews",
+      "note": "No preview IDs could be extracted; catalog completeness is undetermined."
+    },
+    {
+      "url": "https://indoinvite.com/hasil/40440?contoh=1&filter=muslim",
+      "preview_count": 477,
+      "additional_ids": [],
+      "missing_wedding_ids": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://indoinvite.com/hasil/5081?contoh=1&filter=formal",
+      "preview_count": 477,
+      "additional_ids": [],
+      "missing_wedding_ids": [],
+      "status": "ok"
+    }
+  ]
+}

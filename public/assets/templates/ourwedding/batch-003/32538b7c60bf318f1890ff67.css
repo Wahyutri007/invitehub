@@ -1,0 +1,61 @@
+
+      
+      @font-face { 
+        font-family: 'julietta-messie'; 
+        src: local("__unavailable_source_font__"); 
+      } 
+      .font-title, .hover-title:hover, .after-title:after, .before-title:before {
+        font-family: 'julietta-messie' !important; 
+      }
+       
+      #bottom-bar .wrapper {
+        background-color: rgba(252,252,253,1) !important;
+      }
+      #quote, #live, #coupleProfile, #galleries, #weddingDetail, #story, #wishes, #footer, .premium #hours, .premium #minutes, .premium #seconds, .premium #days, .premium #rsvp, .btn-premium{
+        background-color: #fcfcfd;
+      }
+      .content-layout p, #also_inviting li {
+        color: #809391;
+      }
+      .content-layout h4, .content-layout h3, .content-layout h1, .btn-premium {
+        color: #92c8c1;
+      }
+      .content-layout .alert {
+        border-color: #92c8c1;
+        background-color: rgba(146,200,193,0.1);
+        color: #92c8c1;
+      }
+      .content-layout .btn.btn-outline-primary {
+        border-color: #92c8c1;
+        color: #92c8c1;
+      }
+      .content-layout .btn.btn-primary:not(.btn-calendar) {
+        background-color: rgba(146,200,193,1);
+        border-color: rgba(146,200,193,1);
+        color: rgba(252,252,253,1);
+      }
+      .content-layout .custom-file-label, .content-layout .form-control,.content-layout .form-control::placeholder {
+        color: rgba(128,147,145,0.5);
+      }
+      #wishes .text-container {
+        color: rgba(146,200,193,1);
+        background-color: rgba(252,252,253,1) !important;
+      }
+      .content-layout .music-control {
+        background-color: #92c8c1;
+        color: #fcfcfd;
+      }
+      #countdown ul li{
+        color: rgba(128,147,145,1)
+      }
+      #countdown ul li span{
+        color: rgba(146,200,193,1)
+      }
+      #bottom-bar .wrapper ul li a {
+        color: rgba(146,200,193,1) !important;
+      }
+      #bottom-bar .wrapper ul li a.active {
+        color: rgba(252,252,253,1) !important;
+        background-color: rgba(146,200,193,1) !important;
+      }
+      

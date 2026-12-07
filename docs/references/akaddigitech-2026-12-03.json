@@ -1,0 +1,251 @@
+{
+  "provider": "akaddigitech",
+  "batch": "001",
+  "captured_at": "2026-12-03",
+  "catalog_url": "https://inv.akaddigitech.id/katalog-undangan/",
+  "scope": "20 wedding themes, original square source mockups; existing cards preserved",
+  "asset_files": 971,
+  "asset_bytes": 149076708,
+  "asset_hashes_verified": true,
+  "themes": [
+    {
+      "source_id": 8916,
+      "slug": "akaddigitech-8916",
+      "name": "Menikah",
+      "source_url": "https://inv.akaddigitech.id/menikah",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/undangan-pernikahan-murah-2-768x768.webp",
+      "database_id": 5796,
+      "preview_image": "assets/images/akaddigitech/previews/theme-8916.webp",
+      "thumbnail_sha256": "08d5c8ccc955cf868ec4a1dc56642b3d9ff15b92b47ac5866566a71142f1f450"
+    },
+    {
+      "source_id": 5379,
+      "slug": "akaddigitech-5379",
+      "name": "Premium 01",
+      "source_url": "https://inv.akaddigitech.id/premium",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/233-768x768.webp",
+      "database_id": 5797,
+      "preview_image": "assets/images/akaddigitech/previews/theme-5379.webp",
+      "thumbnail_sha256": "8e0c7af1972bb86240d2924875a737df09823b1ec972f52ebf36d12095e129d2"
+    },
+    {
+      "source_id": 5923,
+      "slug": "akaddigitech-5923",
+      "name": "Premium 03",
+      "source_url": "https://inv.akaddigitech.id/premium03",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/234-768x768.webp",
+      "database_id": 5798,
+      "preview_image": "assets/images/akaddigitech/previews/theme-5923.webp",
+      "thumbnail_sha256": "926e272cda07ecf025181eeb2e8f15b9e7169c39217b1fda8e18c28ee3c4dcd7"
+    },
+    {
+      "source_id": 6051,
+      "slug": "akaddigitech-6051",
+      "name": "Premium 04",
+      "source_url": "https://inv.akaddigitech.id/premium04",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/235-768x768.webp",
+      "database_id": 5799,
+      "preview_image": "assets/images/akaddigitech/previews/theme-6051.webp",
+      "thumbnail_sha256": "64c6f043fe050e415211e75264415d19f577b4efb3aa44ea98ae4feb5d24c01a"
+    },
+    {
+      "source_id": 10929,
+      "slug": "akaddigitech-10929",
+      "name": "Adat Banjar",
+      "source_url": "https://inv.akaddigitech.id/adat-banjar/",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/01/285-768x768.webp",
+      "database_id": 5800,
+      "preview_image": "assets/images/akaddigitech/previews/theme-10929.webp",
+      "thumbnail_sha256": "73644c1e5463712a41588330d6fb74be189aa449b5de74acd99e39ada4ed2920"
+    },
+    {
+      "source_id": 10930,
+      "slug": "akaddigitech-10930",
+      "name": "Adat Dayak",
+      "source_url": "https://inv.akaddigitech.id/adat-dayak/",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/01/286-768x768.webp",
+      "database_id": 5801,
+      "preview_image": "assets/images/akaddigitech/previews/theme-10930.webp",
+      "thumbnail_sha256": "fa91a0b15b6ce0c7fee90ef44e4c71489fbc4acbd4820da0cde22f7b96274cbb"
+    },
+    {
+      "source_id": 10932,
+      "slug": "akaddigitech-10932",
+      "name": "Adat Melayu",
+      "source_url": "https://inv.akaddigitech.id/adat-melayu/",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/01/287-768x768.webp",
+      "database_id": 5802,
+      "preview_image": "assets/images/akaddigitech/previews/theme-10932.webp",
+      "thumbnail_sha256": "219ba6585363370d8963cdc93af2a1dee72bdc7f44b4163336e956fbf0df8f6e"
+    },
+    {
+      "source_id": 10700,
+      "slug": "akaddigitech-10700",
+      "name": "Adat Palembang",
+      "source_url": "https://inv.akaddigitech.id/adat-palembang/",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/01/283-768x768.webp",
+      "database_id": 5803,
+      "preview_image": "assets/images/akaddigitech/previews/theme-10700.webp",
+      "thumbnail_sha256": "a1a73b913aabecfdfe97fc9775c1766bdc98b28e4180605ec674396d5c541422"
+    },
+    {
+      "source_id": 21137,
+      "slug": "akaddigitech-21137",
+      "name": "Flower 1",
+      "source_url": "https://inv.akaddigitech.id/flower-1",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/jasa-digital-invitation-768x768.webp",
+      "database_id": 5804,
+      "preview_image": "assets/images/akaddigitech/previews/theme-21137.webp",
+      "thumbnail_sha256": "9897f217086a1f8f5e0a86169b77f15a4dbbe4526ef6a20f70c887fa21513a9d"
+    },
+    {
+      "source_id": 21138,
+      "slug": "akaddigitech-21138",
+      "name": "Flower 2",
+      "source_url": "https://inv.akaddigitech.id/flower-2",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/undangan-website-768x768.webp",
+      "database_id": 5805,
+      "preview_image": "assets/images/akaddigitech/previews/theme-21138.webp",
+      "thumbnail_sha256": "76c3acb08909010e24cc037dc377720ba975b2503a57955badb7579c798adfc8"
+    },
+    {
+      "source_id": 21139,
+      "slug": "akaddigitech-21139",
+      "name": "Flower 3",
+      "source_url": "https://inv.akaddigitech.id/flower-3",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/web-invitation-768x768.webp",
+      "database_id": 5806,
+      "preview_image": "assets/images/akaddigitech/previews/theme-21139.webp",
+      "thumbnail_sha256": "6759cefbc20cb52008dfb8742664288449ee808300829833261f38c217aa74ff"
+    },
+    {
+      "source_id": 21140,
+      "slug": "akaddigitech-21140",
+      "name": "Flower 4",
+      "source_url": "https://inv.akaddigitech.id/flower-4",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/undangan-web-768x768.webp",
+      "database_id": 5807,
+      "preview_image": "assets/images/akaddigitech/previews/theme-21140.webp",
+      "thumbnail_sha256": "d16d056891af8d25646a01562098dba3e12fff3246ce924b53ea5385032266c8"
+    },
+    {
+      "source_id": 2391,
+      "slug": "akaddigitech-2391",
+      "name": "Luxury Warm 01",
+      "source_url": "https://inv.akaddigitech.id/luxury-warm/",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/jasa-undangan-murah-768x768.webp",
+      "database_id": 5808,
+      "preview_image": "assets/images/akaddigitech/previews/theme-2391.webp",
+      "thumbnail_sha256": "a8d873d5f61dc04c0d9dc8d6064a2a75f5358233b8e0149eaba1128efdefcb0f"
+    },
+    {
+      "source_id": 2319,
+      "slug": "akaddigitech-2319",
+      "name": "Luxury Cool 02",
+      "source_url": "https://inv.akaddigitech.id/luxury-cool",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/jasa-undangan-website-768x768.webp",
+      "database_id": 5809,
+      "preview_image": "assets/images/akaddigitech/previews/theme-2319.webp",
+      "thumbnail_sha256": "fcf18d67eb832e6ef6dfaf7ede7e06de73b3ef14d448b9eb9592b2c20b05f7b1"
+    },
+    {
+      "source_id": 2212,
+      "slug": "akaddigitech-2212",
+      "name": "Luxury Monochrom 03",
+      "source_url": "https://inv.akaddigitech.id/luxury-monocrom",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/jasa-undangan-pernikahan-1-768x768.webp",
+      "database_id": 5810,
+      "preview_image": "assets/images/akaddigitech/previews/theme-2212.webp",
+      "thumbnail_sha256": "60e0319c7515d214bde7fdc031abd76aa392d88b8581e3dc3ca4629dc00d987c"
+    },
+    {
+      "source_id": 15527,
+      "slug": "akaddigitech-15527",
+      "name": "Nura 01",
+      "source_url": "https://inv.akaddigitech.id/nura/",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/09/undangan-pernikahan-768x768.webp",
+      "database_id": 5811,
+      "preview_image": "assets/images/akaddigitech/previews/theme-15527.webp",
+      "thumbnail_sha256": "4578369839c0e7827b318831a9ff1abf7edc0f04f9ecdf83b3eedb0e9cf30cd4"
+    },
+    {
+      "source_id": 4919,
+      "slug": "akaddigitech-4919",
+      "name": "Elegant 01",
+      "source_url": "https://inv.akaddigitech.id/elegant",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/undangan-pernikahan-bogor-768x768.webp",
+      "database_id": 5812,
+      "preview_image": "assets/images/akaddigitech/previews/theme-4919.webp",
+      "thumbnail_sha256": "82e3446f625596aba37f9bf5e9f5e8c9b4d7c37e9cf2206a0144bb579ddca1ba"
+    },
+    {
+      "source_id": 5045,
+      "slug": "akaddigitech-5045",
+      "name": "Elegant 02",
+      "source_url": "https://inv.akaddigitech.id/elegant02",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/undangan-undangan-768x768.webp",
+      "database_id": 5813,
+      "preview_image": "assets/images/akaddigitech/previews/theme-5045.webp",
+      "thumbnail_sha256": "63863bf2c2c3be1a776b32783ca21c11dafa3d046b6509500b01f24b2ee412c6"
+    },
+    {
+      "source_id": 5180,
+      "slug": "akaddigitech-5180",
+      "name": "Elegant 03",
+      "source_url": "https://inv.akaddigitech.id/elegant03",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/undangan-kita-768x768.webp",
+      "database_id": 5814,
+      "preview_image": "assets/images/akaddigitech/previews/theme-5180.webp",
+      "thumbnail_sha256": "486e4855a59b1e389935bea7e1b74e0fc0d35b3efcfdd7b7a439884bf3f98d1c"
+    },
+    {
+      "source_id": 5245,
+      "slug": "akaddigitech-5245",
+      "name": "Elegant 04",
+      "source_url": "https://inv.akaddigitech.id/elegant04",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/undangan-ku-1-768x768.webp",
+      "database_id": 5815,
+      "preview_image": "assets/images/akaddigitech/previews/theme-5245.webp",
+      "thumbnail_sha256": "53021bfdb5a2ae3907ece28183d645371d8ff833be46675ce760fee356bb5570"
+    }
+  ],
+  "verification": {
+    "active_before": 140,
+    "active_after": 160,
+    "original_catalog_rows_preserved": 160,
+    "invitation_tables_preserved": 12,
+    "installed_preview_viewports": [
+      390,
+      1440
+    ],
+    "installed_preview_checks": 40,
+    "apply_edit_save_rollback": 20,
+    "owner_fields_checks": 20,
+    "owner_background_browser_checks": 20,
+    "catalog_viewports": [
+      390,
+      768,
+      1536
+    ],
+    "source_cover_metrics": "storage/app/akaddigitech-research/batch-001/source-comparison/cover-metrics.json",
+    "php_tests": {
+      "passed": 36,
+      "assertions": 6329
+    },
+    "particle_themes": 8,
+    "pint": "passed",
+    "cover_comparison": {
+      "checks": 40,
+      "pixel_identical": 10,
+      "mean_channel_error_percent": 0.16415841842316786,
+      "maximum_channel_error_percent": 0.688129498974216,
+      "scope": "cover only; preload screen and random particle canvases excluded; slideshow phase can differ"
+    }
+  },
+  "replacement": {
+    "skipped_source_id": 1710,
+    "chosen_source_id": 15527,
+    "reason": "Required original photo IMG-20240627-WA0006-Renaldy-Kunil.webp returns HTTP 404."
+  },
+  "asset_scope": "Shared Akad Digitech provider assets present at final verification; batch001 contains exactly20 wedding themes."
+}

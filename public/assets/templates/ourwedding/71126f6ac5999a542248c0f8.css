@@ -1,0 +1,5 @@
+.frame-block[data-v-a17b106c] { position: relative; line-height: 0; }
+.frame-block[data-v-a17b106c], .frame-block__img[data-v-a17b106c] { width: 100%; height: 100%; }
+.frame-block__silhouette[data-v-a17b106c] { width: 100%; height: 100%; background: rgb(233, 237, 243); }
+.frame-block__hint[data-v-a17b106c] { position: absolute; inset: 0px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; color: rgb(154, 161, 171); font-size: 11px; line-height: 1.2; text-align: center; pointer-events: none; }
+.frame-block__hint .b-icon[data-v-a17b106c] { font-size: 20px; }

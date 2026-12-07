@@ -24,3 +24,12 @@ yarn-error.log
 /public/uploads/*
 !/public/uploads/.htaccess
 !/public/uploads/index.html
+/.claude
+/.impeccable
+**/__pycache__/
+*.pyc
+.env.*
+!.env.example
+*.pem
+*.key
+/.release/

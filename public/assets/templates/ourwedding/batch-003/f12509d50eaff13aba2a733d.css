@@ -1,0 +1,61 @@
+
+      
+      @font-face { 
+        font-family: 'brittney-signature'; 
+        src: local("__unavailable_source_font__"); 
+      } 
+      .font-title, .hover-title:hover, .after-title:after, .before-title:before {
+        font-family: 'brittney-signature' !important; 
+      }
+       
+      #bottom-bar .wrapper {
+        background-color: rgba(255,252,249,1) !important;
+      }
+      #quote, #live, #coupleProfile, #galleries, #weddingDetail, #story, #wishes, #footer, .premium #hours, .premium #minutes, .premium #seconds, .premium #days, .premium #rsvp, .btn-premium{
+        background-color: #fffcf9;
+      }
+      .content-layout p, #also_inviting li {
+        color: #6c6068;
+      }
+      .content-layout h4, .content-layout h3, .content-layout h1, .btn-premium {
+        color: #000000;
+      }
+      .content-layout .alert {
+        border-color: #000000;
+        background-color: rgba(0,0,0,0.1);
+        color: #000000;
+      }
+      .content-layout .btn.btn-outline-primary {
+        border-color: #000000;
+        color: #000000;
+      }
+      .content-layout .btn.btn-primary:not(.btn-calendar) {
+        background-color: rgba(0,0,0,1);
+        border-color: rgba(0,0,0,1);
+        color: rgba(255,252,249,1);
+      }
+      .content-layout .custom-file-label, .content-layout .form-control,.content-layout .form-control::placeholder {
+        color: rgba(108,96,104,0.5);
+      }
+      #wishes .text-container {
+        color: rgba(0,0,0,1);
+        background-color: rgba(255,252,249,1) !important;
+      }
+      .content-layout .music-control {
+        background-color: #000000;
+        color: #fffcf9;
+      }
+      #countdown ul li{
+        color: rgba(108,96,104,1)
+      }
+      #countdown ul li span{
+        color: rgba(0,0,0,1)
+      }
+      #bottom-bar .wrapper ul li a {
+        color: rgba(0,0,0,1) !important;
+      }
+      #bottom-bar .wrapper ul li a.active {
+        color: rgba(255,252,249,1) !important;
+        background-color: rgba(0,0,0,1) !important;
+      }
+      

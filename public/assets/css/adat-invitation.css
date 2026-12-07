@@ -1,0 +1,92 @@
+@font-face{font-family:'Adat Bodoni';src:url('/assets/fonts/adat-reference/Bodoni_Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'Adat Bodoni';src:url('/assets/fonts/adat-reference/Bodoni_Bold.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
+.adat-invitation{--adat-serif:'Adat Bodoni',Georgia,serif;--adat-script:'Invitation Tangerine',cursive;font:16px/1.65 var(--adat-serif);color:var(--adat-ink);background:var(--adat-paper);min-height:100svh}
+.adat-invitation *,.adat-invitation *::before,.adat-invitation *::after{box-sizing:border-box}
+.adat-invitation h1,.adat-invitation h2,.adat-invitation h3,.adat-invitation p{margin:0 0 16px;color:inherit;overflow-wrap:anywhere}
+.adat-invitation h2{font:400 38px/1.25 var(--adat-serif)}
+.adat-invitation h3{font:400 30px/1.3 var(--adat-serif)}
+.adat-invitation img{display:block;max-width:100%}
+.adat-invitation .adat-decoration{pointer-events:none}
+.adat-invitation ::selection{background:var(--adat-ink);color:var(--adat-paper)}
+.adat-invitation button,.adat-invitation .adat-button{display:inline-block;min-height:44px;border:0;border-radius:24px;padding:12px 26px;background:var(--adat-ink);color:#fff;font:16px/1.4 var(--adat-serif);text-decoration:none;cursor:pointer}
+.adat-invitation button:focus-visible,.adat-invitation a:focus-visible{outline:3px solid var(--adat-accent);outline-offset:4px}
+.adat-desktop{display:none}
+.adat-cover{position:fixed;inset:0;z-index:20000;overflow-y:auto;overscroll-behavior:contain;background:var(--adat-paper);text-align:center;color:var(--adat-ink)}
+.adat-cover-shell,.adat-content{width:100%;max-width:480px;margin-inline:auto;background-color:var(--adat-paper);background-image:linear-gradient(color-mix(in srgb,var(--adat-paper) 72%,transparent),color-mix(in srgb,var(--adat-paper) 72%,transparent)),url('/assets/images/adat/shared/bg.png');background-size:100% auto}
+.adat-cover-shell{position:relative;isolation:isolate;min-height:100svh;padding-top:100px;padding-bottom:20px;overflow:hidden}
+.adat-cover-title{position:absolute;inset:24px 18px auto;z-index:4;text-align:center}
+.adat-cover-title>p{font-size:16px;margin-bottom:8px}
+.adat-cover-title h1{font:400 clamp(56px,15vw,76px)/1.15 var(--adat-script);margin-bottom:10px}
+.adat-cover-title em{font-style:normal}
+.adat-origin{display:block;font-size:13px;line-height:1.5}
+.adat-cover-stage,.adat-floral-frame{position:relative;width:100%;aspect-ratio:2/3;isolation:isolate}
+.adat-cover-stage{width:min(100%,calc((100svh - 260px)*2/3));min-width:min(100%,320px);margin-inline:auto}
+.adat-cover-photo,.adat-frame-photo{position:absolute;left:20%;top:27%;width:60%;height:56%;object-fit:cover;object-position:50% 35%;border-radius:50%;background:var(--adat-paper)}
+.adat-cover-art,.adat-ornamental-frame{position:absolute;inset:0;z-index:2;width:100%;height:100%;max-width:none;object-fit:contain;pointer-events:none}
+.adat-cover-art,.adat-ornamental-frame,.adat-person-ornament{mask-image:linear-gradient(#000 94%,transparent 100%)}
+.adat-cover-guest{position:relative;z-index:3;max-width:340px;margin:-8px auto 0;padding:12px 20px 4px;font-size:14px;line-height:1.5}
+.adat-cover-guest #kpd{font-size:16px;margin-bottom:8px}
+.adat-cover-guest>p:nth-child(2){font-size:13px;line-height:1.5;margin-bottom:14px}
+.adat-cover-guest button{min-width:170px}
+.adat-content{overflow:hidden}
+.adat-opening{position:relative;isolation:isolate;text-align:center;padding-top:100px;padding-bottom:36px}
+.adat-section-title{position:absolute;inset:24px 16px auto;z-index:3}
+.adat-section-title>p:first-child{font-size:16px;margin-bottom:4px}
+.adat-section-title h2{font:400 clamp(56px,15vw,76px)/1.15 var(--adat-script);margin:0 0 12px}
+.adat-section-title>p:last-child{font-size:16px;margin-bottom:0}
+.adat-oval-line{display:none}
+.adat-tradition{font-size:14px;line-height:1.6;max-width:320px;margin:18px auto 20px!important;padding-inline:20px}
+.adat-greeting{max-width:350px;margin:auto;padding-inline:22px}
+.adat-section{position:relative;isolation:isolate;padding:62px 28px;text-align:center}
+.adat-section::before{content:'';display:block;width:80px;height:55px;margin:0 auto 22px;background:url('/assets/images/adat/shared/orn4.png') center/contain no-repeat;pointer-events:none}
+.adat-couple{background:color-mix(in srgb,var(--adat-paper) 90%,white)}
+.adat-section-art{position:absolute;inset:auto 0 0;z-index:-1;width:100%;height:210px;object-fit:cover;object-position:center bottom;opacity:.1;pointer-events:none}
+.adat-person{margin-top:24px}
+.adat-portrait{position:relative;width:min(100%,320px);aspect-ratio:2/3;margin:0 auto 24px;isolation:isolate}
+.adat-portrait>:is(.foto_wanita_cli,.foto_pria_cli){position:absolute;left:20%;top:27%;width:60%;height:56%}
+.adat-portrait>:is(.foto_wanita_cli,.foto_pria_cli)>img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:50%;margin:0}
+.adat-portrait>.adat-person-ornament{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;z-index:2}
+.adat-person .detail-pengantin{max-width:270px;margin:auto;white-space:pre-line}
+.adat-couple .data_wanita_cli h3,.adat-couple .data_pria_cli h3{font-size:32px;margin-bottom:12px}
+.adat-ampersand{display:block;margin:30px 0 -5px;font:72px/1 var(--adat-script)}
+.adat-date .simply-countdown{display:flex;justify-content:center;gap:8px;margin:28px 0 16px}
+.adat-date .simply-section{min-width:60px;padding:12px 8px;background:var(--adat-ink);color:white;border-radius:6px}
+.adat-date .simply-amount{display:block;font-size:28px;line-height:1.2}
+.adat-date .simply-word{font-size:13px}
+.adat-date .source-calendar{background:transparent;color:var(--adat-ink)}
+.adat-events .data_acara_cli{padding:62px 22px 30px;margin:28px 0 0;border:1px solid var(--adat-accent);border-radius:140px 140px 8px 8px;background:color-mix(in srgb,var(--adat-paper) 65%,white)}
+.adat-events .data_acara_cli h3{font-size:28px}
+.adat-events .data_acara_cli p{line-height:1.6}
+.adat-gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.adat-gallery-grid>img{width:100%!important;height:220px!important;object-fit:cover;border-radius:4px;cursor:zoom-in;margin:0!important}
+.adat-gallery-grid>img:first-child{grid-column:1/-1;height:300px!important}
+.adat-gallery-grid>.invitation-gallery{grid-column:1/-1;width:100%}
+.adat-invitation .titip_hadiah_cli article{padding:24px 18px;margin:20px 0;border:1px solid var(--adat-accent);border-radius:8px;background:#ffffff88}
+.adat-invitation form{display:grid;gap:16px;text-align:left}
+.adat-invitation label{display:grid;gap:6px;font-size:16px}
+.adat-invitation input,.adat-invitation select,.adat-invitation textarea{width:100%;min-width:0;border:1px solid #b8aba5;border-radius:6px;padding:12px;background:#fffc;color:#302b29;font:16px/1.5 Georgia,serif;caret-color:var(--adat-ink)}
+.adat-invitation .source-local-form{padding:20px 0}
+.adat-ending{padding-bottom:0}
+.adat-ending-names{font:66px/1.2 var(--adat-script)!important;margin:30px 0!important}
+.adat-ending>.adat-ending-art{width:calc(100% + 56px);max-width:none;height:220px;object-fit:cover;object-position:center bottom;margin:30px -28px 0;mask-image:linear-gradient(transparent,#000 25%)}
+.adat-invitation>.adat-navigation{display:flex;position:relative;inset:auto;transform:none;margin:0 auto;width:100%;max-width:480px;padding:12px;background:var(--adat-ink)}
+.adat-navigation a{flex:1;display:flex;justify-content:center;align-items:center;min-height:40px;color:white;font:13px/1.3 Georgia,serif;text-decoration:none;text-align:center}
+.source-preview-closed .adat-navigation,.source-preview-builder .adat-navigation{display:none}
+body:has(.adat-invitation){margin:0;background:var(--adat-paper)}
+body:has(.adat-invitation) .source-music-control{left:14px;right:auto;bottom:14px;background:var(--adat-ink);color:white}
+.source-preview-builder .adat-cover{min-height:700px}
+.source-preview-builder .adat-desktop{display:none}
+.adat-invitation[data-adat-province='bali'] .adat-cover-title h1,.adat-invitation[data-adat-province='bali'] .adat-section-title h2,.adat-invitation[data-adat-province='yogyakarta'] .adat-cover-title h1,.adat-invitation[data-adat-province='yogyakarta'] .adat-section-title h2{font-family:'Invitation Cinzel',serif;font-size:clamp(32px,9vw,44px);line-height:1.4;margin-block:8px 12px}
+@media(min-width:900px){
+ .adat-content{margin-right:0}
+ .adat-desktop{display:block;position:fixed;inset:0 480px 0 0;overflow:hidden;background:var(--adat-paper)}
+ .adat-desktop>img{width:100%;height:100%;object-fit:cover}
+ .adat-desktop::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#211e24b0,transparent 75%)}
+ .adat-desktop>.adat-desktop-art{position:absolute;inset:auto 0 0;width:100%;height:100%;object-fit:contain;object-position:center bottom;opacity:.75;z-index:1}
+ .adat-desktop>div{position:absolute;bottom:8%;left:8%;right:8%;color:white;z-index:2;text-shadow:0 2px 10px #0008}
+ .adat-desktop h2{font:76px/1.1 var(--adat-script)}
+ .adat-invitation>.adat-navigation{margin-right:0}
+ .source-preview-builder .adat-content{margin:auto}
+}
+@media(max-width:360px){.adat-section{padding-inline:22px}.adat-date .simply-section{min-width:54px}.adat-ending>.adat-ending-art{width:calc(100% + 44px);margin-inline:-22px}}
+@media(prefers-reduced-motion:no-preference){.source-preview-open .adat-floral-frame{animation:adat-arrive .9s cubic-bezier(.16,1,.3,1) both}@keyframes adat-arrive{from{opacity:.4;transform:translateY(12px)}to{opacity:1;transform:none}}}

@@ -1,0 +1,43 @@
+name: Verify installation
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: pdo_mysql, pdo_sqlite, mbstring, dom, fileinfo, gd, zip, bcmath
+          coverage: none
+      - name: Install locked dependencies
+        run: |
+          cp .env.example .env
+          composer install --no-interaction --prefer-dist
+          php artisan key:generate --force
+          composer validate --strict
+      - name: Run isolated PHP tests
+        run: php artisan test --no-ansi --do-not-cache-result
+      - name: Build and start clean application with MySQL
+        run: docker compose up --build -d --wait --wait-timeout 240
+      - name: Verify seeded catalog and web entry points
+        run: |
+          curl --fail http://127.0.0.1:8080/up
+          curl --fail http://127.0.0.1:8080/install.php > /tmp/install.html
+          curl --fail 'http://127.0.0.1:8080/design?category=adat&q=Minangkabau' > /tmp/adat.html
+          grep -q Minangkabau /tmp/adat.html
+          count=$(docker compose exec -T database sh -c 'MYSQL_PWD="$MYSQL_PASSWORD" mysql -h 127.0.0.1 -u"$MYSQL_USER" "$MYSQL_DATABASE" -Nse "SELECT COUNT(*) FROM wedding_templates WHERE category=\"adat\""')
+          test "$count" = '38'
+          docker compose exec -T app php artisan migrate:status
+      - name: Show startup diagnostics on failure
+        if: failure()
+        run: docker compose logs --tail=80 app
+      - name: Stop test containers
+        if: always()
+        run: docker compose down

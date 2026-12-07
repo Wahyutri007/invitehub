@@ -1,0 +1,161 @@
+@font-face {
+  font-family: 'Dancing Script';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/cbf45d12702db573b174863d.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Dancing Script';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/7e16dc0c53665907f8b4c685.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Dancing Script';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/6f4ac953d32c1874437a8f79.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Dancing Script';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/d2b3a6ce8d91be38a76aa1a1.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/cc2a237319ba4af2176f147b.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/4ecb5549a1d42242fa45a02f.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/726862affd8e4f6ca56ff128.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/09c349b255deb8f31a7e4448.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/964d2d2b3fa8a8a7a75acd06.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/c58a5a020cb448186a6786f7.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/1308d1fa61aed7aa58fd5c8c.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/e35f20cc72fac5b21f55b98e.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/52fb5b1bd9994db11f2a7c9f.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/62e58abf0d4c518e240012d9.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/465038f66a1aa38c8430a3ab.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/e433e073ad1c91cf90d3ef23.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/4082a8a5f017639bb34834b2.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/8f5add7d4e4ae19e4f81525a.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/78fa833b70d9b6c0c6108420.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/909f25f5b75e8a199bf27c19.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/4a6db51216e82d5d34504761.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Elms Sans';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/61227933d1d81225867e780b.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Ms Madi';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/templates/indoinvite/5a6cf5268514b50c7402f6b2.ttf) format('truetype');
+}

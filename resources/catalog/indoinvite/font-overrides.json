@@ -1,0 +1,7 @@
+{
+  "Spell": {
+    "key": "serif",
+    "reason": "The source font URL returned HTTP 404 during Batch 002 capture. Bear-Brown and Infinite-Gallop are reconstructed with the native serif fallback; the unavailable font is not shipped.",
+    "source_url": "https://indoinvite.com/nikah/template/asian/Chinese-Red/Spell%20of%20Asia.ttf"
+  }
+}

@@ -1,0 +1,11 @@
+.premium .rundown .container { background-color: rgba(255, 255, 255, 0.37); }
+.premium #coupleProfile .male .text-center { background-color: rgba(255, 255, 255, 0.37); }
+.btn-premium.btn-secondary { color: rgb(151, 92, 38) !important; background-color: rgb(251, 215, 223) !important; }
+#live, #instagram-filter { width: 90%; margin: 1rem 5%; }
+#coupleProfile { background-color: rgb(255, 255, 255); background-image: url(/assets/templates/ourwedding/batch-003/2ccb360197843c2ff5fd24a4.jpg); background-size: contain; background-repeat: no-repeat; }
+#story { margin: 2rem 0px; }
+.premium .rundown .container { background: none; }
+.rundown { margin-top: 3rem; }
+#rsvp { padding: 1rem; }
+#rsvp .text-center { padding: 1rem; }
+#countdown .wrapBtn { padding-bottom: 1rem; }

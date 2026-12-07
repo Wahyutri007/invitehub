@@ -1,0 +1,344 @@
+[
+  {
+    "id": "sumatera-barat",
+    "file": "sumatera-barat.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "915a903a47b3095899dbfcc748232be7a2ab75ae3760907db7f7fe9710a61136",
+    "generator": "image_gen",
+    "description": "Minangkabau Rumah Gadang, pucuk rebung songket, blush peonies and powder blue delphinium."
+  },
+  {
+    "id": "aceh",
+    "file": "aceh.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "de74497ac76a8ff38ce7ed952906d2c2ab95a5d31fe9fe979a32a935cd1753fb",
+    "generator": "image_gen",
+    "description": "Acehnese Rumoh Aceh timber stilt house, pinto Aceh inspired filigree, ivory orchids and emerald foliage."
+  },
+  {
+    "id": "sumatera-utara",
+    "file": "sumatera-utara.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "75706dfe170a138a097372ae40a8fb0e4aa5f099cb1dec3e98cdc44961138b36",
+    "generator": "image_gen",
+    "description": "Batak Toba Rumah Bolon, red-black-ivory ulos and gorga, white orchids and burgundy peonies."
+  },
+  {
+    "id": "riau",
+    "file": "riau.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "c61dfe7cebecbbae243cb19e62c3b39a1bd1babd49546e5073e77bcb18f79bd5",
+    "generator": "image_gen",
+    "description": "Malay Riau Selaso Jatuh Kembar, gold pucuk rebung songket, white jasmine and muted yellow champaca."
+  },
+  {
+    "id": "kepulauan-riau",
+    "file": "kepulauan-riau.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "4cd8434436663899545ff1d3c37ae9441c27c2bb77713a9251455aa6d638a5fb",
+    "generator": "image_gen",
+    "description": "Coastal Malay pavilion and sailboat, turquoise gold songket and ivory orchids."
+  },
+  {
+    "id": "jambi",
+    "file": "jambi.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "2fbe5648c495e97ff52b80359a8653c49a3db95cbd43135a1a1360749ca7250c",
+    "generator": "image_gen",
+    "description": "Malay Jambi Rumah Kajang Lako timber stilt house with long steep roof and ornate carved gable, angso duo paired white waterbird motifs on ochre gold and deep green Jambi batik ribbons, ivory jasmine, buttery champaca and sage leaves."
+  },
+  {
+    "id": "sumatera-selatan",
+    "file": "sumatera-selatan.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "b74d7294c885819236be0849083b5332eeee2f347ddccff9a671104ef1ca6db4",
+    "generator": "image_gen",
+    "description": "Palembang Rumah Limas timber stilt house with distinctive broad steep pyramidal hipped roof and golden carved railings, richly woven red and antique gold songket lepus textile ribbons, ivory jasmine and deep red peonies."
+  },
+  {
+    "id": "bengkulu",
+    "file": "bengkulu.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "d9ea17304689671ef92f6010d47dd4f3424500c95ff75f6731557c6084714f24",
+    "generator": "image_gen",
+    "description": "Bengkulu Rumah Bubungan Lima timber stilt house with compact high hipped roof and open verandah, delicate purple and gold besurek-inspired FLORAL textile scrolls WITHOUT writing or calligraphy, blush orchids and mauve hydrangea."
+  },
+  {
+    "id": "lampung",
+    "file": "lampung.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "78ace0d651056d7739bc509fe8889ee2d3084e3e0226659bc6b503364252a506",
+    "generator": "image_gen",
+    "description": "Lampung Nuwo Sesat large timber meeting pavilion on stilts with broad tiered roof, small golden ornamental Siger crest at bottom, ornate gold-thread red Tapis textile ribbons with geometric ships and rhombus motifs, ivory orchids and soft coral flowers."
+  },
+  {
+    "id": "bangka-belitung",
+    "file": "bangka-belitung.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "5ead83e012641866b7406138294143b68166ca3953cd77b24332528649ae7170",
+    "generator": "image_gen",
+    "description": "Bangka Belitung Malay traditional timber stilt house with a simple tall gable roof, fine pastel emerald and antique gold Tenun Cual woven floral ribbons, white orchids, pale peach roses and soft coastal sage leaves."
+  },
+  {
+    "id": "jakarta",
+    "file": "jakarta.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "11485b6ece6bd215062e1469b666377fc271047233d0198fd77bb9fc34df04ef",
+    "generator": "image_gen",
+    "description": "Betawi Rumah Kebaya with its characteristic broad folded roof, shallow open verandah and sawtooth gigi balang decorative eaves, emerald and warm gold ornament, soft pink bougainvillea and ivory jasmine, no masks or cartoon puppets."
+  },
+  {
+    "id": "banten",
+    "file": "banten.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "026f254b66204ad7eb727650dfe511b4d8717064a4f7c5a6223bf9c2c02cd87f",
+    "generator": "image_gen",
+    "description": "Sunda Banten Baduy Sulah Nyanda bamboo timber stilt house with an asymmetric tall thatched roof, elegant indigo and ivory handwoven Tenun Baduy ribbons with fine striped geometric patterns, white jasmine and gentle dusty blue flowers."
+  },
+  {
+    "id": "jawa-barat",
+    "file": "jawa-barat.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "8b304e090dfffa1818df1c6949b5e9b4fd98cb0eeffbf6099b05f6d5ce9d1a92",
+    "generator": "image_gen",
+    "description": "West Java Sundanese Julang Ngapak timber pavilion with broad wing-like overhanging roof, restrained indigo pale blue and ivory batik-inspired cloud ribbons and delicate bamboo details, white orchids, pale blue delphinium and sage foliage."
+  },
+  {
+    "id": "jawa-tengah",
+    "file": "jawa-tengah.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "344dce9965c8f3b61a9ef642904dbc1e302bc996db7cd4aa07c71d5f99bb25f9",
+    "generator": "image_gen",
+    "description": "Central Java Surakarta classic Joglo pendopo pavilion with tall tiered pyramidal timber roof and elegant open pillars, authentic diagonal brown cream and antique gold Parang batik textile ribbons, creamy jasmine, champaca and muted apricot peonies."
+  },
+  {
+    "id": "yogyakarta",
+    "file": "yogyakarta.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "d4f940d96a4c08113df6417314b3fe808237c7619027935fe89f5a6361051727",
+    "generator": "image_gen",
+    "description": "Yogyakarta Javanese royal Joglo pendopo with a high graceful stepped roof, refined cream and antique gold Kawung four-petal ellipse batik ribbons against dark brown textile, ivory jasmine garlands and white orchids, restrained stately mood."
+  },
+  {
+    "id": "jawa-timur",
+    "file": "jawa-timur.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "adf9640638e50353b2730c2f4f90268fd5f7c24955c442fecf350aab50bd61a8",
+    "generator": "image_gen",
+    "description": "East Java Joglo Sinom wooden pavilion with broad pyramidal roof and low open verandah, warm sienna blush ivory and antique gold East Javanese coastal floral batik ribbons, peach roses, ivory orchids and small delicate champaca."
+  },
+  {
+    "id": "bali",
+    "file": "bali.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "07d5033650ca660f71a666c5fcdaa275fd643eb5070b42a61ce3a430fe2e1d98",
+    "generator": "image_gen",
+    "description": "Balinese Candi Bentar split stone gateway with an understated thatched meru pavilion behind, carved patra botanical scroll ornaments and maroon gold gringsing geometric woven ribbons, creamy frangipani and red hibiscus, tropical sage foliage; no deities, sacred figures or written symbols."
+  },
+  {
+    "id": "nusa-tenggara-barat",
+    "file": "nusa-tenggara-barat.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "44ce2442293d68305c70c651b66f4d8b5e5edbcf55ec7fdea683eb9c33b7bd6b",
+    "generator": "image_gen",
+    "description": "Sasak Lombok traditional lumbung rice barn with distinctive rounded high thatched saddle roof, short timber stilts and bamboo walls, warm terracotta cream and muted gold Sasak songket ribbons with fine geometric bands, ivory frangipani and soft orange flowers."
+  },
+  {
+    "id": "nusa-tenggara-timur",
+    "file": "nusa-tenggara-timur.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "9ccbb487e131637b71b46e0e7f5cacdc2574b00f8dafb02d0950c9d7c4a29fc2",
+    "generator": "image_gen",
+    "description": "Sumba traditional uma mbatangu house with very tall central thatched tower roof and broad low base roof, warm brown red ivory Tenun Ikat Sumba geometric textile ribbons, ivory orchids, soft rust flowers and dry golden grasses; no people or ritual objects."
+  },
+  {
+    "id": "kalimantan-barat",
+    "file": "kalimantan-barat.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "1851bf3e2d20773ad0bad2ba10ca0d920263cca8d57cc34d9c3addff0e9bfaf7",
+    "generator": "image_gen",
+    "description": "West Kalimantan Dayak Rumah Panjang long wooden stilt house with a long low gable roof and many verandah pillars, fine curving Dayak botanical woodcarving motifs and muted emerald ochre ivory woven ribbons, ivory forest orchids and fern foliage; no sacred figures."
+  },
+  {
+    "id": "kalimantan-tengah",
+    "file": "kalimantan-tengah.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "e50300b516fe39e539d2eb5c539e99162e2ca5fbf7718637b95e73162785090e",
+    "generator": "image_gen",
+    "description": "Central Kalimantan Dayak Ngaju Rumah Betang long timber stilt house with broad gable roof, abstract branching batang garing botanical scroll design without figurative sacred depictions, gold and deep red woven ribbons, ivory orchids and muted yellow tropical flowers."
+  },
+  {
+    "id": "kalimantan-selatan",
+    "file": "kalimantan-selatan.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "ce9ef5195294ff2734b67170d76b352de9da779548d873ec8e9f40bf1aa5365a",
+    "generator": "image_gen",
+    "description": "Banjar Rumah Bubungan Tinggi timber stilt house with unmistakably tall steep central pitched roof and lower side wings, delicate mauve lilac ivory gold Sasirangan resist-dyed wavy textile ribbons, white orchids and soft lavender flowers."
+  },
+  {
+    "id": "kalimantan-timur",
+    "file": "kalimantan-timur.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "2dcf6573009d0c7eed2228b02b4c06e90f7b8c225c3c9fc3ac2a7ad0d4d4e459",
+    "generator": "image_gen",
+    "description": "East Kalimantan Rumah Lamin long timber stilt house with high gable ends and repeated carved porch pillars, refined olive black ochre gold Ulap Doyo handwoven geometric ribbons and curving botanical carvings, delicate black-lipped green forest orchids with ivory orchids and ferns."
+  },
+  {
+    "id": "kalimantan-utara",
+    "file": "kalimantan-utara.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "7e79c38dd466612c74a6f301c6e79580bde87882bab975d5a68b9751881876fe",
+    "generator": "image_gen",
+    "description": "Tidung Rumah Baloy timber stilt pavilion with long low pitched roof, elegant turquoise ivory gold Tidung carved floral scrolls and woven border ribbons, creamy jasmine and white orchids with tropical sage foliage."
+  },
+  {
+    "id": "sulawesi-utara",
+    "file": "sulawesi-utara.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "ef642d4d9606ea7c2dd8ac30443d4b56dd6713fe237d988a7677fa4bde744c03",
+    "generator": "image_gen",
+    "description": "Minahasa Rumah Walewangko traditional timber stilt house with broad steep gabled roof and twin front staircases, rich muted rose wine ivory and antique gold Tenun Bentenan ribbons with intricate small geometric bands, blush orchids and ivory tropical flowers."
+  },
+  {
+    "id": "gorontalo",
+    "file": "gorontalo.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "404f7be1a15e7254dd293d64af9e47cd8913ce6b3a2f6de42af41ef2adf390d8",
+    "generator": "image_gen",
+    "description": "Gorontalo Rumah Dulohupa wooden pavilion on stilts with a graceful double-tiered pitched roof and twin stairways, delicate sage ivory gold Karawo embroidered openwork floral ribbons, white jasmine and buttery yellow orchids."
+  },
+  {
+    "id": "sulawesi-tengah",
+    "file": "sulawesi-tengah.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "a2b3e726f7d7ea15fb434a15d37e789967cb72ca1305d625614d7f9f8822bb6f",
+    "generator": "image_gen",
+    "description": "Central Sulawesi Lore Rumah Tambi traditional A-frame house with a very large steep thatched roof that almost reaches the ground and short wooden stilts, muted lavender plum ivory antique gold Donggala ikat ribbons, pale lavender orchids and gentle sage leaves."
+  },
+  {
+    "id": "sulawesi-barat",
+    "file": "sulawesi-barat.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "a89b683753410d41f95fbb85db44e699b1961a71a2c3af72092a0a2798bc935d",
+    "generator": "image_gen",
+    "description": "Mandar traditional Sandeq sailing boat with very slender WHITE hull, elegant tall triangular white sail and bamboo outriggers as the small centerpiece at bottom, fine rose burgundy ivory gold Lipa Saqbe silk woven geometric ribbons, pale pink orchids and coastal sage leaves; no building required."
+  },
+  {
+    "id": "sulawesi-selatan",
+    "file": "sulawesi-selatan.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "68d7f8f8339ce95f17f674e19999850e7c241cf0af21506e77a75dfc234249d6",
+    "generator": "image_gen",
+    "description": "Toraja Tongkonan traditional timber stilt house with a very large distinctive dramatically curved saddle-shaped boat roof, refined red black ochre ivory pa'ssura geometric carving and woven ribbons, creamy orchids and soft rust-red peonies; no people or sacred figurative objects."
+  },
+  {
+    "id": "sulawesi-tenggara",
+    "file": "sulawesi-tenggara.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "6426ff16a8739fe6fb17ee198430f27bdec7a6d8dd9c367fd2bfa05def4d106f",
+    "generator": "image_gen",
+    "description": "Buton Banua Tada wooden stilt house with distinctive several stepped layered roof tiers, muted golden ochre sage ivory Buton handwoven plaid and geometric textile ribbons, ivory jasmine and pale cream tropical orchids."
+  },
+  {
+    "id": "maluku",
+    "file": "maluku.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "2c4b69d7bf98b0c2f85126741d044bb6bcd45cbb1b0ff313a1978acca6ef5ff9",
+    "generator": "image_gen",
+    "description": "Maluku Baileo open timber communal pavilion on short stilts with broad steep thatched roof, coastal blue ivory ochre woven textile ribbons, delicate actual clove branches with small clove buds, white orchids and pale blue tropical flowers; no ritual objects."
+  },
+  {
+    "id": "maluku-utara",
+    "file": "maluku-utara.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "f2f328b95e694edd135f346c2f1d6c3c1d8940e27ee0a72e1f6efa92efb680ae",
+    "generator": "image_gen",
+    "description": "North Maluku Ternate Tidore elegant small traditional timber pavilion with broad hipped roof, delicate nutmeg branches with opened golden fruit showing red mace and fine clove branches, sage olive ivory gold woven ribbons and white orchids."
+  },
+  {
+    "id": "papua",
+    "file": "papua.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "f9bc4f533b27e427a28d048643be512744d015f787dc9fec90e7a6235da2dece",
+    "generator": "image_gen",
+    "description": "Sentani Lake Papua small traditional timber house raised on stilts above a tiny suggestion of water, fine earth-red black ivory geometric barkcloth-inspired Sentani abstract fish/spiral pattern ribbons, white orchids and warm terracotta tropical leaves; no people, masks or ritual figures."
+  },
+  {
+    "id": "papua-barat",
+    "file": "papua-barat.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "c1bdc60ab72389bfafd895d8f6c1f03e8eab48c9d91cf04dd4d161dc41fe1169",
+    "generator": "image_gen",
+    "description": "Arfak West Papua Rumah Kaki Seribu timber stilt house with many close thin supporting wooden posts and a low broad thatched roof, refined ivory ochre moss green woven palm fiber ribbons, creamy forest orchids, fern and natural broad leaves; no people or ritual figures."
+  },
+  {
+    "id": "papua-barat-daya",
+    "file": "papua-barat-daya.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "301670c015222a432245768ea80c3c1703b3339e453383553ceacd50c4aa5ad6",
+    "generator": "image_gen",
+    "description": "Raja Ampat and Moi Southwest Papua small elegant timber coastal stilt pavilion with a tiny background cluster of forested limestone karst islets at bottom only, turquoise ivory gold woven pandanus ribbons, white orchids and pale aqua flowers; no people or ritual figures."
+  },
+  {
+    "id": "papua-tengah",
+    "file": "papua-tengah.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "297a9fe4357f33e0b3e42480d0b677c145e532e3c2cf1224d600b6f1b1dd9746",
+    "generator": "image_gen",
+    "description": "Mee Central Papua small traditional wooden and thatched house near the Paniai highland lakes, finely interlaced natural noken fiber ribbons in ochre brown sage ivory, pale cream orchids, tiny gold grasses and highland fern foliage; no faces, feathered headdresses or ritual figures."
+  },
+  {
+    "id": "papua-pegunungan",
+    "file": "papua-pegunungan.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "e600930422ac1aaa7b588389ae2c7e29bffe883f3079db030af841fe73e4c730",
+    "generator": "image_gen",
+    "description": "Dani Lani Papua Highlands small round Honai house with low circular timber walls and distinctive broad domed thatched roof, natural brown ochre and sage noken handwoven fiber ribbons, delicate ivory highland orchids and ferns; no people, feathered headdresses or ritual figures."
+  },
+  {
+    "id": "papua-selatan",
+    "file": "papua-selatan.png",
+    "width": 1122,
+    "height": 1402,
+    "sha256": "5e2296455ae78faff98e27461e163f7dc1895b58253de565dfa0917b39495dc5",
+    "generator": "image_gen",
+    "description": "Asmat Southern Papua long traditional Rumah Jeu timber communal house on short stilts with steep tall thatched roof, refined earth-red black ivory abstract geometric woodcarving and woven fiber ribbons, white orchids and warm rust leaves; no human figures, masks, ancestor poles or sacred ritual objects."
+  }
+]

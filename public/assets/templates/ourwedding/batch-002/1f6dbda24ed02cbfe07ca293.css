@@ -1,0 +1,6 @@
+.is_preview.mobile .wish_noimage_wrap { text-align: center; }
+.is_preview.mobile .wish_noimage_wrap .col-lg-3 { flex: 0 0 100%; max-width: 100%; }
+.is_preview.mobile .wish_noimage_wrap .avatar-item { margin-bottom: 10px; }
+@media only screen and (min-width: 1024px) {
+  .container { width: 100%; }
+}

@@ -61,6 +61,22 @@ function safe_public_url(?string $url, bool $allowRelative = true, bool $allowAn
     $scheme = strtolower((string)($parts['scheme'] ?? ''));
     if (!in_array($scheme, ['http', 'https'], true)) return '';
     if (empty($parts['host'])) return '';
+    if (!empty($_SERVER['HTTP_HOST']) && !isset($parts['user']) && !isset($parts['pass'])) {
+        $configured = parse_url(BASE_URL);
+        $configuredHost = strtolower((string) ($configured['host'] ?? ''));
+        $localHosts = ['localhost', '127.0.0.1', '::1'];
+        $applicationHosts = in_array($configuredHost, $localHosts, true) ? $localHosts : [$configuredHost];
+        $configuredPort = $configured['port'] ?? (($configured['scheme'] ?? '') === 'https' ? 443 : 80);
+        $urlPort = $parts['port'] ?? ($scheme === 'https' ? 443 : 80);
+        $basePath = rtrim((string) ($configured['path'] ?? ''), '/');
+        $assetPath = (string) ($parts['path'] ?? '');
+        if (in_array(strtolower($parts['host']), $applicationHosts, true) && $urlPort === $configuredPort && str_starts_with($assetPath, $basePath . '/')) {
+            $assetPath = substr($assetPath, strlen($basePath));
+            if (preg_match('#^/(assets|uploads)/#', $assetPath)) {
+                return base_url($assetPath) . (isset($parts['query']) ? '?' . $parts['query'] : '') . (isset($parts['fragment']) ? '#' . $parts['fragment'] : '');
+            }
+        }
+    }
     return $url;
 }
 

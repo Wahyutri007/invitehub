@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Services\PageResponder;
+use App\Support\DesignCatalog;
 use FilesystemIterator;
 use finfo;
 use Illuminate\Http\Request;
@@ -19,22 +20,28 @@ class HomeController extends Controller
     {
         return $pages->page($request, function (): mixed {
             $packages = [];
-            $layoutTemplates = [];
+            $catalogTemplates = [];
             try {
                 ensure_package_discount_schema();
                 $packages = db()->query("SELECT * FROM packages WHERE status='active' ORDER BY sort_order ASC, price ASC")->fetchAll();
-                $layoutTemplates = paginate_wedding_template_catalog(true, [], 6)['items'];
+                $catalogTemplates = get_wedding_templates(true);
             } catch (Throwable $e) {
                 $packages = [
                     ['name'=>'Free','price'=>0,'discount_type'=>'none','discount_value'=>0,'description'=>'Coba undangan digital dasar.','max_weddings'=>1,'max_gallery'=>5,'max_storage_mb'=>25,'allow_music'=>0,'allow_gift'=>0,'allow_custom_slug'=>0],
                     ['name'=>'Basic','price'=>49000,'discount_type'=>'none','discount_value'=>0,'description'=>'Fitur lengkap untuk berbagai jenis acara.','max_weddings'=>3,'max_gallery'=>20,'max_storage_mb'=>200,'allow_music'=>1,'allow_gift'=>1,'allow_custom_slug'=>1],
                     ['name'=>'Premium','price'=>99000,'discount_type'=>'none','discount_value'=>0,'description'=>'Fitur lebih fleksibel untuk kebutuhan profesional.','max_weddings'=>-1,'max_gallery'=>80,'max_storage_mb'=>1024,'allow_music'=>1,'allow_gift'=>1,'allow_custom_slug'=>1],
                 ];
-                $layoutTemplates = [
-                    ['name'=>"Syar'i Calm",'category'=>'syari','description'=>'Lembut, santun, dan mudah dibaca.','primary_color'=>'#8b9b6e','secondary_color'=>'#f4f7ef','is_premium'=>0,'block_count'=>9],
-                    ['name'=>'Classic Gold','category'=>'classic','description'=>'Elegan bernuansa gold dan cream.','primary_color'=>'#b68b2d','secondary_color'=>'#fffaf0','is_premium'=>0,'block_count'=>12],
-                    ['name'=>'Romantic Rose','category'=>'romantic','description'=>'Romantis, soft, dan hangat.','primary_color'=>'#c45a7c','secondary_color'=>'#fff2f6','is_premium'=>0,'block_count'=>10],
-                ];
+            }
+            $designCatalog = DesignCatalog::build($catalogTemplates, array_replace($_GET, ['view' => 'all']), null);
+            $invitationTypes = invitation_type_catalog();
+            $heroTemplate = null;
+            foreach ($catalogTemplates as $catalogTemplate) {
+                if (($catalogTemplate['event_type'] ?? '') !== 'wedding' || empty($catalogTemplate['preview_image'])) continue;
+                $heroTemplate ??= $catalogTemplate;
+                if (($catalogTemplate['slug'] ?? '') === 'akaddigitech-2212') {
+                    $heroTemplate = $catalogTemplate;
+                    break;
+                }
             }
             
             $syari = landing_syari_settings();
@@ -45,6 +52,16 @@ class HomeController extends Controller
             unset($data['this']);
             return $data;
         }, 'public.home');
+    }
+
+    public function design(Request $request, PageResponder $pages): Response
+    {
+        return $pages->page($request, function (): array {
+            return [
+                'designCatalog' => DesignCatalog::build(get_wedding_templates(true), $_GET),
+                'invitationTypes' => invitation_type_catalog(),
+            ];
+        }, 'public.design');
     }
 
     public function templatePreview(Request $request, PageResponder $pages): Response
@@ -79,6 +96,9 @@ class HomeController extends Controller
             $definitions = default_wedding_blocks();
             $blocks = array_values(array_filter($template['blocks'], static fn(array $block): bool => !empty($block['visible'])));
             $previewImage = safe_public_url((string)($template['preview_image'] ?? ''), true) ?: fallback_cover((string)($template['event_type'] ?? 'wedding'));
+            if (str_starts_with((string)($template['slug'] ?? ''), 'indoinvite-')) {
+                $previewImage = fallback_cover($eventType);
+            }
             $previewDate = date('Y-m-d', strtotime('+60 days'));
 
             $data = get_defined_vars();

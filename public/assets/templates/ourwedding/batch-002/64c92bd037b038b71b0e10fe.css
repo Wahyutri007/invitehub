@@ -1,0 +1,85 @@
+
+      
+      @font-face { 
+        font-family: 'richard_hamilton'; 
+        src: local("__source_font_unavailable__"); 
+      } 
+      .font-title, .hover-title:hover, .after-title:after, .before-title:before {
+        font-family: 'richard_hamilton' !important; 
+      }
+      
+      @font-face { 
+        font-family: 'comfortaa'; 
+        src: url("/assets/templates/ourwedding/batch-002/7aeecaf4c799f24f22e871a6.ttf"); 
+      } 
+      .font-content,.hover-content:hover, .after-content:after, .before-content:before {
+        font-family: 'comfortaa' !important; 
+      }
+      .content-layout p, 
+      .also_invite,
+      #also_inviting li,
+      .content-layout p b, 
+      .content-layout a, 
+      .content-layout .form-control, 
+      .content-layout button, 
+      #welcome p,
+      #welcome p b,
+      #welcome button,
+      .modal-body p, 
+      .modal-body label, 
+      .modal-body p, 
+      .modal-body b { 
+        font-family: 'comfortaa' !important; 
+      }
+       
+      #bottom-bar .wrapper {
+        background-color: rgba(180,90,90,1) !important;
+      }
+      #quote, #live, #coupleProfile, #galleries, #weddingDetail, #story, #wishes, #footer, .premium #hours, .premium #minutes, .premium #seconds, .premium #days, .premium #rsvp, .btn-premium{
+        background-color: #b45a5a;
+      }
+      .content-layout p, #also_inviting li {
+        color: #1a1a1a;
+      }
+      .content-layout h4, .content-layout h3, .content-layout h1, .btn-premium {
+        color: #f9eded;
+      }
+      .content-layout .alert {
+        border-color: #f9eded;
+        background-color: rgba(249,237,237,0.1);
+        color: #f9eded;
+      }
+      .content-layout .btn.btn-outline-primary {
+        border-color: #f9eded;
+        color: #f9eded;
+      }
+      .content-layout .btn.btn-primary:not(.btn-calendar) {
+        background-color: rgba(249,237,237,1);
+        border-color: rgba(249,237,237,1);
+        color: rgba(180,90,90,1);
+      }
+      .content-layout .custom-file-label, .content-layout .form-control,.content-layout .form-control::placeholder {
+        color: rgba(26,26,26,0.5);
+      }
+      #wishes .text-container {
+        color: rgba(249,237,237,1);
+        background-color: rgba(180,90,90,1) !important;
+      }
+      .content-layout .music-control {
+        background-color: #f9eded;
+        color: #b45a5a;
+      }
+      #countdown ul li{
+        color: rgba(26,26,26,1)
+      }
+      #countdown ul li span{
+        color: rgba(249,237,237,1)
+      }
+      #bottom-bar .wrapper ul li a {
+        color: rgba(249,237,237,1) !important;
+      }
+      #bottom-bar .wrapper ul li a.active {
+        color: rgba(180,90,90,1) !important;
+        background-color: rgba(249,237,237,1) !important;
+      }
+      

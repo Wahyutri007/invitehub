@@ -1,0 +1,22 @@
+.item-wish[data-v-36a96654] { text-align: left; margin-bottom: 15px; margin-top: 10px; }
+.item-wish .message-wish[data-v-36a96654] { padding: 15px; border-radius: 15px; box-shadow: rgba(184, 180, 184, 0.9) 0px 0px 13px 1px; }
+.item-wish .message-wish p[data-v-36a96654] { margin-bottom: 0px; font-size: 12px; }
+.item-wish .message-wish .arrow-left[data-v-36a96654] { width: 0px; height: 0px; border-top: 7px solid transparent; border-bottom: 7px solid transparent; position: absolute; left: -1px; top: 16px; }
+.wish_noimage_wrap[data-v-36a96654] { max-height: 300px; overflow: auto; margin-top: 30px; margin-bottom: 30px; }
+@media only screen and (max-width: 400px) {
+  .wish_noimage_wrap[data-v-36a96654] { text-align: center; }
+  .wish_noimage_wrap .avatar-item[data-v-36a96654] { margin-bottom: 10px; }
+}
+.wish_noimage_wrap.bubble-chat[data-v-36a96654] { max-height: 400px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; background: none; padding: 0px 5%; box-shadow: none; }
+.wish_noimage_wrap.bubble-chat .col-10[data-v-36a96654] { padding-left: 5px; padding-right: 5px; }
+.avatar-item[data-v-36a96654] { width: 50px; height: 50px; list-style: none; display: inline-block; font-weight: 900; border-radius: 50%; padding-top: 12px; margin-right: 5px; }
+.darkMode #wishes .item .img-wrap .text-wrap .text-container[data-v-36a96654] { background: rgb(45, 45, 45); color: rgb(255, 255, 255); }
+.darkMode #wishes h1[data-v-36a96654], .darkMode #wishes p[data-v-36a96654] { color: rgb(255, 255, 255); }
+.moment-list .item[data-v-36a96654] { margin-bottom: 50px; }
+.container[data-v-36a96654] { padding-left: 10%; padding-right: 10%; }
+.owl-carousel .item[data-v-36a96654] { height: 65vh; background-color: rgb(238, 238, 238); position: relative; }
+.owl-carousel .item .img-wrap[data-v-36a96654] { width: 100%; height: 100%; background-size: cover; background-position: 50% center; position: relative; }
+.owl-carousel .item .img-wrap .text-wrap[data-v-36a96654] { bottom: -1px; width: 100%; position: absolute; z-index: 99; left: 0px; padding-left: 5%; padding-right: 5%; }
+.owl-carousel .item .img-wrap .text-wrap .text-container[data-v-36a96654] { background: rgb(255, 255, 255); border-radius: 15px 15px 0px 0px; padding: 20px 20px 20px 66px; position: relative; }
+.owl-carousel .item .img-wrap .text-wrap .text-container .b-icon[data-v-36a96654] { position: absolute; left: 20px; top: 20px; font-size: 30px; }
+.owl-carousel .item .img-wrap .text-wrap .text-container p[data-v-36a96654] { margin-bottom: 0px; }

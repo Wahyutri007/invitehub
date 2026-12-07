@@ -1,0 +1,583 @@
+[
+  {
+    "provider": "ourwedding",
+    "source_id": 901938047,
+    "name": "Senja Seine",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/senja-seine",
+    "category": "elegant",
+    "preview_image": "assets/images/ourwedding/previews/theme-901938047.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#f2c29a",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#283250",
+        "text_color": "#212529",
+        "heading_color": "#f2c29a",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 44,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "elegan",
+      "lukisan",
+      "malam"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 191318714,
+    "name": "Teratai Giverny",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/teratai-giverny",
+    "category": "floral",
+    "preview_image": "assets/images/ourwedding/previews/theme-191318714.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#56603f",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#f3ede0",
+        "text_color": "#212529",
+        "heading_color": "#56603f",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 54,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "floral",
+      "elegan",
+      "vintage"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 733009151,
+    "name": "Seri Kesuma",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/seri-kesuma",
+    "category": "nusantara",
+    "preview_image": "assets/images/ourwedding/previews/theme-733009151.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#a8823a",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#f7f1e1",
+        "text_color": "#212529",
+        "heading_color": "#a8823a",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 46,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "adat",
+      "floral",
+      "elegan"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 508609173,
+    "name": "Velvet Overture",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/velvet-overture",
+    "category": "floral",
+    "preview_image": "assets/images/ourwedding/previews/theme-508609173.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#f2e6d2",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#6a1424",
+        "text_color": "#212529",
+        "heading_color": "#f2e6d2",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 54,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "elegan",
+      "vintage",
+      "floral",
+      "mewah"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1096656877,
+    "name": "Love Folio",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/love-folio",
+    "category": "minimalist",
+    "preview_image": "assets/images/ourwedding/previews/theme-1096656877.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#eee2df",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#2a1317",
+        "text_color": "#212529",
+        "heading_color": "#eee2df",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 46,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "minimalis",
+      "elegan",
+      "modern"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 775728775,
+    "name": "Cinnabar Seal",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/cinnabar-seal",
+    "category": "minimalist",
+    "preview_image": "assets/images/ourwedding/previews/theme-775728775.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#f3e8d8",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#4a0f12",
+        "text_color": "#212529",
+        "heading_color": "#f3e8d8",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 46,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "minimalis",
+      "elegan",
+      "klasik"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 364559769,
+    "name": "N Film",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/n-film",
+    "category": "elegant",
+    "preview_image": "assets/images/ourwedding/previews/theme-364559769.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#f5f5f1",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#0b0b0b",
+        "text_color": "#212529",
+        "heading_color": "#f5f5f1",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 27,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "dark",
+      "unik",
+      "modern",
+      "sinematik"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 140688648,
+    "name": "Silver Gelatin",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/silver-gelatin",
+    "category": "minimalist",
+    "preview_image": "assets/images/ourwedding/previews/theme-140688648.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#111111",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#111111",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 52,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "minimalis",
+      "elegan",
+      "modern"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 114587978,
+    "name": "Cypress & Linen",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/cypress-linen",
+    "category": "floral",
+    "preview_image": "assets/images/ourwedding/previews/theme-114587978.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#4a4437",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#eee8de",
+        "text_color": "#212529",
+        "heading_color": "#4a4437",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 36,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "minimalis",
+      "elegan",
+      "floral"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1709845176,
+    "name": "First Class Vows",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/first-class-vows",
+    "category": "elegant",
+    "preview_image": "assets/images/ourwedding/previews/theme-1709845176.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#23262e",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#101e34",
+        "text_color": "#212529",
+        "heading_color": "#23262e",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 44,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "vintage",
+      "unik",
+      "elegan"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 349396356,
+    "name": "Cerulean Postmark",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/cerulean-postmark",
+    "category": "minimalist",
+    "preview_image": "assets/images/ourwedding/previews/theme-349396356.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#3e5478",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#f3eee8",
+        "text_color": "#212529",
+        "heading_color": "#3e5478",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 50,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "minimalis",
+      "elegan",
+      "mediterania"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 96419136,
+    "name": "My Lovely Future",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/my-lovely-future",
+    "category": "elegant",
+    "preview_image": "assets/images/ourwedding/previews/theme-96419136.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#f0e7d7",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#3b2417",
+        "text_color": "#212529",
+        "heading_color": "#f0e7d7",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 48,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "vintage",
+      "retro",
+      "unik",
+      "kolase"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1268036341,
+    "name": "Kliping Asmara",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/kliping-asmara",
+    "category": "elegant",
+    "preview_image": "assets/images/ourwedding/previews/theme-1268036341.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#a8352a",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ece5dc",
+        "text_color": "#212529",
+        "heading_color": "#a8352a",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 62,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "vintage",
+      "unik",
+      "retro",
+      "kolase"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 606065566,
+    "name": "Love Line",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/love-line",
+    "category": "minimalist",
+    "preview_image": "assets/images/ourwedding/previews/theme-606065566.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#1b1b1b",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#f5f2ec",
+        "text_color": "#212529",
+        "heading_color": "#1b1b1b",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 54,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "ilustrasi",
+      "lucu",
+      "minimalis"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 943554106,
+    "name": "Love Doodle",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/love-doodle",
+    "category": "elegant",
+    "preview_image": "assets/images/ourwedding/previews/theme-943554106.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#a3161f",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#f7f1e6",
+        "text_color": "#212529",
+        "heading_color": "#a3161f",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 38,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "lucu",
+      "ilustrasi",
+      "romantis"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 673743857,
+    "name": "Satin Zaitun",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/satin-zaitun",
+    "category": "elegant",
+    "preview_image": "assets/images/ourwedding/previews/theme-673743857.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#3e4632",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#f7f3e8",
+        "text_color": "#212529",
+        "heading_color": "#3e4632",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 46,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "elegan",
+      "klasik"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1711282116,
+    "name": "Simpligreen",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/simpligreen",
+    "category": "minimalist",
+    "preview_image": "assets/images/ourwedding/previews/theme-1711282116.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#f1ede0",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#4b5320",
+        "text_color": "#212529",
+        "heading_color": "#f1ede0",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 52,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "minimalis",
+      "elegan"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 328645855,
+    "name": "The Balinese Heritage",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/the-balinese-heritage",
+    "category": "nusantara",
+    "preview_image": "assets/images/ourwedding/previews/theme-328645855.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#7a4e00",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#7a4e00",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "adat",
+      "floral",
+      "elegan"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1948227394,
+    "name": "Boarding Pass",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/boarding-pass",
+    "category": "minimalist",
+    "preview_image": "assets/images/ourwedding/previews/theme-1948227394.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#1d2a2d",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#1d2a2d",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 30,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "minimalis",
+      "vintage"
+    ]
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 44311387,
+    "name": "Romantic Gothic",
+    "event_type": "wedding",
+    "source_url": "https://our-wedding.link/design/coba/romantic-gothic",
+    "category": "elegant",
+    "preview_image": "assets/images/ourwedding/previews/theme-44311387.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#e6dccb",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#e6dccb",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 50,
+        "layers": []
+      }
+    },
+    "adaptation": "Rendered source artwork, typography and layout with local assets; source widgets bound to local owner data and forms.",
+    "source_tags": [
+      "gothic",
+      "elegan",
+      "gelap"
+    ]
+  }
+]

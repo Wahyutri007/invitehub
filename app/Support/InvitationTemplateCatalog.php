@@ -123,6 +123,26 @@ final class InvitationTemplateCatalog
         'religious' => ['prayer', 'quote', 'adab', 'protocol', 'schedule', 'save-date', 'events', 'map', 'rsvp', 'comments'],
     ];
 
+    /** Cover full-screen loader flourishes -- every value here has a matching
+     *  [data-loader-style="..."] rule in cinematic-invitation-v66.css. */
+    private const LOADER_STYLES = ['monogram', 'ring', 'curtain', 'shimmer', 'petals'];
+
+    /** Cover ambient particle effects per event type, cycled by design variant
+     *  so the 50 designs in a category don't all render the identical layer
+     *  (or none at all). Every entry has a matching .invite-ambient-layer.is-*
+     *  rule in cinematic-invitation-v66.css. */
+    private const AMBIENT_CYCLES = [
+        'general' => ['sparkles', 'none', 'dust', 'sparkles', 'none'],
+        'wedding' => ['petals', 'none', 'sparkles', 'petals', 'none'],
+        'aqiqah' => ['leaves', 'none', 'stars', 'leaves', 'none'],
+        'graduation' => ['confetti', 'dust', 'none', 'sparkles', 'none'],
+        'birthday' => ['confetti', 'none', 'sparkles', 'confetti', 'none'],
+        'engagement' => ['petals', 'sparkles', 'none', 'petals', 'sparkles'],
+        'thanksgiving' => ['leaves', 'none', 'dust', 'leaves', 'sparkles'],
+        'corporate' => ['dust', 'none', 'none', 'dust', 'none'],
+        'religious' => ['stars', 'none', 'dust', 'stars', 'none'],
+    ];
+
     public static function generate(array $definitions, array $decorations, string $assetBaseUrl): array
     {
         if (!isset($definitions['cover'], $definitions['footer'])) {
@@ -136,6 +156,7 @@ final class InvitationTemplateCatalog
         }
 
         $templates = [];
+        $regionalThemes = NusantaraThemes::all();
         $seenSequences = [];
 
         for ($index = 0; $index < self::TEMPLATE_COUNT; $index++) {
@@ -150,6 +171,8 @@ final class InvitationTemplateCatalog
             $eventPalettes = self::EVENT_PALETTES[$eventType] ?? array_keys(self::PALETTES);
             $paletteIndex = $eventPalettes[($designIndex + $eventIndex) % count($eventPalettes)];
             $palette = self::PALETTES[$paletteIndex];
+            $regionalTheme = $regionalThemes[$designIndex % count($regionalThemes)];
+            $palette = [$regionalTheme['style']['accentColor'], $regionalTheme['style']['backgroundColor'], '#302820', $regionalTheme['style']['backgroundColor']];
             $name = self::COPY[$eventType][0] . ' - ' . $familyName . ' ' . $motifName;
             $slug = 'catalog-' . str_pad((string)$number, 3, '0', STR_PAD_LEFT) . '-' . $eventType . '-' . strtolower($familyName) . '-' . strtolower($motifName);
             $middleCount = 10 + ($designIndex % 7);
@@ -173,12 +196,14 @@ final class InvitationTemplateCatalog
                 );
             }
 
+            $blocks = NusantaraThemes::apply($blocks, $regionalTheme);
+            $blocks[0]['style']['backgroundImage'] = $backgroundUrl;
             $templates[] = [
-                'name' => $name,
+                'name' => $name . ' · ' . $regionalTheme['province'],
                 'slug' => $slug,
-                'category' => self::CATEGORY_NAMES[$motifIndex],
+                'category' => 'nusantara',
                 'event_type' => $eventType,
-                'description' => self::description($eventType, $name, count($blocks), $motifIndex),
+                'description' => $regionalTheme['province'] . ' · Inspirasi ' . $regionalTheme['traditions'] . '. ' . self::description($eventType, $name, count($blocks), $motifIndex),
                 'preview_image' => $previewUrl,
                 'preview_file' => 'template-' . str_pad((string)$number, 3, '0', STR_PAD_LEFT) . '.webp',
                 'background_file' => $backgroundFile,
@@ -186,6 +211,7 @@ final class InvitationTemplateCatalog
                 'primary_color' => $palette[0],
                 'secondary_color' => $palette[1],
                 'blocks' => $blocks,
+                'regional_scene' => $regionalTheme['scene']['id'],
                 'is_premium' => $number % 4 === 0 ? 1 : 0,
                 'status' => 'active',
                 'sort_order' => 1000 + ($number * 10),
@@ -213,7 +239,8 @@ final class InvitationTemplateCatalog
 
         $sourceMtime = max(
             (int)(filemtime(__FILE__) ?: 0),
-            (int)(filemtime(config_path('invitation-builder.php')) ?: 0)
+            (int)(filemtime(config_path('invitation-builder.php')) ?: 0),
+            (int)(filemtime(public_path('assets/images/nusantara/manifest.json')) ?: 0)
         );
 
         foreach ($templates as $template) {
@@ -317,6 +344,8 @@ final class InvitationTemplateCatalog
         $alignment = $isCover && $coverMode !== 'full' ? 'left' : $system['align'];
         $animation = ['fade-up', 'fade-in', 'fade-up', 'zoom-in'][($family + $position) % 4];
         $featuredFrame = in_array($variant, [1, 4, 7], true);
+        $frameAnimations = ['pulse', 'glow', 'trace', 'breathe', 'shimmer'];
+        $frameAnimation = $frameAnimations[($family + $variant) % count($frameAnimations)];
         $frame = $isCover ? [
             'preset' => 'frame-' . str_pad((string)((($family * 5 + $variant) % 100) + 1), 2, '0', STR_PAD_LEFT),
             'color' => $isFullCover ? '#ffffff' : $palette[0],
@@ -324,7 +353,7 @@ final class InvitationTemplateCatalog
             'inset' => 14 + ($family % 3) * 4,
             'radius' => $family % 2 === 0 ? 0 : 12,
             'opacity' => $featuredFrame ? 0.72 : 0.24,
-            'animation' => $variant === 7 ? 'breathe' : 'none',
+            'animation' => $frameAnimation,
         ] : [];
 
         $style = array_merge(is_array($definition['style'] ?? null) ? $definition['style'] : [], [
@@ -366,8 +395,14 @@ final class InvitationTemplateCatalog
             'decorations' => self::blockDecorations($decorations, $eventType, $templateIndex, $position, $type),
             'elements' => self::elementLayout($templateIndex, $position),
             'frame' => $frame,
+            // Opening presets only exist as opening-01..opening-50 in the runtime
+            // registry (see invitation-special-assets.js); anything outside that
+            // range silently falls back to "none" and the cover never animates
+            // in. $designIndex already runs 0..49 per event type, so offsetting
+            // by 1 gives every one of the 50 designs its own distinct, valid
+            // preset instead of colliding on (or breaking on) a shared one.
             'opening' => $isCover ? [
-                'preset' => 'opening-' . str_pad((string)((($family * 7 + $variant + $eventIndex * 9) % 100) + 1), 2, '0', STR_PAD_LEFT),
+                'preset' => 'opening-' . str_pad((string)($designIndex + 1), 2, '0', STR_PAD_LEFT),
                 'duration' => 1.15 + (($variant % 4) * 0.12),
                 'opacity' => 1,
                 'fit' => 'cover',
@@ -376,12 +411,12 @@ final class InvitationTemplateCatalog
             'cinematicDuration' => .68 + (($variant % 5) * .12),
             'cinematicDelay' => ($position % 3) * .04,
             'cinematicParallax' => in_array($type, ['cover', 'gallery', 'photo-showcase'], true) ? 10 + (($variant % 4) * 4) : 0,
-            'loaderStyle' => $isCover ? ['monogram', 'ring', 'curtain', 'shimmer', 'petals'][($family + $eventIndex) % 5] : 'none',
+            'loaderStyle' => $isCover ? self::LOADER_STYLES[($family + $variant) % count(self::LOADER_STYLES)] : 'none',
             'loaderText' => 'Menyiapkan ' . self::COPY[$eventType][0],
             'loaderDuration' => 1 + (($variant % 4) * .18),
-            'navigationStyle' => $isCover ? (($variant % 4 === 0) ? 'minimal' : 'dock') : 'none',
+            'navigationStyle' => $isCover ? ($variant % 4 === 0 ? 'minimal' : 'dock') : 'none',
             'musicStyle' => ['disc', 'pill', 'minimal'][($family + $variant) % 3],
-            'ambientEffect' => $isCover ? (in_array($eventType, ['wedding', 'engagement'], true) ? ['none', 'petals', 'sparkles'][$variant % 3] : ($eventType === 'birthday' ? ['none', 'confetti'][$variant % 2] : 'none')) : 'none',
+            'ambientEffect' => $isCover ? (self::AMBIENT_CYCLES[$eventType] ?? self::AMBIENT_CYCLES['general'])[$variant % 5] : 'none',
         ]);
 
         if ($type === 'gallery' || in_array((string)($definition['renderer'] ?? ''), ['gallery'], true)) {
@@ -494,6 +529,13 @@ final class InvitationTemplateCatalog
 
     private static function renderBackground(array $template, string $path): void
     {
+        if (!empty($template['regional_scene'])) {
+            $source = public_path('assets/images/nusantara/' . basename($template['regional_scene']) . '/sky.png');
+            $image = imagecreatefrompng($source);
+            if (!$image || !imagewebp($image, $path, 88)) throw new RuntimeException('Gagal membuat latar daerah.');
+            imagedestroy($image);
+            return;
+        }
         $width = 900;
         $height = 1600;
         $image = imagecreatetruecolor($width, $height);
@@ -577,7 +619,8 @@ final class InvitationTemplateCatalog
         $primary = self::hexRgb((string)$template['primary_color']);
         $secondary = self::hexRgb((string)$template['secondary_color']);
         $backgroundFile = dirname($path) . DIRECTORY_SEPARATOR . 'backgrounds' . DIRECTORY_SEPARATOR . basename((string)($template['background_file'] ?? ''));
-        $background = is_file($backgroundFile) && function_exists('imagecreatefromwebp') ? @imagecreatefromwebp($backgroundFile) : false;
+        $sceneFile = public_path('assets/images/nusantara/' . basename($template['regional_scene'] ?? '') . '/poster.png');
+        $background = is_file($sceneFile) ? imagecreatefrompng($sceneFile) : (is_file($backgroundFile) ? imagecreatefromwebp($backgroundFile) : false);
         if ($background !== false) {
             imagecopyresampled($image, $background, 0, 0, 0, 0, $width, $height, imagesx($background), imagesy($background));
             imagedestroy($background);
@@ -617,6 +660,19 @@ final class InvitationTemplateCatalog
         $headline = $sampleNames[$eventType] ?? 'Nama Acara';
         $serif = self::previewFont(true);
         $sans = self::previewFont(false);
+        if (!empty($template['regional_scene'])) {
+            $ink = imagecolorallocate($image, 73, 58, 48);
+            $accent = imagecolorallocate($image, ...$primary);
+            self::drawPreviewText($image, strtoupper($copy[0]), 15, 180, $accent, $sans);
+            imageline($image, 225, 215, 315, 215, $accent);
+            self::drawPreviewText($image, $headline, strlen($headline) > 17 ? 32 : 42, 300, $ink, $serif);
+            foreach (array_slice(explode("\n", wordwrap($copy[1], 40, "\n", true)), 0, 3) as $i => $text) {
+                self::drawPreviewText($image, $text, 14, 345 + $i * 24, $ink, $sans);
+            }
+            self::drawPreviewText($image, '08 OCTOBER 2026', 13, 435, $accent, $sans);
+            self::drawPreviewText($image, 'Kepada Yth. Bapak/Ibu/Saudara/i', 12, 495, $ink, $sans);
+            return;
+        }
         $white = imagecolorallocatealpha($image, 255, 255, 255, 4);
         $muted = imagecolorallocatealpha($image, 255, 255, 255, 24);
         $softWhite = imagecolorallocatealpha($image, 255, 255, 255, 96);

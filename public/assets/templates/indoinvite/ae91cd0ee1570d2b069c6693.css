@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Carattere';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/indoinvite/1bcc6f419bd9e61e0c8e839d.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Gloock';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/indoinvite/c8b0234daef1efc44aa094d2.ttf") format('truetype');
+}

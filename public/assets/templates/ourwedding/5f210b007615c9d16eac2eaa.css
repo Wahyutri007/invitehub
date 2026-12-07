@@ -1,0 +1,14 @@
+.wishes-editable[data-v-3e53317f] { max-width: 460px; margin: 0px auto; display: flow-root; }
+.wishes-editable[data-v-3e53317f]::after { content: ""; display: table; clear: both; }
+.wishes-editable[data-v-3e53317f] h1.title-text, .wishes-editable[data-v-3e53317f] h1.title-text { display: none; }
+.wishes-editable[data-v-3e53317f] .container, .wishes-editable[data-v-3e53317f] .container { padding: 0px; margin: 0px; }
+.wishes-editable[data-v-3e53317f] .avatar-item, .wishes-editable[data-v-3e53317f] .item-wish .col-2, .wishes-editable[data-v-3e53317f] .message-wish .arrow-left, .wishes-editable[data-v-3e53317f] .avatar-item, .wishes-editable[data-v-3e53317f] .item-wish .col-2, .wishes-editable[data-v-3e53317f] .message-wish .arrow-left { display: none !important; }
+.wishes-editable[data-v-3e53317f] .item-wish .col-10, .wishes-editable[data-v-3e53317f] .item-wish .col-10 { flex: 0 0 100%; max-width: 100%; padding: 0px; }
+.wishes-editable[data-v-3e53317f] .message-wish, .wishes-editable[data-v-3e53317f] .message-wish { border-radius: 8px; margin: 0px 0px 10px; padding: 12px 16px; position: relative; }
+.wishes-editable[data-v-3e53317f] .item-wish, .wishes-editable[data-v-3e53317f] .item-wish { margin-bottom: 8px; }
+.wishes-editable[data-v-3e53317f] button[type="submit"], .wishes-editable[data-v-3e53317f] button[type="submit"], .wishes-preview__btn[data-v-3e53317f] { font-family: var(--wish-btn-font,inherit); background-color: var(--wish-btn) !important; border-color: var(--wish-btn) !important; color: var(--wish-btn-text,#fff) !important; }
+.wishes-preview__list[data-v-3e53317f] { max-height: 400px; overflow: hidden; margin-bottom: 14px; }
+.wishes-preview__item[data-v-3e53317f] { background: var(--wish-item-bg,var(--wish-item-bg-def,#fff)); color: var(--wish-item-text,var(--wish-item-text-def,inherit)); border-radius: 8px; margin: 0px 0px 10px; padding: 12px 16px; text-align: left; box-shadow: rgba(184, 180, 184, 0.9) 0px 0px 13px 1px; }
+.wishes-preview__item p[data-v-3e53317f] { margin-bottom: 0px; font-size: 12px; color: inherit; }
+.wishes-editable.inp-transparent[data-v-3e53317f] .form-control, .wishes-editable.inp-transparent[data-v-3e53317f] .form-control { background: transparent; border-width: medium medium 1px; border-style: none none solid; border-color: currentcolor; border-image: none; border-radius: 0px; color: inherit; }
+.wishes-editable.inp-transparent[data-v-3e53317f] .form-control::placeholder, .wishes-editable.inp-transparent[data-v-3e53317f] .form-control::placeholder { color: inherit; opacity: 0.6; }

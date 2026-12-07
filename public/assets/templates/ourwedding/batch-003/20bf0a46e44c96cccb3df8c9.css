@@ -1,0 +1,20 @@
+@-webkit-keyframes vk-pudar {0% { opacity: 0; }
+100% { opacity: 1; }}
+@keyframes vk-pudar {0% { opacity: 0; }
+100% { opacity: 1; }}
+@-webkit-keyframes vk-masuk-kanan {0% { transform: translateX(24px); opacity: 0; }
+100% { transform: none; opacity: 1; }}
+@keyframes vk-masuk-kanan {0% { transform: translateX(24px); opacity: 0; }
+100% { transform: none; opacity: 1; }}
+@-webkit-keyframes vk-masuk-bawah {0% { transform: translateY(32px); opacity: 0.4; }
+100% { transform: none; opacity: 1; }}
+@keyframes vk-masuk-bawah {0% { transform: translateY(32px); opacity: 0.4; }
+100% { transform: none; opacity: 1; }}
+@-webkit-keyframes vk-kilau {0% { background-position: 200% 0px; }
+100% { background-position: -200% 0px; }}
+@keyframes vk-kilau {0% { background-position: 200% 0px; }
+100% { background-position: -200% 0px; }}
+@-webkit-keyframes vk-muncul {0% { opacity: 0; transform: translateY(4px); }
+100% { opacity: 1; transform: none; }}
+@keyframes vk-muncul {0% { opacity: 0; transform: translateY(4px); }
+100% { opacity: 1; transform: none; }}

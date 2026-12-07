@@ -1,0 +1,462 @@
+[
+  {
+    "source_id": 478,
+    "name": "Adat-Carawang",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/478?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-478.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#f7e881",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#f7e881",
+        "title_size": 42.5,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 477,
+    "name": "Carawang-Heritage",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/477?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-477.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#edce89",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#edce89",
+        "title_size": 42.5,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 474,
+    "name": "New-Batik",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/474?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-474.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#90181d",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#90181d",
+        "title_size": 25,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 472,
+    "name": "Vintage-Butterfly",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/472?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-472.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#985185",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#3d2f49",
+        "heading_color": "#985185",
+        "title_size": 42.5,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 471,
+    "name": "New-Butterfly",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/471?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-471.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_size": 42.5,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 467,
+    "name": "New-Prose",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/467?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-467.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#ffffff",
+        "title_size": 35,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 463,
+    "name": "Adat-Mandailing",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/463?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-463.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ea9e1e",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#ea9e1e",
+        "title_size": 40,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 447,
+    "name": "Luxury-Caramel",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/447?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-447.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#000000",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading_color": "#000000",
+        "title_size": 50,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 446,
+    "name": "Super-Purple",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/446?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-446.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#604024",
+        "heading_color": "#ffffff",
+        "title_size": 40,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 445,
+    "name": "My-Sakura",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/445?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-445.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#db4f65",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#212121",
+        "heading_color": "#db4f65",
+        "title_size": 40,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 439,
+    "name": "New-Purple",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/439?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-439.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_size": 15,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 437,
+    "name": "Super-Sunda",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/437?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-437.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#c5587a",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#c5587a",
+        "heading_color": "#c5587a",
+        "title_size": 45,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 432,
+    "name": "Customs Mongondow",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/432?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-432.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#e3b04c",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#e3b04c",
+        "heading_color": "#e3b04c",
+        "title_size": 42,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 431,
+    "name": "New-Rose",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/431?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-431.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#9b6c34",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#9b6c34",
+        "heading_color": "#9b6c34",
+        "title_size": 35,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 422,
+    "name": "Signature-Gold",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/422?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-422.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ea9e1e",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#ea9e1e",
+        "title_size": 40,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 421,
+    "name": "Elegan-Picture",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/421?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-421.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffffff",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ffffff",
+        "heading_color": "#ffffff",
+        "title_size": 30,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 420,
+    "name": "Every-Peacock",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/420?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-420.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#7e3942",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#1e3f43",
+        "heading_color": "#7e3942",
+        "title_size": 40,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 419,
+    "name": "Aesthetic-Peacock",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/419?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-419.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#eee8e5",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#1e3f43",
+        "heading_color": "#eee8e5",
+        "title_size": 40,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 415,
+    "name": "Eternal-Arabic",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/415?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-415.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#e0b754",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#ebe0d3",
+        "heading_color": "#e0b754",
+        "title_size": 32,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  },
+  {
+    "source_id": 408,
+    "name": "Eternal-Betawi",
+    "event_type": "wedding",
+    "category": "elegant",
+    "source_url": "https://indoinvite.com/s/1952/undangan/408?contoh=1",
+    "preview_image": "assets/images/indoinvite/previews/theme-408.webp",
+    "preview_origin": "local-source-browser-render",
+    "accent_color": "#ffca36",
+    "sections": {
+      "cover": {
+        "background_color": "#ffffff",
+        "text_color": "#828282",
+        "heading_color": "#ffca36",
+        "title_size": 32,
+        "background_image": "",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "layers": []
+      }
+    },
+    "adaptation": "Source markup and local assets; editable couple/family fields, local invitation interactions."
+  }
+]

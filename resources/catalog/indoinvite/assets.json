@@ -1,0 +1,1374 @@
+{
+  "https://indoinvite.com/nikah/template/pandora/pandora-classic/PC-BG.webp": {
+    "path": "assets/images/indoinvite/media/ccf074f7402fe402964c.webp",
+    "sha256": "e61df28c5636adc800edfd4f994fce8285c1eac3b9b903d0f369e434324f2632",
+    "bytes": 40798
+  },
+  "https://fonts.gstatic.com/s/greatvibes/v21/RWmMoKWR9v4ksMfaWd_JN-XC.ttf": {
+    "path": "assets/fonts/indoinvite/592c5d8fa63597b0770b.ttf",
+    "sha256": "9d76b8c67f5289c310114c935c5c3831fc3c25bc2bb888a28210c1659d701b9e",
+    "bytes": 362736
+  },
+  "https://fonts.gstatic.com/s/worksans/v24/QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K0nXNig.ttf": {
+    "path": "assets/fonts/indoinvite/2f6a610517f6af7eb85b.ttf",
+    "sha256": "a131e7022b34ef1950a9d6bdda16f5d4509cc1fe1af5991a4552febd2a4027e5",
+    "bytes": 114144
+  },
+  "https://indoinvite.com/nikah/template/pandora/pandora-classic/PC-AKR.webp": {
+    "path": "assets/images/indoinvite/media/2ee454b5d2f2bcaa3f8e.webp",
+    "sha256": "d853768969e3a44af379eec2b6d0b5dd791353d80f3d4b72953bc5dd2edce4da",
+    "bytes": 114194
+  },
+  "https://indoinvite.com/nikah/template/pandora/pandora-classic/PC-AKN.webp": {
+    "path": "assets/images/indoinvite/media/af471edc5ad61320fa26.webp",
+    "sha256": "d6a3d32220304331af92db6b4f087bc3045507366aaebe8fc56947128dfef794",
+    "bytes": 116492
+  },
+  "https://indoinvite.com/nikah/template/pandora/pandora-classic/PC-BKR.webp": {
+    "path": "assets/images/indoinvite/media/81b49ab4d50f325cd721.webp",
+    "sha256": "561cd04bd31061e4e2e6a4e1d1b6d0c275a68450959578d3bf3c97a41b141c8a",
+    "bytes": 116638
+  },
+  "https://indoinvite.com/nikah/template/pandora/pandora-classic/PC-BKN.webp": {
+    "path": "assets/images/indoinvite/media/0b6ec41e07f554e9155f.webp",
+    "sha256": "3b040775a031f2c0b60343dbe691a0ec490518e681795ef0b3673c6513b56fd1",
+    "bytes": 118210
+  },
+  "https://indoinvite.com/nikah/template/pandora/pandora-classic/PC-Bawah.webp": {
+    "path": "assets/images/indoinvite/media/26466077cf2fb3bc4240.webp",
+    "sha256": "f55d0e58eef5e18a661afc986153d9017368af887965e35b3884bcdfeea29d9b",
+    "bytes": 40698
+  },
+  "https://indoinvite.com/nikah/theme/mini/new/Super-Classic -portrait.webp": {
+    "path": "assets/images/indoinvite/media/92f4e6cca538fa2da178.webp",
+    "sha256": "30e5154abe8e38cf5188ef51717357acd9cf75f6f4cbd7ad3e996f87dffd78b0",
+    "bytes": 16568
+  },
+  "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvUDQ.ttf": {
+    "path": "assets/fonts/indoinvite/5ae86d38cfa3525e92c4.ttf",
+    "sha256": "1609a54fa3ad1abc8d0037132f73700333241ea0b65672079998e352f151dea7",
+    "bytes": 123240
+  },
+  "https://indoinvite.com/nikah/template/elegan/elegan-grey/EG-Groom.webp": {
+    "path": "assets/images/indoinvite/media/8b544b3cabd698ae7bc2.webp",
+    "sha256": "7586eaa63bef5fe7c23ea43bfadd0a394fed1a31b6bf43af47d49bf5c379fb11",
+    "bytes": 7048
+  },
+  "https://indoinvite.com/nikah/template/elegan/elegan-grey/EG-Bride.webp": {
+    "path": "assets/images/indoinvite/media/947e5624f7d542c273ea.webp",
+    "sha256": "2dca2456216cb6ef53a93486215af49a34dcd41c992028c547fc63de3e5a12c8",
+    "bytes": 6598
+  },
+  "https://indoinvite.com/nikah/template/bee-classic/BFL-BC.jpg": {
+    "path": "assets/images/indoinvite/media/e1e5fb7add667c1399b8.jpg",
+    "sha256": "f9874e431789012611d35795f96198728988345ec768a061096995cdf28ac5f6",
+    "bytes": 71109
+  },
+  "https://indoinvite.com/nikah/theme/mini/new/Elegan-Grey-portrait.webp": {
+    "path": "assets/images/indoinvite/media/5b8b8c7345fdd5c59ec5.webp",
+    "sha256": "0be336676cdf9d0081485d7c8d2a758973fe2e5730adc0bd98ecef16ffdd64ef",
+    "bytes": 25472
+  },
+  "https://indoinvite.com/nikah/template/flowers-template/blue-flowers/BFL-Background.webp": {
+    "path": "assets/images/indoinvite/media/69a1f327f34bb754e6f2.webp",
+    "sha256": "ca41d061f43e6ca9c29c1bb9dfa85d461c76c3f069d618274e0f101621f67042",
+    "bytes": 29390
+  },
+  "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrFJA.ttf": {
+    "path": "assets/fonts/indoinvite/60d735c39b503c9aff1c.ttf",
+    "sha256": "cdedb1729acac414ed01744a11da7badb86adf13108e7bd3fa161b9323f7fe54",
+    "bytes": 154628
+  },
+  "https://indoinvite.com/nikah/template/flowers-template/blue-flowers/BFL-Border2.png": {
+    "path": "assets/images/indoinvite/media/3a97034fd9d8925d6318.png",
+    "sha256": "057574d6702728f0c7f8b74e7f41ea31e048829e3e943899826b5a74234d0c1b",
+    "bytes": 1599354
+  },
+  "https://indoinvite.com/nikah/template/flowers-template/blue-flowers/BFL-Bawah.webp": {
+    "path": "assets/images/indoinvite/media/29aaca0ac2cf32dd6c4a.webp",
+    "sha256": "4080976f2106543a3a1a64f1fac682327ee868c38f9c187ecc3ecfbe9316d004",
+    "bytes": 36366
+  },
+  "https://indoinvite.com/nikah/template/flowers-template/blue-flowers/BFL-ATS.webp": {
+    "path": "assets/images/indoinvite/media/cf9a224bcc86ffd44368.webp",
+    "sha256": "f51cf271aca7f8ddb2f5c677d601479c0223fb8ca936e365706a1d278ea658ca",
+    "bytes": 27940
+  },
+  "https://indoinvite.com/nikah/template/flowers-template/blue-flowers/BFL-BGA.webp": {
+    "path": "assets/images/indoinvite/media/5b9607883519defd9722.webp",
+    "sha256": "ce1e9a60d2efaeb3157ca2538ebd5d5cd969d3242fcd46bc72b32c767cd4a619",
+    "bytes": 24886
+  },
+  "https://indoinvite.com/nikah/theme/mini/new/Blue-Flowers-portrait.webp": {
+    "path": "assets/images/indoinvite/media/c9f954c32fa3737ee842.webp",
+    "sha256": "080d4e221ee1abaf6998ac61f11744e8c739af56a644760d4079aacf21d2bf2e",
+    "bytes": 35388
+  },
+  "https://indoinvite.com/nikah/template/pandora/pandora-classic/PC-Bor.webp": {
+    "path": "assets/images/indoinvite/media/8363a4e7e5021b1529ff.webp",
+    "sha256": "ca0f554abaedacc8e71a438188fe5bd890633d0d50b8f3aee1365c268bef6aae",
+    "bytes": 47712
+  },
+  "https://indoinvite.com/nikah/template/pandora/pandora-classic/PC-Atas.webp": {
+    "path": "assets/images/indoinvite/media/0075cc3caaac1b110808.webp",
+    "sha256": "9aa57cd679fd31b64f48dfa4cda19a53e81c3091de4c5d7bea161a258a7dca85",
+    "bytes": 50100
+  },
+  "https://indoinvite.com/nikah/theme/mini/Pandora-Classic.jpg": {
+    "path": "assets/images/indoinvite/media/d6809fe4754148abae16.jpg",
+    "sha256": "d4bafb76cd2b2a25f28c78052e4839fb15a1ae1207be6716d2410d6f0dbb9646",
+    "bytes": 45206
+  },
+  "https://indoinvite.com/nikah/template/elegan-nature/tree-3.webp": {
+    "path": "assets/images/indoinvite/media/49aff4e3222eca660c11.webp",
+    "sha256": "a99ed0458eed2851a263933fa96aa0281c8e9e85f487c75e13f55ecabaac1cfb",
+    "bytes": 98616
+  },
+  "https://indoinvite.com/nikah/template/elegan-nature/tree-2.webp": {
+    "path": "assets/images/indoinvite/media/ab58617244d123701298.webp",
+    "sha256": "ad35bf18bebc8fc2686fe5b401086ef493440c0658589c388a3eafef16cef707",
+    "bytes": 104460
+  },
+  "https://indoinvite.com/nikah/template/elegan-nature/tree-1.webp": {
+    "path": "assets/images/indoinvite/media/5a098bc8b81335e01aa5.webp",
+    "sha256": "e11b1303c8a6474a584483eaa7406d51dfec165ad1dff36cb10eaddf63e66592",
+    "bytes": 234180
+  },
+  "https://fonts.gstatic.com/s/nunitosans/v19/pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4G1ilntA.ttf": {
+    "path": "assets/fonts/indoinvite/98332267038b9cdf2d20.ttf",
+    "sha256": "a699fa825cd47524461c459a54fe3cd51eb13e1e76ba238fe6ea86932979a808",
+    "bytes": 106700
+  },
+  "https://indoinvite.com/nikah/template/elegan-nature/leaf.webp": {
+    "path": "assets/images/indoinvite/media/690527cfe4c962e34de3.webp",
+    "sha256": "d169e76e131af8db4f410c11eb604f0d5e150afb18c670a4005644196cf3ab96",
+    "bytes": 64488
+  },
+  "https://indoinvite.com/nikah/template/elegan-nature/branch.webp": {
+    "path": "assets/images/indoinvite/media/0fc5e9174fa8518ffa90.webp",
+    "sha256": "ba648f9c5b3551f168cde94ede530ebcf99b55c475d01818132a6e421d5d4dad",
+    "bytes": 47954
+  },
+  "https://indoinvite.com/nikah/template/elegan-nature/bg-1.webp": {
+    "path": "assets/images/indoinvite/media/3061a0d522704bfb8374.webp",
+    "sha256": "1001e9ff81521d67a8ddce875cf1be706a14c431f420725fb778158a302edb83",
+    "bytes": 143950
+  },
+  "https://indoinvite.com/nikah/template/elegan-nature/orchied.webp": {
+    "path": "assets/images/indoinvite/media/0c9ce98bf396a95cb1be.webp",
+    "sha256": "3b1c1df38702d57addc65180bc192ddcf26078268fcd27fca9ddbf002e5072b6",
+    "bytes": 28330
+  },
+  "https://indoinvite.com/nikah/template/elegan-nature/tulip.webp": {
+    "path": "assets/images/indoinvite/media/847d1d417552c0d44953.webp",
+    "sha256": "034d8cbad9e43d59fc57661afb0ef0d1e7272f8f6d8e23856db24cdafa8be0d0",
+    "bytes": 15612
+  },
+  "https://media.indoinvite.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1719555241.webp": {
+    "path": "assets/images/indoinvite/media/40e47dc9be657c8f6684.webp",
+    "sha256": "d76860b74ed92dc79965110713349f34ea984ab4e2affec4fbd9c77c5ec247ad",
+    "bytes": 22236
+  },
+  "https://fonts.gstatic.com/s/tangerine/v18/IurY6Y5j_oScZZow4VOBDg.ttf": {
+    "path": "assets/fonts/indoinvite/b10e4cbd385fa473e5a5.ttf",
+    "sha256": "bf122bc56965760a9d898341fa151db9bdde3aa0827bfe07373b52d943d03603",
+    "bytes": 59440
+  },
+  "https://indoinvite.com/nikah/template/happy-template/happy-flowers/HF-BC.jpg": {
+    "path": "assets/images/indoinvite/media/573aa010de8b6306ad2a.jpg",
+    "sha256": "d69c3ea9697252329f67b1335919c77a059d3140aedaeeab74715287430b7581",
+    "bytes": 74685
+  },
+  "https://indoinvite.com/nikah/theme/mini/new/Luxury-burgundy-portrait.webp": {
+    "path": "assets/images/indoinvite/media/92e62651490a989ae99d.webp",
+    "sha256": "56cf54b7fb36785117cf951f6e9e90f8555be3a44ec126266777d27e87793bf3",
+    "bytes": 22588
+  },
+  "https://indoinvite.com/nikah/template/elegan/elegan-gold/EG-Awal.jpg": {
+    "path": "assets/images/indoinvite/media/d5e53bb86652fae8b609.jpg",
+    "sha256": "8aabb0cd575bc611f0c76e0660b541444a22778db938f883a04087699d4e80de",
+    "bytes": 189115
+  },
+  "https://indoinvite.com/nikah/template/elegan/elegan-gold/EG-Border.webp": {
+    "path": "assets/images/indoinvite/media/c6c1860c7fb932840d57.webp",
+    "sha256": "f360b895a6516fb36a208555185b1e72eaae94f43b08cc58cd9fbb92ad623ff8",
+    "bytes": 56600
+  },
+  "https://indoinvite.com/nikah/template/elegan/elegan-gold/EG-BC.jpg": {
+    "path": "assets/images/indoinvite/media/94a635a5556fa409133b.jpg",
+    "sha256": "9fd13cc1fb68a6dce4cc52332ffb1bd795100ff93a3dc0d4f494f9a68449eff4",
+    "bytes": 35026
+  },
+  "https://indoinvite.com/nikah/template/elegan/elegan-gold/EG-AKR.webp": {
+    "path": "assets/images/indoinvite/media/8c7bdc3c6df425c76499.webp",
+    "sha256": "ef0dbc3f8afc4001dd1b1121701bf2529352302ab47b65588259efa4b081f3b5",
+    "bytes": 17498
+  },
+  "https://indoinvite.com/nikah/template/elegan/elegan-gold/EG-AKN.webp": {
+    "path": "assets/images/indoinvite/media/89b986139f3dba4cc89d.webp",
+    "sha256": "49d6dc27ebc2567deb3bebce4ba64db2c436527eb29ecc689e28dc04c2e771a6",
+    "bytes": 63816
+  },
+  "https://indoinvite.com/nikah/template/elegan/elegan-gold/EG-BKR2.webp": {
+    "path": "assets/images/indoinvite/media/18cbc27020d7a0afb760.webp",
+    "sha256": "bb98e4c9e29deb0874c683c3e4a80c3f94760b830c2b10d6c71feb0405cd8040",
+    "bytes": 50760
+  },
+  "https://indoinvite.com/nikah/template/elegan/elegan-gold/EG-BKN2.webp": {
+    "path": "assets/images/indoinvite/media/73e84b58c8c6084b9a2e.webp",
+    "sha256": "44513474676e9ce3754b055802fee7f074e42921aa8bf09cd65dea18a6f6b20a",
+    "bytes": 17604
+  },
+  "https://indoinvite.com/nikah/template/elegan/elegan-gold/EG-BG.jpg": {
+    "path": "assets/images/indoinvite/media/29c48e5723a09742a4e9.jpg",
+    "sha256": "a60b8de4cdc1709300eeafd2ae0e4d31981f3bcec458321631747363d77ad458",
+    "bytes": 95779
+  },
+  "https://indoinvite.com/nikah/template/elegan/elegan-gold/EG-BC1.jpg": {
+    "path": "assets/images/indoinvite/media/9d844d63c60128ef61b6.jpg",
+    "sha256": "aea731f02d26c6f5a5e1db48ade8cad3d2d728b77bb9b09642a8ddd0f4ccd0dc",
+    "bytes": 87370
+  },
+  "https://indoinvite.com/nikah/template/elegan/elegan-gold/EG-Box3A.webp": {
+    "path": "assets/images/indoinvite/media/13189cfb01480de31b10.webp",
+    "sha256": "ca25dce4c4f2f735676dd5b8f3dbf46132b834ea0e28e907dd08c20717a941cc",
+    "bytes": 38080
+  },
+  "https://indoinvite.com/nikah/theme/mini/new/Elegan-Gold-portrait.webp": {
+    "path": "assets/images/indoinvite/media/d7dc58a82d97d697f925.webp",
+    "sha256": "a6bac0eb1bd03effcad09ae3239506a255b5283b4c66129c878bfc166539b294",
+    "bytes": 27758
+  },
+  "https://indoinvite.com/nikah/template/bee-classic/bg1.webp": {
+    "path": "assets/images/indoinvite/media/899b18e4e2c4defe089b.webp",
+    "sha256": "1a06c463727c4f6749eeca4186c5b24c19b2633c294a265fd6671113e3ef81d0",
+    "bytes": 92968
+  },
+  "https://fonts.gstatic.com/s/berkshireswash/v22/ptRRTi-cavZOGqCvnNJDl5m5XmNPrQ.ttf": {
+    "path": "assets/fonts/indoinvite/ae9443b32d70b1d3a617.ttf",
+    "sha256": "9dc85be24532768db66222db089f3fc6c589e28cbb330a69f74a274c7410dd42",
+    "bytes": 52324
+  },
+  "https://indoinvite.com/nikah/template/bee-classic/sidetop.webp": {
+    "path": "assets/images/indoinvite/media/d67f0febbe28fd274828.webp",
+    "sha256": "c044356979106909034b0bea950e8b5fbb7e5f95f30b354c4e0aaac744f1d1ce",
+    "bytes": 20426
+  },
+  "https://indoinvite.com/nikah/template/bee-classic/sidetop2.webp": {
+    "path": "assets/images/indoinvite/media/4fe8b13e957862d6b4ba.webp",
+    "sha256": "4ee734907a2885a77ec88274fe81750c1a9014dba5fb2b88034c268afbb8d69f",
+    "bytes": 24672
+  },
+  "https://indoinvite.com/nikah/template/bee-classic/sidebtn2.webp": {
+    "path": "assets/images/indoinvite/media/bae74b171efdb6e1b03a.webp",
+    "sha256": "f53aa3d2ef71844063060d0af2ea8213a99c761f815e67f18705a70e55572a72",
+    "bytes": 91234
+  },
+  "https://indoinvite.com/nikah/template/bee-classic/sidebtn.webp": {
+    "path": "assets/images/indoinvite/media/f66f1a41b22989add09c.webp",
+    "sha256": "be89fd57a1245729829667f0bf8932b4ca56b97bdd8cd814cdbcf39cd18e981f",
+    "bytes": 53678
+  },
+  "https://indoinvite.com/nikah/template/bee-classic/bgtop.webp": {
+    "path": "assets/images/indoinvite/media/bf4ea47db3401201a58a.webp",
+    "sha256": "d15d35c965ee4caa703c2ab3a3367a0a23a952f232b3a6708c6cfb4901d255d7",
+    "bytes": 45490
+  },
+  "https://indoinvite.com/nikah/theme/mini/new/Bee-Classic-portrait.webp": {
+    "path": "assets/images/indoinvite/media/96a2b1423a08db9d3a82.webp",
+    "sha256": "e5932857a42bd2da7475cf9fd246bfbab6c7039a88bfb96eebb4c365908880fb",
+    "bytes": 34030
+  },
+  "https://indoinvite.com/nikah/template/luxury-plum/template-18-marble%201.webp": {
+    "path": "assets/images/indoinvite/media/18a5d1d1f5b3e8bd0762.webp",
+    "sha256": "6f33f90c91df746029d2d78dcfcecffd83465f1abb5f60c2fb98d1b1d1109d38",
+    "bytes": 1099122
+  },
+  "https://fonts.gstatic.com/s/imperialscript/v8/5DCPAKrpzy_H98IV2ISnZBbGrVNvPQ.ttf": {
+    "path": "assets/fonts/indoinvite/aef17d5c8725ce5e2e2f.ttf",
+    "sha256": "b6abc024745c722351e0f7a3148013325790863a03ce693a3f91db3a5f7327c4",
+    "bytes": 153356
+  },
+  "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVq2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_Ncs2Za4Q.ttf": {
+    "path": "assets/fonts/indoinvite/cf4b8930b864b43373e0.ttf",
+    "sha256": "451376abefae9121f5dd0372d26865e7654b1041b9fdacdf57c6bd5cbf691da0",
+    "bytes": 57248
+  },
+  "https://indoinvite.com/nikah/template/luxury-plum/Burgundy%20Velvet%20Envelope%20with%20Golden%20Heart%20Seal.webp": {
+    "path": "assets/images/indoinvite/media/4b01211b89d0196a82ea.webp",
+    "sha256": "2d24ee7a19466e3684c71788ef4c1c5c56ea02fec8897ab33a7f4483ce845eac",
+    "bytes": 298622
+  },
+  "https://indoinvite.com/nikah/template/luxury-plum/Layer%203%201.webp": {
+    "path": "assets/images/indoinvite/media/836c30a042c23d831f2e.webp",
+    "sha256": "a8291c43a4250ceab91ff51892b606a01eb936820c5c73da479ea6500d8137a9",
+    "bytes": 90300
+  },
+  "https://indoinvite.com/nikah/template/luxury-plum/Layer%203%203.webp": {
+    "path": "assets/images/indoinvite/media/b4b77f2e1b59b1cf140a.webp",
+    "sha256": "7d085673ca88989ab1263d21324da101f9b01794c64893fcf03d4419ec86eafe",
+    "bytes": 104786
+  },
+  "https://indoinvite.com/nikah/template/luxury-plum/Pita%20Satin%20Burgundy%20Berlapis%20Berkilau%202.webp": {
+    "path": "assets/images/indoinvite/media/683d9c1fc0deef3b674c.webp",
+    "sha256": "d4394c62a68439b356fda85b00467cfbc3319ec7d0daf7836e50eadeb1bfd2a8",
+    "bytes": 95116
+  },
+  "https://indoinvite.com/nikah/template/luxury-plum/Golden%20Heart%20Wax%20Seal%20Medallion.webp": {
+    "path": "assets/images/indoinvite/media/c3bcbf74eaef8d0b37f5.webp",
+    "sha256": "bdc14a9f8cdf5c683992fbf6f1e67aa2a0de9e68e26ffa20adec499158c958d5",
+    "bytes": 265400
+  },
+  "https://indoinvite.com/nikah/template/luxury-plum/Pita%20Satin%20Burgundy%20Berlapis%20Berkilau%201.webp": {
+    "path": "assets/images/indoinvite/media/3caf889be5ba202a21ae.webp",
+    "sha256": "473f59aef9ba0eb8c5d3af950c5ea129c38c3939bf159ec607f2433b03f5d587",
+    "bytes": 97818
+  },
+  "https://indoinvite.com/nikah/template/luxury-plum/Group%20605.webp": {
+    "path": "assets/images/indoinvite/media/c21812fa6cc46bc4db86.webp",
+    "sha256": "4fb53eabd1e515c21ea22f019229d2478c58ccdc546abd983d3a424054e0fa95",
+    "bytes": 1414
+  },
+  "https://indoinvite.com/nikah/template/luxury-plum/Group%20684.webp": {
+    "path": "assets/images/indoinvite/media/5ffe81647be5bcab49eb.webp",
+    "sha256": "5f13bc9270f73f7a33f3ba12048ca4ff091f33642ea6492b028381724dfa3b52",
+    "bytes": 38820
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1796023568.webp": {
+    "path": "assets/images/indoinvite/media/ff6432f0ee99018f3b0a.webp",
+    "sha256": "2b08e3025cd15ca2c4632107091f39c7e94287488c6ff57305b6f22db4801564",
+    "bytes": 29278
+  },
+  "https://fonts.gstatic.com/s/gloock/v8/Iurb6YFw84WUY4N5jw.ttf": {
+    "path": "assets/fonts/indoinvite/39867a65c91a441971a5.ttf",
+    "sha256": "c8b0234daef1efc44aa094d2a75bf12afcd6390db6e7f3a6a119fc79abe6905c",
+    "bytes": 93584
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1796023586.webp": {
+    "path": "assets/images/indoinvite/media/49046c5c1244d75d3391.webp",
+    "sha256": "f1b607bb098f8b0ce9f24fd1c9dfddbe4a9a385ba90270a42d0dc3294f66ce60",
+    "bytes": 26086
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1795065886.webp": {
+    "path": "assets/images/indoinvite/media/144c03a97cddd139bca1.webp",
+    "sha256": "bca382b9fb61e107c5be40031e4714b4f24b9fe43bc8f89329e12a0bf41d29d1",
+    "bytes": 59540
+  },
+  "https://fonts.gstatic.com/s/ruthie/v28/gokvH63sGkdqXuU9lA.ttf": {
+    "path": "assets/fonts/indoinvite/d418e3958393b0dfb101.ttf",
+    "sha256": "f76ef35f51f81b0ae87c9ff2877ee135df7e0c18e32aa436cd265e28f5bb8c6b",
+    "bytes": 69972
+  },
+  "https://fonts.gstatic.com/s/questrial/v19/QdVUSTchPBm7nuUeVf7EuQ.ttf": {
+    "path": "assets/fonts/indoinvite/2c0ba9319c1f6daf9f36.ttf",
+    "sha256": "079b4c19873476fecc96fe97235dfabd375ec8471e110838e24d321c1f7b663d",
+    "bytes": 148120
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1795133989.webp": {
+    "path": "assets/images/indoinvite/media/522ecde5e34c67444f93.webp",
+    "sha256": "0a7b32a6c2a8c3dd28d941d9ba4677fa05add5f1b4371ce1799bd458650dbd94",
+    "bytes": 152948
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1731982436.webp": {
+    "path": "assets/images/indoinvite/media/9cba782fc9a87f8bceb1.webp",
+    "sha256": "2ddce6ba6eab7816c582ef117894bbaaa27a32f86c8d5f42ce27b71ff8dd9c9f",
+    "bytes": 568
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1795395905.webp": {
+    "path": "assets/images/indoinvite/media/cc5b68d63b2b82ee4ce3.webp",
+    "sha256": "ab430edde92ec181df496748cd4533df3e17937ead38c40e9efe06cbc33bcc09",
+    "bytes": 338690
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1795395913.webp": {
+    "path": "assets/images/indoinvite/media/de14211c435118884971.webp",
+    "sha256": "15fb0a46c3cc7550fbe901e8b774ed472e4ed9fb266c17b05ce63f17cc44aa63",
+    "bytes": 335710
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1795068413.webp": {
+    "path": "assets/images/indoinvite/media/517aad8447a3b1854143.webp",
+    "sha256": "f52e948cd42cbd70a627a076f3af151f0d00c7e354810a3eedd48d3004c5677c",
+    "bytes": 115730
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1794972001.webp": {
+    "path": "assets/images/indoinvite/media/7a2042d19596ca2f9b39.webp",
+    "sha256": "21dadf49b5b485da1c0a699e220024211f1abf5148426a09edf92bcb0bf49198",
+    "bytes": 538584
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1794972038.webp": {
+    "path": "assets/images/indoinvite/media/00446bdfa2444b514662.webp",
+    "sha256": "579c6fe3dd31e2ee0e8db0cd5a0b4e1b5bb70ac65d0bf986490df9a0504be160",
+    "bytes": 1763116
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1794972023.webp": {
+    "path": "assets/images/indoinvite/media/8a9bd642c55b1596802c.webp",
+    "sha256": "c0afc65b29fd07ad17522272505e388c278ab9e52a1cbc90d64ad8f408297af9",
+    "bytes": 1545140
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1794978570.webp": {
+    "path": "assets/images/indoinvite/media/7090ad1af8e5abc57bd0.webp",
+    "sha256": "d87f1abda4a935cb7d0d2e3c216bd0367abb8706f5289133e44b490690c6ce4a",
+    "bytes": 220210
+  },
+  "https://fonts.gstatic.com/s/cormorantupright/v19/VuJrdM3I2Y35poFONtLdafkUCHw1y2vV.ttf": {
+    "path": "assets/fonts/indoinvite/f11de3a0aac61a98cc9e.ttf",
+    "sha256": "b773f55d2eeb76649bd1edb36051173fad94492cd43dc8ee7f57935b82eeae40",
+    "bytes": 165144
+  },
+  "https://fonts.gstatic.com/s/lora/v37/0QI6MX1D_JOuGQbT0gvTJPa787weuyJG.ttf": {
+    "path": "assets/fonts/indoinvite/c8f8c7f5ed539bb424ee.ttf",
+    "sha256": "1d37d1e34c77be80f0119754ad78df9aad30d5b1c78132a4cbdac0fe567f5d4f",
+    "bytes": 132188
+  },
+  "https://fonts.gstatic.com/s/mrdehaviland/v15/OpNVnooIhJj96FdB73296ksbOj3C.ttf": {
+    "path": "assets/fonts/indoinvite/0ec81864f8c617a0785e.ttf",
+    "sha256": "ca3367c952c3c36431e5a9b1c7f07525a3478be1732935c86b7383bfd46b8d15",
+    "bytes": 42728
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1794880339.webp": {
+    "path": "assets/images/indoinvite/media/19dffa18372db260e1c2.webp",
+    "sha256": "477c37ee94a0732762bad67c881b3ea1bdcc1850d7ae825b6f35901ea0ff70a3",
+    "bytes": 20690
+  },
+  "https://indoinvite.com/nikah/template/royal/royal-primary/bg.webp": {
+    "path": "assets/images/indoinvite/media/84f6f6bf8a6a5bcadcee.webp",
+    "sha256": "4f70c373a02d919d2b9dc08c91c28e82fa5b0b31112928c63cb9c82a94551d9b",
+    "bytes": 432892
+  },
+  "https://fonts.gstatic.com/s/cinzel/v26/8vIU7ww63mVu7gtR-kwKxNvkNOjw-tbnTYo.ttf": {
+    "path": "assets/fonts/indoinvite/5c592cba534d3294792f.ttf",
+    "sha256": "a0242f6698ae0d3220a29986a09274f9d1eddb4a24da4e50faf387fd1804eb7b",
+    "bytes": 45884
+  },
+  "https://fonts.gstatic.com/s/assistant/v24/2sDPZGJYnIjSi6H75xkZZE1I0yCmYzzQtuZnEGE.ttf": {
+    "path": "assets/fonts/indoinvite/d279f6605f1c91a90191.ttf",
+    "sha256": "7db29a71f35e1b3cd9168e69ecba50d2f9f1fddee3e4e9dd727166234c15d3cb",
+    "bytes": 47696
+  },
+  "https://indoinvite.com/nikah/template/royal/royal-primary/2.webp": {
+    "path": "assets/images/indoinvite/media/fd59124854c8a00d9a7e.webp",
+    "sha256": "615de6028e11cea76bae74cb31b5f43533f68acab865852e7dd8be1bb5d4ce80",
+    "bytes": 51292
+  },
+  "https://indoinvite.com/nikah/template/royal/royal-primary/cov.webp": {
+    "path": "assets/images/indoinvite/media/056c36b09c6207782025.webp",
+    "sha256": "d866b43f2c25427f48aef551563fa7c58873bb0d250eae1bb59fe3cbeb980f72",
+    "bytes": 329546
+  },
+  "https://indoinvite.com/nikah/template/royal/royal-primary/4.webp": {
+    "path": "assets/images/indoinvite/media/dc18493628a6da6090c2.webp",
+    "sha256": "410392d414f90cb5a82b4102ffcd40ba078cca9988664ce5ac6fb31abb0c461c",
+    "bytes": 67838
+  },
+  "https://indoinvite.com/nikah/template/royal/royal-primary/3.webp": {
+    "path": "assets/images/indoinvite/media/7265a43c828739197ac7.webp",
+    "sha256": "03b2005031a133c8e88253b9946b78aa99109c54ce04176e78899f2f0fe4dfb7",
+    "bytes": 151208
+  },
+  "https://indoinvite.com/nikah/template/eternal/eternal-voyage/back.webp": {
+    "path": "assets/images/indoinvite/media/a4b5467368dda5f4fb90.webp",
+    "sha256": "435c94a456193dd6124371b9ce96a7cff37e9618a3399b19d920391589512ce7",
+    "bytes": 94592
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1791442621.webp": {
+    "path": "assets/images/indoinvite/media/a717d2b21e708374630e.webp",
+    "sha256": "174539436c7a3854de53dd7293a5b85f4266376f69f4de379905ff79708e7ff7",
+    "bytes": 41422
+  },
+  "https://indoinvite.com/nikah/template/pink/pink-victoria/bg.webp": {
+    "path": "assets/images/indoinvite/media/bf2df0367245dc8f6f17.webp",
+    "sha256": "d51ad9756a8591caffb5c7e33ab5e63a830f12029af76660ff6e69b265ad96f5",
+    "bytes": 21480
+  },
+  "https://indoinvite.com/nikah/template/pink/pink-victoria/3.webp": {
+    "path": "assets/images/indoinvite/media/54e02de3c9f1c3ba7352.webp",
+    "sha256": "407886539ca5f39eaf2152ae009c7be7f309ca2bcfc741717a2a8fdd4926d7b1",
+    "bytes": 114278
+  },
+  "https://indoinvite.com/nikah/template/pink/pink-victoria/1.webp": {
+    "path": "assets/images/indoinvite/media/c3782b67d9e1b8782908.webp",
+    "sha256": "3f78e71f99e1abb073b22370fdf4fed6acde80d573cf64b9becaa0a81e8609a7",
+    "bytes": 211756
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1791442584.webp": {
+    "path": "assets/images/indoinvite/media/09da947f95cb0dc97a4e.webp",
+    "sha256": "4c259f59a506b59f20c40ca5f204729bb8b393e37191fdd180e4614b2cd30871",
+    "bytes": 21224
+  },
+  "https://indoinvite.com/nikah/template/fantasy/fantasy-christmas/Christmas%20Bell.otf": {
+    "path": "assets/fonts/indoinvite/e1fc4538bab7cb714adc.otf",
+    "sha256": "4e6bedda712640bab748752cdde7f8c3a2f273916949cb8056d11b0752f9e980",
+    "bytes": 50080
+  },
+  "https://indoinvite.com/nikah/template/bali/bali-grast/1.webp": {
+    "path": "assets/images/indoinvite/media/95cdcbdd456a328f3911.webp",
+    "sha256": "b62647f83a0b6fba427906439c317623481468b327b4804c8533591e8a23463a",
+    "bytes": 81968
+  },
+  "https://indoinvite.com/nikah/template/bali/bali-grast/2.webp": {
+    "path": "assets/images/indoinvite/media/032b5eb8decfe7b0c473.webp",
+    "sha256": "7564d6093ae3e80a53a581243dde720171e7a3fb25facb0497cba4612fa2b100",
+    "bytes": 31852
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1790645555.webp": {
+    "path": "assets/images/indoinvite/media/6cd4c7fcc12f565aea86.webp",
+    "sha256": "9478efdfe991aa0fea2e2ca9e945d828c4a5353f16331d5c29ade504c6794dd6",
+    "bytes": 23114
+  },
+  "https://fonts.gstatic.com/s/lavishlyyours/v7/jizDREVIvGwH5OjiZmX9r5z_WxUY.ttf": {
+    "path": "assets/fonts/indoinvite/a6328881f0abdea32c5d.ttf",
+    "sha256": "38f28c7c031c8ed8814b8fb39a37c9fc1475d24c2c84d0b7c92bb9b07fdf4e69",
+    "bytes": 147628
+  },
+  "https://indoinvite.com/nikah/template/blue/chic-blue/3.webp": {
+    "path": "assets/images/indoinvite/media/27e73b48a33fdb0742e4.webp",
+    "sha256": "aedf47cb17e2de419a9d2552c9c5076d9d6361847d62428c99e99efe567ab361",
+    "bytes": 125728
+  },
+  "https://indoinvite.com/nikah/template/blue/chic-blue/2.webp": {
+    "path": "assets/images/indoinvite/media/63a67b15841ee98f71bd.webp",
+    "sha256": "7ab4d8a2e8ea880c4230c53d665093e964af6338b4fe010c3be9d676c11e4de9",
+    "bytes": 61866
+  },
+  "https://indoinvite.com/nikah/template/blue/chic-blue/4.webp": {
+    "path": "assets/images/indoinvite/media/a055a8d5731d7eecea6e.webp",
+    "sha256": "f072f9974b513b11619bf3bc1587b46c10b62e4b1f2baea507fa3185e8f5e6de",
+    "bytes": 39854
+  },
+  "https://indoinvite.com/nikah/template/islamic/lentera-taqwa/15.png": {
+    "path": "assets/images/indoinvite/media/e488866ea1cd16c1fb14.png",
+    "sha256": "541664fb02ba294e577b8d6170d6b05da5b276d6096f617fc3e53825f83bfa19",
+    "bytes": 586707
+  },
+  "https://indoinvite.com/nikah/template/islamic/lentera-taqwa/12.png": {
+    "path": "assets/images/indoinvite/media/a0071c1826572188ee48.png",
+    "sha256": "8292dd8122c14196dc8c99f2f62780046548197dc7ff9aa593713d8560ec7ba7",
+    "bytes": 480736
+  },
+  "https://indoinvite.com/nikah/template/islamic/lentera-taqwa/2.png": {
+    "path": "assets/images/indoinvite/media/6309a873ed65d573d3e7.png",
+    "sha256": "8874330ae461a42b262ffa3b84f4fb0462b4c2514f2b7925b069f2fd54171212",
+    "bytes": 47002
+  },
+  "https://indoinvite.com/nikah/template/islamic/lentera-taqwa/8.png": {
+    "path": "assets/images/indoinvite/media/dfbaa4bf86524a3201f8.png",
+    "sha256": "c777a279b70f0f274ec4b12261d389d2524cdcec31cdea4c1cbd71d7cbafc67f",
+    "bytes": 30832
+  },
+  "https://indoinvite.com/nikah/template/islamic/lentera-taqwa/14.png": {
+    "path": "assets/images/indoinvite/media/c988474489d3c746001b.png",
+    "sha256": "5c9939d94d2cecb56e71b82195d61b5f3b60a8f6d2cc385efc50342c8f1a3c70",
+    "bytes": 881445
+  },
+  "https://indoinvite.com/nikah/template/islamic/lentera-taqwa/13.png": {
+    "path": "assets/images/indoinvite/media/257f37cb737dafd3e1c2.png",
+    "sha256": "0f410bdaa8d537a0cee10fad68a393d685f9a578d0d5d5a6e809a1f0cc70c3cf",
+    "bytes": 876413
+  },
+  "https://indoinvite.com/nikah/template/islamic/lentera-taqwa/16.png": {
+    "path": "assets/images/indoinvite/media/8e04300a75f40a778aeb.png",
+    "sha256": "d06d2e9b9f4141474c45efe6652fd3b5c7571dc0c325a38668d2312c5d89d3e5",
+    "bytes": 71568
+  },
+  "https://indoinvite.com/nikah/template/islamic/lentera-taqwa/TGN.png": {
+    "path": "assets/images/indoinvite/media/013cfe89e386d9ce5bf4.png",
+    "sha256": "00ca6ec53d5794447a32da117c0a6968aa175ba75e5fac45e06fb7dcf6bc1038",
+    "bytes": 19617
+  },
+  "https://indoinvite.com/nikah/template/islamic/lentera-taqwa/ATS.png": {
+    "path": "assets/images/indoinvite/media/d2b281d5d9299990cdd9.png",
+    "sha256": "aa0c6f3ea59bdcce02ce2eaee9778b4e176fcb7caed614a002961e45e0556652",
+    "bytes": 22313
+  },
+  "https://indoinvite.com/nikah/template/islamic/lentera-taqwa/5.png": {
+    "path": "assets/images/indoinvite/media/b9764f3c537d01c9cf54.png",
+    "sha256": "3884244f4698be9a5eaf10541acaa89ec37249f2982f67b4dd33f84a3537a7fe",
+    "bytes": 522731
+  },
+  "https://indoinvite.com/nikah/template/islamic/lentera-taqwa/4.png": {
+    "path": "assets/images/indoinvite/media/22c62ce52ee4cf921c8f.png",
+    "sha256": "58ad36993992a5f0293c61b7d0ebe4d48a42c05f31d8374c2863bef8577d31dc",
+    "bytes": 487831
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1789710246.webp": {
+    "path": "assets/images/indoinvite/media/ba07e224c5b4bcc2d646.webp",
+    "sha256": "1251847e76f529b142fbeb078ae06c6430137dbf18d852966b37cfb80b25c35c",
+    "bytes": 52340
+  },
+  "https://indoinvite.com/nikah/template/eternal/eternal-voyage/bg.webp": {
+    "path": "assets/images/indoinvite/media/9253ae791a55bd51871b.webp",
+    "sha256": "f62b01f3979ab014a771dfc2a0c083d0dcd4be7d22214a9dfddf1a50bc05a0f1",
+    "bytes": 317036
+  },
+  "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf": {
+    "path": "assets/fonts/indoinvite/a699af1dea30b799318e.ttf",
+    "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba",
+    "bytes": 324820
+  },
+  "https://indoinvite.com/nikah/template/eternal/eternal-voyage/1.webp": {
+    "path": "assets/images/indoinvite/media/5c5dbe3ce2d983204514.webp",
+    "sha256": "be070069fb902f0b38de9cd86ee5343fe86c7bafeea834ca7475fd406e854b1c",
+    "bytes": 14082
+  },
+  "https://indoinvite.com/nikah/template/eternal/eternal-voyage/2.webp": {
+    "path": "assets/images/indoinvite/media/920505552e262c782bd6.webp",
+    "sha256": "0987e6c887c263bdb6b1653f38ca66d0c3c183f0548fd53664756d6221fb2584",
+    "bytes": 45324
+  },
+  "https://indoinvite.com/nikah/template/eternal/eternal-voyage/3.webp": {
+    "path": "assets/images/indoinvite/media/46737152ee36c9eeda0f.webp",
+    "sha256": "dd20dffeaeb00309613441140d6703907ee288c5e2d09247a202e60d9c8db260",
+    "bytes": 23188
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1787208844.webp": {
+    "path": "assets/images/indoinvite/media/14c2780845b3a48d824c.webp",
+    "sha256": "fc675f6fcdf20e70e5bd23f935b759b61edbbd0951753e76db2e0dc146fcda29",
+    "bytes": 71108
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-vibes/bc.webp": {
+    "path": "assets/images/indoinvite/media/a952b6b98dd0017cbd15.webp",
+    "sha256": "af613c8b4d24f89e6e04879271a0fb9d1268d15ca0f51a78f63de2b204612c3a",
+    "bytes": 679282
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-nortion/1.webp": {
+    "path": "assets/images/indoinvite/media/aac342043f26e5f7de4a.webp",
+    "sha256": "83f2bc9c31de4d9312dd0d5f415b805ca860016b31219c8c2ec40bb55c353b11",
+    "bytes": 74598
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-nortion/11.webp": {
+    "path": "assets/images/indoinvite/media/ebe922ac4877a384cd0d.webp",
+    "sha256": "dbbf3aadea0a521d929712cfd6cf0bccbda611e990c2a5b536ab8609acdb2317",
+    "bytes": 123564
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-nortion/10.webp": {
+    "path": "assets/images/indoinvite/media/4bcd3709b66d5a62d843.webp",
+    "sha256": "262ebfe7cfa150806c10c3e0922f771985a3913c36cfe3cb291c396586fa865a",
+    "bytes": 4738
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-nortion/6.webp": {
+    "path": "assets/images/indoinvite/media/d37351825158b3e1a966.webp",
+    "sha256": "bc33f3cab2e055af1272f1363f8a25cee1d3165bf182ca766ebf9cb693c344ec",
+    "bytes": 52918
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-vibes/bg1.webp": {
+    "path": "assets/images/indoinvite/media/2f1a6d74f364b80aa1a5.webp",
+    "sha256": "92e776281d31f59e1957ebbade4bf6c1cb140cfa1aaea188a3b2c9e31e9a748d",
+    "bytes": 1729078
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-nortion/9.webp": {
+    "path": "assets/images/indoinvite/media/1f8e41b7e5fc93450c04.webp",
+    "sha256": "6b7f4ec72c39496294d833e768691b2a9b131ee972da9c20b2b40e6a5dcf13b7",
+    "bytes": 24174
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-nortion/8.webp": {
+    "path": "assets/images/indoinvite/media/f036354f3480e0c6cabf.webp",
+    "sha256": "781f1c372f4bea3cfbbf6c1b7dbe379d427b25b5c20a629b699f4e7976f58fa7",
+    "bytes": 60802
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-nortion/4.webp": {
+    "path": "assets/images/indoinvite/media/3bd4e36073fcd076a689.webp",
+    "sha256": "8ff36deac4185736af78c5da929f69c6df879efc5a8e39ef3865b6c01fe72117",
+    "bytes": 12426
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-nortion/7.webp": {
+    "path": "assets/images/indoinvite/media/37792dc583b457e947b8.webp",
+    "sha256": "050deee34360fa8c45f25c241ae9b9322fa2932e080af54ba80444f053387fa5",
+    "bytes": 80598
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1785552734.webp": {
+    "path": "assets/images/indoinvite/media/360c35625f151be76b84.webp",
+    "sha256": "f2b658396c374f45749abd91a4d06db1f2228b919dd681f00b05edd54603d450",
+    "bytes": 55198
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-vibes/2.webp": {
+    "path": "assets/images/indoinvite/media/eaa5434835a6a31d0d3b.webp",
+    "sha256": "ed9e9d6ffd595a40f1d7d63480c197b10fec9ca19a3324a9d814f6b1447be629",
+    "bytes": 222394
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-vibes/6.webp": {
+    "path": "assets/images/indoinvite/media/ec9b22967f4550d56b27.webp",
+    "sha256": "8b3fb7796e53a1615c4e6f57042b6fe2cc36b6ad770554f330dc364548c4ab07",
+    "bytes": 41050
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-vibes/3.webp": {
+    "path": "assets/images/indoinvite/media/c14d19435e69972f10ad.webp",
+    "sha256": "d73afa22fb40d0f01bb717248bebe0785ed6e609a92058424fc9cbd00f42b7fa",
+    "bytes": 56102
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-vibes/8.webp": {
+    "path": "assets/images/indoinvite/media/f600b6da31df8b8e145a.webp",
+    "sha256": "5137cabe51b3ba3342171ba2a89779590bcb1187aaebc22baa076cec58778ef0",
+    "bytes": 66716
+  },
+  "https://indoinvite.com/nikah/template/legacy/legacy-vibes/1.webp": {
+    "path": "assets/images/indoinvite/media/ae61d8d5eb40eb88eb54.webp",
+    "sha256": "1ce032dc92b0e358e88c566dfcd7620e9439849842e39d132d31d4e2eb84421e",
+    "bytes": 28818
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1785389457.webp": {
+    "path": "assets/images/indoinvite/media/e14f5d0f5cd674522283.webp",
+    "sha256": "5846bb2e18c9c1f5f5e7dbed0cd27e1dbb4810b959ea491ed5b1918abbf6f9de",
+    "bytes": 62710
+  },
+  "https://indoinvite.com/nikah/template/navy/navy-frost/cover.webp": {
+    "path": "assets/images/indoinvite/media/c8f16966cf13ecfade1c.webp",
+    "sha256": "05ecf0a557031b06af31095968ad93c1987c0a61eb4f4b3cf226b5b42a1884cd",
+    "bytes": 168616
+  },
+  "https://indoinvite.com/nikah/template/navy/navy-frost/41.webp": {
+    "path": "assets/images/indoinvite/media/c937815cfb06ade6c7f6.webp",
+    "sha256": "d157548b607b4a8eba088608b1aba972185a44e157438d67ae035234b9e669dc",
+    "bytes": 234310
+  },
+  "https://indoinvite.com/nikah/template/navy/navy-frost/c.webp": {
+    "path": "assets/images/indoinvite/media/83708829c1ca3af4e70b.webp",
+    "sha256": "9502a7da8f53d7e61d0226d84f41f3804f290fd591ada4223fbccfb567cd854f",
+    "bytes": 87302
+  },
+  "https://indoinvite.com/nikah/template/navy/navy-frost/b.webp": {
+    "path": "assets/images/indoinvite/media/e7e1bf09218f6c657cd0.webp",
+    "sha256": "f402c95260fb8776416d02fe11edca4ec956ec835ed8a568f90673a899b02a7c",
+    "bytes": 176860
+  },
+  "https://indoinvite.com/nikah/template/navy/navy-frost/bg1.webp": {
+    "path": "assets/images/indoinvite/media/a7930bc107ecb92d2dbe.webp",
+    "sha256": "2b5a598aa732c9b919ec5d8e5c5539abfa5a63f56fde18628cc67d02cf15f739",
+    "bytes": 156034
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1785210760.webp": {
+    "path": "assets/images/indoinvite/media/07269bbb803d415e439a.webp",
+    "sha256": "8b0aed076781fec17066c6996964225cf11e168cfbef1e52938cd66144fb2971",
+    "bytes": 56194
+  },
+  "https://fonts.gstatic.com/s/elmssans/v7/q5uWsoS_Lf9xv7Su1FpSCByoURnrD9-jpp3aJi4.ttf": {
+    "path": "assets/fonts/indoinvite/aa4dcf464087201deb83.ttf",
+    "sha256": "4082a8a5f017639bb34834b23e7f776ac20de6bd624c193629839d45d35763c4",
+    "bytes": 92776
+  },
+  "https://indoinvite.com/nikah/template/devotion/simple-devotion/bg.webp": {
+    "path": "assets/images/indoinvite/media/9e65dc41c5e46c24df1b.webp",
+    "sha256": "b7457069d750ed6a21e0f4765418946e787aed6f8b1d1a496588c438f8c7fe70",
+    "bytes": 729504
+  },
+  "https://indoinvite.com/nikah/template/red/red-essence/2.png": {
+    "path": "assets/images/indoinvite/media/d5220184efa004f6e4cd.png",
+    "sha256": "8d9a880b9855a2e3e1302de934b2cf7a1304c8ae9a8fc7e1862a01e9bdf516f1",
+    "bytes": 8462
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1785849793.webp": {
+    "path": "assets/images/indoinvite/media/5ca8952ae28e7a7b3a3e.webp",
+    "sha256": "1cba7c6a9229edcdf8d443b64f59fc87c07cc8fbc500290411ce78c72702b3f0",
+    "bytes": 49250
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1784615800.webp": {
+    "path": "assets/images/indoinvite/media/e21cb9ed1b37b7ec08a2.webp",
+    "sha256": "fc9432839b113ff70de1e6c0b49f90c12261eb24c4b15aed84ee0fa3fc2ba985",
+    "bytes": 44534
+  },
+  "https://indoinvite.com/nikah/template/red/red-essence/1.png": {
+    "path": "assets/images/indoinvite/media/0dad9bb4c5af0070f938.png",
+    "sha256": "5ed76727162227acb8037d3c5a971133c2cd64f8de884733c568f7c3508b288b",
+    "bytes": 9759
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1783128085.webp": {
+    "path": "assets/images/indoinvite/media/2485eaa62966f71ca506.webp",
+    "sha256": "dbf75c05192e8f10fda276e739e5746d8856993c7fbd8a153caf5b95df30e07e",
+    "bytes": 60060
+  },
+  "https://indoinvite.com/nikah/template/pink/snow-pink/cover.webp": {
+    "path": "assets/images/indoinvite/media/cb5ac63784ae5f0e026a.webp",
+    "sha256": "6ce96d988b4a8a2c8d6d81be768151712629da16afa33cd8a7ebfa22aae2daf9",
+    "bytes": 770418
+  },
+  "https://fonts.gstatic.com/s/dancingscript/v29/If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7BMSoHTQ.ttf": {
+    "path": "assets/fonts/indoinvite/ba37c0d821e5bdb1ea94.ttf",
+    "sha256": "cbf45d12702db573b174863d83fc137f29ac270240f289aa41942b36032d5201",
+    "bytes": 76340
+  },
+  "https://indoinvite.com/nikah/template/pink/snow-pink/cov.webp": {
+    "path": "assets/images/indoinvite/media/ec2699e9116b76e5c899.webp",
+    "sha256": "2760f17da8edd17c560a9baf26e4583884cba8f83fb8ef3f7896ced0ac9e592d",
+    "bytes": 261282
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1782456665.webp": {
+    "path": "assets/images/indoinvite/media/0d333adc4aad1ed39164.webp",
+    "sha256": "8e4eddfac15b459963d782cba5588aa334cbfe30df60df1eeeffbeb2d06cd11a",
+    "bytes": 94758
+  },
+  "https://indoinvite.com/nikah/template/pink/snow-pink/3.webp": {
+    "path": "assets/images/indoinvite/media/7cee5c485d9c576cdcda.webp",
+    "sha256": "004da25109163cd233bf7b7f6df27cce4e2871b86152122372b1f3e20fd2aa7c",
+    "bytes": 421652
+  },
+  "https://indoinvite.com/nikah/template/pink/snow-pink/1.webp": {
+    "path": "assets/images/indoinvite/media/4b18dc0166a57023a41a.webp",
+    "sha256": "3b38fe086caa6d724d60b58280892ba6ddd7eba2a9979ca9cb0b7d28fa21b177",
+    "bytes": 202050
+  },
+  "https://indoinvite.com/nikah/template/pink/snow-pink/4.webp": {
+    "path": "assets/images/indoinvite/media/52c016f961bcd38ff268.webp",
+    "sha256": "5898672f0e04b89c87437a969561d4eea75a003b1599fce80b6db9240e369349",
+    "bytes": 379222
+  },
+  "https://indoinvite.com/nikah/template/pink/snow-pink/bc.webp": {
+    "path": "assets/images/indoinvite/media/1145022eeffe9ba42747.webp",
+    "sha256": "ba7cea7be32af1c63b24d3e884198b0fbf95794f1cf9105ae984c76073f10143",
+    "bytes": 280512
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1782446159.webp": {
+    "path": "assets/images/indoinvite/media/5d69f13cdfe934500263.webp",
+    "sha256": "a0fffd073003ef474da5f4bae4c928eb31e58f35a253504fbf8de4aef5af7aae",
+    "bytes": 69392
+  },
+  "https://indoinvite.com/nikah/template/pure/burgundy-pure/BG.webp": {
+    "path": "assets/images/indoinvite/media/b618b209695d2d3cdaa4.webp",
+    "sha256": "5323361f9fa574b7e316f3f3e21f324f8ef54323b09dca8b3819a07363d9fb63",
+    "bytes": 215038
+  },
+  "https://indoinvite.com/nikah/template/pure/burgundy-pure/2.webp": {
+    "path": "assets/images/indoinvite/media/0c92ba86b0b10bff8062.webp",
+    "sha256": "603625ad9bce442409cca49a2b985ac0f983a0e2ff55830b1a95de3722fdeab2",
+    "bytes": 316832
+  },
+  "https://indoinvite.com/nikah/template/pure/burgundy-pure/8.webp": {
+    "path": "assets/images/indoinvite/media/98f49c3fcf9e21637ee2.webp",
+    "sha256": "e46855705ed0e985c3b90c2cd3d176b4084d4ae63d1053bc1c026022e2390fac",
+    "bytes": 68592
+  },
+  "https://indoinvite.com/nikah/template/pure/burgundy-pure/4.webp": {
+    "path": "assets/images/indoinvite/media/c6ddd3b77337eab8498b.webp",
+    "sha256": "49d6fd2d77ca4afa9be4e4021d397d97f3ce98ad9fd3ad6c6a49dfd3fd224f8f",
+    "bytes": 216196
+  },
+  "https://indoinvite.com/nikah/template/pure/burgundy-pure/3.webp": {
+    "path": "assets/images/indoinvite/media/e8865b3da5d9da3b11bf.webp",
+    "sha256": "f2312a1051f0ec91995c560439bc1e0fd8152a2410544082820790bd57a04f51",
+    "bytes": 477712
+  },
+  "https://indoinvite.com/nikah/template/pure/burgundy-pure/7.webp": {
+    "path": "assets/images/indoinvite/media/aeb904d51c98bf4e9ecf.webp",
+    "sha256": "e203691bf19e1acaaa749518b9fa7c67981d8b666e0ff956ae9e9745922127e1",
+    "bytes": 43206
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1782088794.webp": {
+    "path": "assets/images/indoinvite/media/a6fa7728dc638e723913.webp",
+    "sha256": "0b5360533c9a9c0c774520a5c13d3b97b3447a1baf83cce6c8bbe41c335efcbe",
+    "bytes": 65176
+  },
+  "https://indoinvite.com/nikah/template/brown/bear-brown/Cover.webp": {
+    "path": "assets/images/indoinvite/media/7c71b5b61ddae026d89e.webp",
+    "sha256": "61e92a0437f0484c7b7036042979f173c5cc8c706e8fb5665ed2bef15e1ec425",
+    "bytes": 288936
+  },
+  "https://indoinvite.com/nikah/template/brown/bear-brown/1.webp": {
+    "path": "assets/images/indoinvite/media/5103dd6181a2ef7e58d0.webp",
+    "sha256": "8de0baf99ef93c7dbf611e1e98024dc313a202da1a88d09b16a54cee2e5ab9f4",
+    "bytes": 94360
+  },
+  "https://indoinvite.com/nikah/template/brown/bear-brown/2.webp": {
+    "path": "assets/images/indoinvite/media/3d7a72117c1f0ffa903d.webp",
+    "sha256": "7f5aa66936888a7db89b8b703b0df56f25ef5ee97e7c6e769ac07d8e16c194e4",
+    "bytes": 59584
+  },
+  "https://indoinvite.com/nikah/template/brown/bear-brown/8.webp": {
+    "path": "assets/images/indoinvite/media/764b32f97dd8c0079856.webp",
+    "sha256": "1a6cfae0febc81ce137a3e1505b3d62c6cc4aa7c6f31d37028570120ffa54882",
+    "bytes": 44616
+  },
+  "https://indoinvite.com/nikah/template/brown/bear-brown/77.webp": {
+    "path": "assets/images/indoinvite/media/23baef5b11d0acdeaabe.webp",
+    "sha256": "69ed2593f6d7490bb784c73cd072fd8bf8cac0166f1a5414785a14e9d32c1433",
+    "bytes": 59048
+  },
+  "https://indoinvite.com/nikah/template/brown/bear-brown/33.webp": {
+    "path": "assets/images/indoinvite/media/5f3dbeaa557ec2a5d1ea.webp",
+    "sha256": "5be20b600e7929f97a987ac41496b6055c42a49c3de6252e465b5aee0c7f343f",
+    "bytes": 52950
+  },
+  "https://indoinvite.com/nikah/template/brown/bear-brown/border.webp": {
+    "path": "assets/images/indoinvite/media/954eaed08be549347827.webp",
+    "sha256": "f9f0d13b092ff270679d35c8a9aa11a3b3c64eb7251615e94f0148b0faaeb81e",
+    "bytes": 110872
+  },
+  "https://indoinvite.com/nikah/template/brown/bear-brown/Tengah.webp": {
+    "path": "assets/images/indoinvite/media/ff431bca3db5b22ea494.webp",
+    "sha256": "79ff20fb426ef4f04e469c9463db2e6fdf9802d9ea275ee3a5cc48f60bfe2e37",
+    "bytes": 149954
+  },
+  "https://indoinvite.com/nikah/template/brown/bear-brown/Atas.webp": {
+    "path": "assets/images/indoinvite/media/9202bf641ce133d08237.webp",
+    "sha256": "d30c3e16de1f5c4c96ec8a2ea281e004553eb8412ea7ba27afe151b2816fdbfe",
+    "bytes": 67384
+  },
+  "https://indoinvite.com/nikah/template/brown/bear-brown/Bawah.webp": {
+    "path": "assets/images/indoinvite/media/0e4c4fa40fbcae2a88fa.webp",
+    "sha256": "1cc37db2d507a9bc8264b47a2cec35ded9a5bf9c351fc8964c5d34a9580812f9",
+    "bytes": 68814
+  },
+  "https://indoinvite.com/nikah/template/brown/bear-brown/6.webp": {
+    "path": "assets/images/indoinvite/media/9d6ea8dbca9d868b03b0.webp",
+    "sha256": "86a4e7fcc6e7004b463fbced7de4f5ec7a29b9bf6b2ff6f7f0dbee980e07c8fe",
+    "bytes": 44446
+  },
+  "https://indoinvite.com/nikah/template/brown/bear-brown/5.webp": {
+    "path": "assets/images/indoinvite/media/9ad0b5e7a82e8b38c093.webp",
+    "sha256": "8425ddabb75a97b93f82708fc6dbea73d26cc673444a4469341b1b7f055f8e38",
+    "bytes": 147092
+  },
+  "https://indoinvite.com/nikah/template/brown/bear-brown/4.webp": {
+    "path": "assets/images/indoinvite/media/2e3e84b53d15392f6f4d.webp",
+    "sha256": "0bd3e7ee8a77839591d093265550213de0f0794ae30db78ccf5960f80ace3825",
+    "bytes": 38010
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1781509949.webp": {
+    "path": "assets/images/indoinvite/media/60f642b9c761d2433ad0.webp",
+    "sha256": "74496485e2d0ae442ebe17be56b44703797de6c4eddc5fc498bee1bf5b28c6ac",
+    "bytes": 55818
+  },
+  "https://indoinvite.com/nikah/template/asian/infinite-gallop/cover.webp": {
+    "path": "assets/images/indoinvite/media/37f394714703d302b1a6.webp",
+    "sha256": "c0be7fab91b74e758f1307881719e95415207aab4306fb01d75ec614806fa94a",
+    "bytes": 135112
+  },
+  "https://indoinvite.com/nikah/template/asian/chinese-red/1.png": {
+    "path": "assets/images/indoinvite/media/ffa1efe74bbdf09f4a03.png",
+    "sha256": "59c3f7094195ad9e90300032ceaf41a84eb27de804289dff339bf9bc320cbc04",
+    "bytes": 132090
+  },
+  "https://indoinvite.com/nikah/template/asian/chinese-red/2.png": {
+    "path": "assets/images/indoinvite/media/038129fbfea0511d1e10.png",
+    "sha256": "59c3f7094195ad9e90300032ceaf41a84eb27de804289dff339bf9bc320cbc04",
+    "bytes": 132090
+  },
+  "https://indoinvite.com/nikah/template/asian/chinese-red/6.png": {
+    "path": "assets/images/indoinvite/media/8cf0eb17660c7c25d6c9.png",
+    "sha256": "4b666d65a4d813fc2cc5d07ae3c6f830f7c4fbb6c321d74beb774be4689708b1",
+    "bytes": 262025
+  },
+  "https://indoinvite.com/nikah/template/asian/chinese-red/7.png": {
+    "path": "assets/images/indoinvite/media/8aa1001fa0e3f77c9402.png",
+    "sha256": "a745b3f584d9c6a2f1e0c38e95d94d9a58300ffc10d4288fbac0242e21d117e4",
+    "bytes": 260527
+  },
+  "https://indoinvite.com/nikah/template/asian/chinese-red/3.png": {
+    "path": "assets/images/indoinvite/media/6cd1cb3d39e897a308d0.png",
+    "sha256": "7fa68cb1513ee4dbe4766b2d53c860c56193f4236a1872c68bec7992002239f6",
+    "bytes": 80390
+  },
+  "https://indoinvite.com/nikah/template/asian/infinite-gallop/4.webp": {
+    "path": "assets/images/indoinvite/media/39b7b82374ad8b1ca1eb.webp",
+    "sha256": "0405639918e3b905ee0a66938d3847d9c27fec905b723b3447b3a7a199b373e0",
+    "bytes": 70700
+  },
+  "https://indoinvite.com/nikah/template/asian/infinite-gallop/12.webp": {
+    "path": "assets/images/indoinvite/media/14abf384a961fed92e3f.webp",
+    "sha256": "931ff2b29b1c5a22552a3b8ec62837789881353e183739cbf1ba40a9b1ffdae6",
+    "bytes": 99650
+  },
+  "https://indoinvite.com/nikah/template/asian/infinite-gallop/13.webp": {
+    "path": "assets/images/indoinvite/media/fe973cca270d5e668250.webp",
+    "sha256": "e68baf55fb7e0fba5e83500a1440d2f0d026cc2dba2db78dbc35d5b48e413f99",
+    "bytes": 99444
+  },
+  "https://indoinvite.com/nikah/template/asian/infinite-gallop/11.webp": {
+    "path": "assets/images/indoinvite/media/aae6fc75f0bdeb425182.webp",
+    "sha256": "f9284733eced1493159361c9dc69ef13843cf4b7ccc0b884b8bbbf8ac6946be0",
+    "bytes": 93840
+  },
+  "https://indoinvite.com/nikah/template/asian/infinite-gallop/10.webp": {
+    "path": "assets/images/indoinvite/media/aba154a4442f69ef9765.webp",
+    "sha256": "50fdda22c7eab30cf46d8b04209df1828b6967140858769db4aa26a35af167bd",
+    "bytes": 94276
+  },
+  "https://indoinvite.com/nikah/template/asian/infinite-gallop/7.webp": {
+    "path": "assets/images/indoinvite/media/498091eb40ebfca8b1a3.webp",
+    "sha256": "1bff5c0aa414df69fc7d9a316b6477173a9232168a94bf689fb3cf72a11a0b55",
+    "bytes": 93248
+  },
+  "https://indoinvite.com/nikah/template/asian/infinite-gallop/8.webp": {
+    "path": "assets/images/indoinvite/media/15422dae236dfdfe9b29.webp",
+    "sha256": "c1005725ad65809c53682e3b1b84a1c249ef4a979735a3974948a582f31264f2",
+    "bytes": 93382
+  },
+  "https://indoinvite.com/nikah/template/asian/infinite-gallop/9.webp": {
+    "path": "assets/images/indoinvite/media/e439da11469c15614d2d.webp",
+    "sha256": "0452e090f0709d590df01483259c9e5c8cf4c0d3dd0153cdd21e370c053ca7fc",
+    "bytes": 98968
+  },
+  "https://indoinvite.com/nikah/template/asian/infinite-gallop/bg.webp": {
+    "path": "assets/images/indoinvite/media/c344efff56583048b5a4.webp",
+    "sha256": "54ebf64b546858034b15a3de1f1e136d0a707b74929defeb1b2ca706b7ccbaca",
+    "bytes": 254636
+  },
+  "https://indoinvite.com/nikah/template/asian/infinite-gallop/5.webp": {
+    "path": "assets/images/indoinvite/media/a6ae6ee44195b107437e.webp",
+    "sha256": "6718a1016f41bf10ddc052b4030908b0a30a513b66c27ba8ff7e76e135898e5e",
+    "bytes": 56336
+  },
+  "https://indoinvite.com/nikah/template/asian/chinese-red/16.png": {
+    "path": "assets/images/indoinvite/media/a5e91b55ac021f5802e3.png",
+    "sha256": "84160e9cdb8414795987e02632ee818c212750e75995fa94f97c730191dc91a4",
+    "bytes": 480016
+  },
+  "https://indoinvite.com/nikah/template/asian/chinese-red/bg.png": {
+    "path": "assets/images/indoinvite/media/ed6fc185482e129d0d06.png",
+    "sha256": "e381cac75a0c45492d186c771aba31da491b5911cd4b54101b5bf5f173050b74",
+    "bytes": 5993186
+  },
+  "https://indoinvite.com/nikah/template/asian/infinite-gallop/2.webp": {
+    "path": "assets/images/indoinvite/media/6667f1fc05f066964ed3.webp",
+    "sha256": "714c7fe18391a8d7e59ebbdb44d28197966671727aabd7fee49c1ac48520b015",
+    "bytes": 154148
+  },
+  "https://indoinvite.com/nikah/template/asian/chinese-red/a.png": {
+    "path": "assets/images/indoinvite/media/49f24d8bdf6b3892e770.png",
+    "sha256": "9db6512170768be90742bb4145d8a46b75e14a36631ee5640242e80c60dfbd81",
+    "bytes": 378766
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1780541512.webp": {
+    "path": "assets/images/indoinvite/media/9cd33caa9029e658f107.webp",
+    "sha256": "4ece9a7c2f490d627d3bbd38209860c7c5bfb844e20fecda7fde55cb9da3f394",
+    "bytes": 75912
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1780185532.webp": {
+    "path": "assets/images/indoinvite/media/5ab0dc67f427c94af464.webp",
+    "sha256": "b20e0b2b0a589c46e827c0398746eb19bb9425e3f0281f321a3384936a800d4a",
+    "bytes": 103264
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1780185613.webp": {
+    "path": "assets/images/indoinvite/media/74335500d3e34ce04efa.webp",
+    "sha256": "937aeee74368b2f2a805fb0510ff5e37fa7484327c120ead785a9ed813137d53",
+    "bytes": 14836
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1780185582.webp": {
+    "path": "assets/images/indoinvite/media/d1e26264d079d197ba51.webp",
+    "sha256": "bd457d253103c8f5c195c383c70e701b938ecbcc2d25308ca7fa1346edea5cd1",
+    "bytes": 226662
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1780185596.webp": {
+    "path": "assets/images/indoinvite/media/2a48ebc0c5878b19fe9b.webp",
+    "sha256": "0a64ae4f042544232cffcc755805b9792264ccf52fe38dea2ffed2f2925a2f58",
+    "bytes": 222608
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1780185551.webp": {
+    "path": "assets/images/indoinvite/media/42c7b9ce39c34e5239b8.webp",
+    "sha256": "3164f374272d80a994135a5b0750e079d6dbc44c525653f4dc374cdbda61655c",
+    "bytes": 269342
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1780185567.webp": {
+    "path": "assets/images/indoinvite/media/6156796f1672b3a390d8.webp",
+    "sha256": "50eeee844cba3484602f0d6d6ea54630671c04e79b23fb31580d7b1316d02e83",
+    "bytes": 253946
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1780186167.webp": {
+    "path": "assets/images/indoinvite/media/509f77ebdd74d7ab485d.webp",
+    "sha256": "a08ae5066b191cc0223654f71bcc000946a68624b9c6fbfb415ff135451b32b4",
+    "bytes": 40648
+  },
+  "https://indoinvite.com/nikah/template/sun/sun-moon/bc.webp": {
+    "path": "assets/images/indoinvite/media/5b409301fa27c91c2f34.webp",
+    "sha256": "bf8a5c7b635eb4d625bf6abc2adf71a82c12af992cee38dc3d3b9d296b8646d4",
+    "bytes": 156132
+  },
+  "https://indoinvite.com/nikah/template/eternal/eternal-islamic/Basmala.ttf": {
+    "path": "assets/fonts/indoinvite/159ebaecc39c9a93a5d3.ttf",
+    "sha256": "1bb08f0df5bfff700ba7e2e8f5fd6d250318bdcc897998a93b75fefa392fb1c7",
+    "bytes": 49648
+  },
+  "https://indoinvite.com/nikah/template/sun/sun-moon/9.webp": {
+    "path": "assets/images/indoinvite/media/8090eec87badaa39ceec.webp",
+    "sha256": "f82484717975830c53230c0cd0757681db9853987f8e519491d30d791043bb3d",
+    "bytes": 310204
+  },
+  "https://indoinvite.com/nikah/template/sun/sun-moon/2.webp": {
+    "path": "assets/images/indoinvite/media/e982070e095674627796.webp",
+    "sha256": "2022c383ed564385d6d5fa82bd4819045bde5165551f266816fc36aeb2f689e4",
+    "bytes": 133152
+  },
+  "https://indoinvite.com/nikah/template/sun/sun-moon/bc1.webp": {
+    "path": "assets/images/indoinvite/media/8a47abb803b4c8092c40.webp",
+    "sha256": "acf50a0a386aab01c10d7ed7de3eb9806870ae9c3ff3d1600cf8a73e17032a64",
+    "bytes": 201372
+  },
+  "https://indoinvite.com/nikah/template/sun/sun-moon/5.webp": {
+    "path": "assets/images/indoinvite/media/fd8482eb3d7817f29597.webp",
+    "sha256": "ed904d16593aacdf5875df745581b5ad7abe5472925c8fc62d0e58753f3da546",
+    "bytes": 112596
+  },
+  "https://indoinvite.com/nikah/template/sun/sun-moon/7.webp": {
+    "path": "assets/images/indoinvite/media/f60fd2072f2fb5ae8e27.webp",
+    "sha256": "95429bb841387110b2daec8c578757dd7a8ba28a26a0509ca8c16a524da409fb",
+    "bytes": 123224
+  },
+  "https://indoinvite.com/nikah/template/sun/sun-moon/1.webp": {
+    "path": "assets/images/indoinvite/media/ad95c26e50f275e54ca5.webp",
+    "sha256": "414ca68c65a5775f7d34979dbc474cfe8a48763cdc4636c35596dd5a2b6eec02",
+    "bytes": 224078
+  },
+  "https://indoinvite.com/nikah/template/sun/sun-moon/3.webp": {
+    "path": "assets/images/indoinvite/media/162d17279aec6849ec81.webp",
+    "sha256": "9da4032df0c6328fb732391e1161ba6d7263db09a3384330068eb4af2c0cccd8",
+    "bytes": 114108
+  },
+  "https://indoinvite.com/nikah/template/sun/sun-moon/10.webp": {
+    "path": "assets/images/indoinvite/media/47958f77e93605d96d16.webp",
+    "sha256": "e115ec062621208b96d76f41b207625c54342d706afe2974d0309b208509f08a",
+    "bytes": 15812
+  },
+  "https://indoinvite.com/nikah/template/sun/sun-moon/11.webp": {
+    "path": "assets/images/indoinvite/media/e83740a2986c363b63bd.webp",
+    "sha256": "e6477d5e99cc638e77f1b3142a30acfa39befcdf90e7e936280b65d405c52914",
+    "bytes": 17580
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1780102737.webp": {
+    "path": "assets/images/indoinvite/media/ac17e754839897e8ee9e.webp",
+    "sha256": "f818577414e61d7a420dbb882fb11545657cdd02798fa65158fd7d8ca3865414",
+    "bytes": 66668
+  },
+  "https://indoinvite.com/nikah/template/royal/royal-mega/cover.webp": {
+    "path": "assets/images/indoinvite/media/3bc30819e04655db6064.webp",
+    "sha256": "bf2efec7533226c44ff4f52e642a588143c349b1b9bee42ecd9c88d3448fb1db",
+    "bytes": 253264
+  },
+  "https://indoinvite.com/nikah/template/royal/royal-mega/bg.webp": {
+    "path": "assets/images/indoinvite/media/465ef77f5e0a77901239.webp",
+    "sha256": "797bad734d2fb0525588a44b450299a66d1c7e1e9f6aebd89bb20a40c5f9dfaa",
+    "bytes": 218356
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1778803899.webp": {
+    "path": "assets/images/indoinvite/media/f6477930f57dedd14965.webp",
+    "sha256": "57658f583e0ffcffbe6348f52798b92ac7bcf271804f6489d12951993a42d2f4",
+    "bytes": 53754
+  },
+  "https://fonts.gstatic.com/s/englebert/v24/xn7iYH8w2XGrC8AR4HSxTw.ttf": {
+    "path": "assets/fonts/indoinvite/b2836ad28d94702326b8.ttf",
+    "sha256": "0478e4cff49b6515294470a4a84a3aeed8cb44628897f748b3c92132ac924697",
+    "bytes": 50780
+  },
+  "https://indoinvite.com/nikah/template/retro/retro-romance/A.png": {
+    "path": "assets/images/indoinvite/media/747ddea5cf536be5847b.png",
+    "sha256": "2982fcb6a7d539c74a1caafb249ca8c2874e65c0530f1eb274b19d814be90315",
+    "bytes": 178570
+  },
+  "https://indoinvite.com/nikah/template/retro/retro-romance/frame.png": {
+    "path": "assets/images/indoinvite/media/99504f5cbf0a3b7ddb16.png",
+    "sha256": "a64c7827e0a9b33a6620ebe7627228b1ec39d02b140b33686996a96bc1d9518f",
+    "bytes": 51173
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1778459423.webp": {
+    "path": "assets/images/indoinvite/media/8bfa8fb6dca567788a34.webp",
+    "sha256": "aecf6ee1c36ec031db3524d79c4053b368b7b4c29b39e4febd97d14e4884e0f3",
+    "bytes": 34940
+  },
+  "https://indoinvite.com/nikah/template/pink/pink-envelope/cover.webp": {
+    "path": "assets/images/indoinvite/media/38b79e21920f7ff42116.webp",
+    "sha256": "fa63f4b4564cd82a06b9ffbf3f8a570f053d05d8441f90c340a3b72bcbf36916",
+    "bytes": 427370
+  },
+  "https://indoinvite.com/nikah/template/pink/pink-envelope/4.png": {
+    "path": "assets/images/indoinvite/media/ca308795a24b3aed926d.png",
+    "sha256": "75a89561dcabd71a9f6e992a508791b41c42afaade87c9e9a7b216a4c7889b1d",
+    "bytes": 1541608
+  },
+  "https://indoinvite.com/nikah/template/pink/pink-envelope/3.png": {
+    "path": "assets/images/indoinvite/media/03e6e8fe23e0e776dc40.png",
+    "sha256": "1c8bb11a2ea521dba91623ba2fe93f6af750b1829a7d8fca5e55212709f2d015",
+    "bytes": 23464
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1778207092.webp": {
+    "path": "assets/images/indoinvite/media/b77e31df833df9bfce2d.webp",
+    "sha256": "62b6479a034f46b925213eecd2326e69b0e5c52b5b94cb5f5acdc05b044c7db7",
+    "bytes": 48662
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/cover.png": {
+    "path": "assets/images/indoinvite/media/89b5a20f1dcf2508ecdd.png",
+    "sha256": "7da36264c76aced83afb65ba44aac36b44e9282cf3a81aa27e301e91e76eef22",
+    "bytes": 1525032
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/bg.webp": {
+    "path": "assets/images/indoinvite/media/977dcf48d88635d59394.webp",
+    "sha256": "325fa2482ad96bcaf50473d0f688745ce83d12fd27ed7b26adf851cc964d02be",
+    "bytes": 246288
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/10.webp": {
+    "path": "assets/images/indoinvite/media/d3116b8b18d5306f683d.webp",
+    "sha256": "f40f3882dc30f7c7cd4e7796002673542532a7132723c0f14df51518414ffb22",
+    "bytes": 75538
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/8.webp": {
+    "path": "assets/images/indoinvite/media/49992d36ec910d4a9e7e.webp",
+    "sha256": "194ca84c7ac4c314efd8ef3578c39a190098cbd5079789db12988bbb4f0edded",
+    "bytes": 62530
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/4.webp": {
+    "path": "assets/images/indoinvite/media/2b3794922bcdaed81994.webp",
+    "sha256": "dbd3958639fcebeffb20083301b7b7df6355cd482639b90f2ce07a424665cd86",
+    "bytes": 149572
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/5A.webp": {
+    "path": "assets/images/indoinvite/media/7922490bffbc209423d8.webp",
+    "sha256": "236f4714d762d922cc4c61c77e01336c81692c7b55f6d59ca4cb8f154a7fc67c",
+    "bytes": 84250
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/1.webp": {
+    "path": "assets/images/indoinvite/media/05c57448e31ef9a25b84.webp",
+    "sha256": "29eea4a0cfae99761ddf51fe51aa2c3d2542193da233a4371ec38f1da82729ec",
+    "bytes": 42104
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/2.webp": {
+    "path": "assets/images/indoinvite/media/1d35fcb688e5ae1b3390.webp",
+    "sha256": "5eca6c29062d242a5591bedb5231d2967ee3248f55526b64e6e788dc5022343b",
+    "bytes": 25532
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/3.webp": {
+    "path": "assets/images/indoinvite/media/91a84bc33f84bd68c53b.webp",
+    "sha256": "5eca6c29062d242a5591bedb5231d2967ee3248f55526b64e6e788dc5022343b",
+    "bytes": 25532
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/9.webp": {
+    "path": "assets/images/indoinvite/media/6e24855b97eadf17451d.webp",
+    "sha256": "4e3897a545c04360669656e8cfcb807a8992a0f15a2d2973670cc23e8fd33be4",
+    "bytes": 38568
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/7.webp": {
+    "path": "assets/images/indoinvite/media/88c6385ed4453bf3d938.webp",
+    "sha256": "aaa5c13cef498cda32f05af6c60a8e73cb595bee3ae559f6763397859191f6c3",
+    "bytes": 59822
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/6.webp": {
+    "path": "assets/images/indoinvite/media/4aac95c6d1a7c1c0c7a9.webp",
+    "sha256": "77efc455d715b998949f220c9aa181b084f661fff560097de1d0f5663566ee91",
+    "bytes": 64064
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/bc.webp": {
+    "path": "assets/images/indoinvite/media/40b5950d1c0d86dfc866.webp",
+    "sha256": "57e837ad1c3cb0e67639c0daed5a52a4bf11934062abce955d08c33b6d3c1408",
+    "bytes": 87850
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/bga.webp": {
+    "path": "assets/images/indoinvite/media/2138cbb20ad55ac0e13d.webp",
+    "sha256": "4652d16567bad8fe6892ecc64efc05f36634f275b19dfe7ab9f7ca9f9de3bd04",
+    "bytes": 53456
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/11.webp": {
+    "path": "assets/images/indoinvite/media/a70c5cec6b08106ab182.webp",
+    "sha256": "42a8578ee1d45c21567eb09061f52033c939b629df5815ef376a8588e626aea9",
+    "bytes": 194460
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/bgb.webp": {
+    "path": "assets/images/indoinvite/media/1f30677621709ee847dc.webp",
+    "sha256": "22f380c821580c4615434cab8c9be134ec4a867f302082b42391edc402f2b24a",
+    "bytes": 55022
+  },
+  "https://indoinvite.com/nikah/template/adat/maso-rustic/BG.webp": {
+    "path": "assets/images/indoinvite/media/3590b619109a0c5ece65.webp",
+    "sha256": "8b1d8dbba3f887b083ea89fab483b6156094f2e4159fbadcd2bebbfc48d28c38",
+    "bytes": 164526
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/13.webp": {
+    "path": "assets/images/indoinvite/media/26f39b544795f058b8d0.webp",
+    "sha256": "d8b656f0cf7980cfc5fffa6b9da1daef7341f93387bdbabeb6fe763596ac6298",
+    "bytes": 458696
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/14.webp": {
+    "path": "assets/images/indoinvite/media/58b9a6b736d61336dfe8.webp",
+    "sha256": "2196339864dd41f832e1eedaf0641389824a558edb5350e2b993b9bffdc0bd32",
+    "bytes": 380508
+  },
+  "https://indoinvite.com/nikah/template/adat/padang-red/12.webp": {
+    "path": "assets/images/indoinvite/media/83db9c8ef38f79cd713a.webp",
+    "sha256": "c0f9f392840fcdf73dc06cf84b61bb17ba942c6e6afd091f8007d0f04138288a",
+    "bytes": 259518
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1777990241.webp": {
+    "path": "assets/images/indoinvite/media/9a0e7271e287856d84e4.webp",
+    "sha256": "f62a5983871aa577fe5f4a7d5a8b0f0c592839ee17867aaf1329587ffdace15c",
+    "bytes": 78986
+  },
+  "https://indoinvite.com/nikah/template/java/java-emerald/3.webp": {
+    "path": "assets/images/indoinvite/media/4495a2d50e3bc81ebf74.webp",
+    "sha256": "66e9ec4ac654e4ae5c1dfb5a9a8a4f6c2e788e8ebacd9f4dee4114f0ac0e9c62",
+    "bytes": 69896
+  },
+  "https://indoinvite.com/nikah/template/java/java-emerald/1.webp": {
+    "path": "assets/images/indoinvite/media/a436bb02202a05941a26.webp",
+    "sha256": "46af0c7cc70faec8f3f7ca3a022b628f104c2df73b2f8e87019626a93131b6e2",
+    "bytes": 134052
+  },
+  "https://indoinvite.com/nikah/template/java/java-emerald/2.webp": {
+    "path": "assets/images/indoinvite/media/cb598d5464624398a610.webp",
+    "sha256": "a9b68d76e5fbfa15f76c9d59e5ffe1767e42fed6c610fded266e15a7d273c4d4",
+    "bytes": 138454
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1777355226.webp": {
+    "path": "assets/images/indoinvite/media/d93a9750c54da96fffec.webp",
+    "sha256": "7dd0d06539ea33e6895f34509e12a54267f6a8e47a85e7abfac96b7683adb8c0",
+    "bytes": 38400
+  },
+  "https://indoinvite.com/nikah/template/java/java-atelier/11.webp": {
+    "path": "assets/images/indoinvite/media/7078dcde2c722046ad79.webp",
+    "sha256": "2942809dc219508117767ab15038989f9ac6f7ac88e5f15dae38893afe9c713c",
+    "bytes": 46060
+  },
+  "https://indoinvite.com/nikah/template/java/java-atelier/10.webp": {
+    "path": "assets/images/indoinvite/media/7ebbcc116e9185c7809d.webp",
+    "sha256": "d41e40ffa870da8bacd145baf3db95a7231d3b852d12b142e0a1cb6aca3669e2",
+    "bytes": 92686
+  },
+  "https://indoinvite.com/nikah/template/java/java-atelier/9.webp": {
+    "path": "assets/images/indoinvite/media/f9835f732c880c7446c3.webp",
+    "sha256": "378e828ba87fa8567f9b600e57c141d8cd5a03639ba2c4e1807f50b94ba8df19",
+    "bytes": 274394
+  },
+  "https://indoinvite.com/nikah/template/java/java-atelier/BC.webp": {
+    "path": "assets/images/indoinvite/media/e981fd47ba477c4f3d49.webp",
+    "sha256": "cbfe92780a0c70f5ea1cb4d87bfb0e191041c8f5f10525584ba85f6fe8892700",
+    "bytes": 723804
+  },
+  "http://127.0.0.1:8000/nikah/template/java/java-atelier/BC.webp": {
+    "path": "assets/images/indoinvite/media/e981fd47ba477c4f3d49.webp",
+    "sha256": "cbfe92780a0c70f5ea1cb4d87bfb0e191041c8f5f10525584ba85f6fe8892700",
+    "bytes": 723804,
+    "downloaded_from": "https://indoinvite.com/nikah/template/java/java-atelier/BC.webp",
+    "reason": "The public source CSS incorrectly references its development loopback origin. The same path on the verified source HTTPS origin returns this artwork; the loopback URL was never requested."
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1777242347.webp": {
+    "path": "assets/images/indoinvite/media/e0a2d1dd450cd5308e60.webp",
+    "sha256": "13d400b865a9c9475808bea43848cebf7569dda1fbe1982b8a16d61ebe9328b8",
+    "bytes": 36162
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1775281539.webp": {
+    "path": "assets/images/indoinvite/media/7dbbf74f47bd435a1c0a.webp",
+    "sha256": "125646d008826cb8982aa16332a26aa32c272bf02b347752449e201fb0cfdb49",
+    "bytes": 98036
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1775280828.webp": {
+    "path": "assets/images/indoinvite/media/435948059af34ca7ddc7.webp",
+    "sha256": "918eb76fff90519eb4a70d32d26f749719e47cdf1cf214ab0b6ca3dfe4060a2d",
+    "bytes": 35428
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1775280750.webp": {
+    "path": "assets/images/indoinvite/media/beaf583cee1a8bfb8ae9.webp",
+    "sha256": "c470e6ee4e76c6ac138971183676270e3f545a9d717f63213abea6af3994a9b2",
+    "bytes": 196550
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1775280761.webp": {
+    "path": "assets/images/indoinvite/media/04a113e65398a89e321a.webp",
+    "sha256": "cb8efd63c580a39ded6e5b995d5a479203c4abfaede62659e9ab96a38c82eead",
+    "bytes": 196000
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1775280811.webp": {
+    "path": "assets/images/indoinvite/media/10e8dc4bbfb537fb68a0.webp",
+    "sha256": "c8b5751d731eade16a17080f3774e22ff36c9f135e1b5f0f97d81da8c140be8e",
+    "bytes": 157650
+  },
+  "https://cdn.indoinvite.com/indoinvite-staging/indoinvite-staging/nikah/upload/media/1775280792.webp": {
+    "path": "assets/images/indoinvite/media/1145991a619dbbe4fe54.webp",
+    "sha256": "51b2c4c33ab4136ac7abeb7296716287bddd9f38b01cadb2a3e84647b92e49ca",
+    "bytes": 154450
+  },
+  "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1775281903.webp": {
+    "path": "assets/images/indoinvite/media/10e8a42b05c5e0303bf3.webp",
+    "sha256": "e8adc69e1b47ab9a6ea440afb44b96c80330a5082d2c207f80a23a697e6ed946",
+    "bytes": 47264
+  }
+}

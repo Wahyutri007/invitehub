@@ -1,0 +1,56 @@
+.main-page { background-color: rgb(75, 83, 32); }
+.lh-hias { background-repeat: no-repeat; }
+.lh-hias:not(.is-editor), .lh-tepi:not(.is-editor) { pointer-events: none; }
+.lh-tepi img { object-fit: fill !important; }
+.lh-kabut { background: linear-gradient(rgba(20, 22, 10, 0.72) 0%, rgba(20, 22, 10, 0.25) 34%, rgba(20, 22, 10, 0) 55%, rgba(20, 22, 10, 0.15) 100%); }
+.lh-foto-sampul img { animation: 16s ease-in-out 0s infinite alternate none running lh-napas; transform-origin: 50% 60%; }
+@keyframes lh-napas { 
+  0% { transform: scale(1.02); }
+  100% { transform: scale(1.08); }
+}
+.lh-nama-sampul p, .lh-nama-sampul .text-block { text-shadow: rgba(0, 0, 0, 0.45) 0px 2px 14px; }
+.lh-dan { font-size: 0.62em; letter-spacing: 0px; margin-right: 0.2em; text-transform: none; }
+.lh-sep { display: inline-block; margin: 0px 0.7em; opacity: 0.7; font-weight: 300; }
+.lh-tanggal p, .lh-tanggal .text-block { text-shadow: rgba(0, 0, 0, 0.45) 0px 2px 10px; }
+.lh-tamu .gn-name { display: block; line-height: 1.18; letter-spacing: 0.04em; font-weight: 500 !important; }
+.obtn-widget { font-family: Montserrat, sans-serif !important; font-weight: 500 !important; font-size: 11.5px !important; letter-spacing: 0.2em !important; text-transform: uppercase !important; padding: 12px 28px !important; border-radius: 999px !important; background: transparent !important; color: rgb(241, 237, 224) !important; border: 1px solid rgba(241, 237, 224, 0.75) !important; box-shadow: none !important; }
+.obtn-widget:active { transform: scale(0.98); }
+.lh-tombol-buka .obtn-widget { backdrop-filter: blur(2px); }
+.lh-garis-tegak { background: linear-gradient(rgba(241, 237, 224, 0), rgba(241, 237, 224, 0.6), rgba(241, 237, 224, 0)); min-height: 50px; width: 1px !important; }
+.lh-garis-datar { min-height: 1px; background: rgba(46, 51, 32, 0.18); height: 1px !important; }
+.lh-jeda { opacity: 0; height: 1px; }
+.lh-kalender { align-self: stretch !important; }
+.lh-kalender .db-cal { color: rgb(241, 237, 224); }
+.lh-kalender .db-cal__title { font-size: 16px; letter-spacing: 0.14em; text-transform: uppercase; text-align: left; border-bottom: 1px solid rgba(241, 237, 224, 0.3); padding-bottom: 8px; margin-bottom: 10px; font-family: "Cormorant Garamond", serif !important; }
+.lh-kalender * { font-family: Montserrat, sans-serif; }
+.lh-garis-atas { padding-top: 50px; }
+.lh-garis-atas::before { content: ""; position: absolute; left: 50%; top: 0px; width: 1px; height: 34px; background: rgba(241, 237, 224, 0.55); }
+.lh-tombol .btn-widget { height: 38px; align-items: center; justify-content: center; width: 100%; white-space: nowrap; box-sizing: border-box; font-family: Montserrat, sans-serif !important; font-weight: 500 !important; font-size: 11px !important; letter-spacing: 0.2em !important; text-transform: uppercase !important; padding: 0px 22px !important; border-radius: 999px !important; display: inline-flex !important; }
+.lh-tombol-terang .btn-widget { background: transparent !important; color: rgb(241, 237, 224) !important; border: 1px solid rgba(241, 237, 224, 0.6) !important; }
+.lh-tombol-kaca .btn-widget { backdrop-filter: blur(4px); background: rgba(255, 255, 255, 0.82) !important; color: rgb(46, 51, 32) !important; border: 1px solid rgba(46, 51, 32, 0.55) !important; }
+.lh-tombol .btn-widget:active { transform: scale(0.98); }
+.lh-foto-bw img { filter: grayscale(1) contrast(1.04); }
+.lh-foto-cincin img { animation: 14s ease-in-out 0s infinite alternate none running lh-napas; }
+.lh-borang *, .lh-ucapan *, .lh-hadiah * { font-family: Montserrat, sans-serif !important; }
+.lh-borang, .lh-ucapan, .lh-hadiah, .lh-no { align-self: stretch !important; font-size: 13px; }
+.lh-hadiah .gw__btn { color: rgb(75, 83, 32) !important; }
+.lh-borang input, .lh-borang select, .lh-borang textarea, .lh-hadiah input, .lh-hadiah select, .lh-hadiah textarea { background: transparent !important; border-width: 0px 0px 1px !important; border-style: none none solid !important; border-color: currentcolor currentcolor rgba(241, 237, 224, 0.5) !important; border-image: none !important; border-radius: 0px !important; color: rgb(241, 237, 224) !important; font-size: 13px !important; }
+.lh-borang input::placeholder, .lh-borang textarea::placeholder, .lh-hadiah input::placeholder, .lh-hadiah textarea::placeholder { color: rgba(241, 237, 224, 0.6) !important; }
+.lh-borang label, .lh-borang p, .lh-hadiah p, .lh-hadiah label { color: rgb(241, 237, 224) !important; }
+.lh-ucapan input, .lh-ucapan textarea { background: rgb(244, 243, 236) !important; border: 1px solid rgba(46, 51, 32, 0.15) !important; border-radius: 12px !important; color: rgb(46, 51, 32) !important; font-size: 13px !important; }
+.lh-borang button, .lh-ucapan button, .lh-hadiah button { font-weight: 500 !important; font-size: 11.5px !important; letter-spacing: 0.18em !important; text-transform: uppercase !important; border-radius: 999px !important; }
+.lh-borang .custom-control-label::before { border-color: rgba(241, 237, 224, 0.7) !important; background-color: transparent !important; box-shadow: none !important; }
+.lh-borang .custom-control-input:checked ~ .custom-control-label::before { background-color: rgb(241, 237, 224) !important; border-color: rgb(241, 237, 224) !important; }
+.lh-ucapan b { font-weight: 600; font-size: 16px; letter-spacing: 0.06em; color: rgb(46, 51, 32); font-family: "Cormorant Garamond", serif !important; }
+.lh-ucapan .message-wish { border-radius: 14px !important; box-shadow: none !important; }
+.km { --km-paper: rgb(248, 247, 240) !important; --km-ink: rgb(46, 51, 32) !important; --km-accent: rgb(75, 83, 32) !important; --km-on-accent: rgb(241, 237, 224) !important; --km-line: rgba(75, 83, 32, 0.26) !important; --km-tint: rgb(236, 236, 224) !important; --km-mute: rgb(107, 112, 92) !important; }
+.km .font-title, .km .km-judul { font-family: "Cormorant Garamond" !important; }
+.km .font-content, .km p, .km label, .km input, .km textarea, .km select, .km button { font-family: Montserrat, sans-serif; }
+@media (prefers-reduced-motion: reduce) {
+  .animate__animated { animation: auto ease 0s 1 normal none running none !important; }
+  .lh-foto-sampul img, .lh-foto-cincin img { animation: auto ease 0s 1 normal none running none !important; }
+}
+.lh-foto-profil img { outline: rgba(241, 237, 224, 0.55) solid 1px; outline-offset: 7px; }
+.lh-galeri { align-self: stretch !important; width: auto !important; }
+.lh-galeri .gb-grid { grid-template-columns: 1fr 1fr !important; gap: 8px !important; }
+.lh-galeri .gb-gimg { width: 100%; height: auto; object-fit: cover; aspect-ratio: 3 / 4 !important; border-radius: 0px !important; }

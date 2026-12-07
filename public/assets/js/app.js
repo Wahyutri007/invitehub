@@ -17,15 +17,65 @@ document.addEventListener('DOMContentLoaded', () => {
   const music = document.getElementById('inviteMusic');
   const toggle = document.querySelector('[data-music-toggle]');
   const openBtn = document.querySelector('[data-open-invite]');
+  const musicStatus = document.querySelector('[data-music-status]');
+  const updateMusicControl = () => {
+    if (!toggle || !music) return;
+    toggle.textContent = music.paused ? '♪' : '❚❚';
+    toggle.setAttribute('aria-pressed', String(!music.paused));
+    toggle.setAttribute('aria-label', music.paused ? 'Putar musik' : 'Jeda musik');
+  };
   const playMusic = () => {
     if (!music) return;
-    music.play().then(() => { if (toggle) toggle.textContent = '❚❚'; }).catch(() => {});
+    music.play().then(() => {
+      if (musicStatus) musicStatus.textContent = '';
+    }).catch(() => {
+      if (musicStatus) musicStatus.textContent = 'Musik belum dapat diputar. Ketuk tombol musik untuk mencoba lagi.';
+      updateMusicControl();
+    });
   };
   if (openBtn) openBtn.addEventListener('click', playMusic);
   if (toggle && music) {
     toggle.addEventListener('click', () => {
       if (music.paused) playMusic();
-      else { music.pause(); toggle.textContent = '♪'; }
+      else music.pause();
+    });
+    music.addEventListener('play', updateMusicControl);
+    music.addEventListener('pause', updateMusicControl);
+    music.addEventListener('error', () => {
+      if (musicStatus) musicStatus.textContent = 'Musik belum tersedia. Silakan ulang preview.';
+      updateMusicControl();
+    });
+    updateMusicControl();
+  }
+
+  const preview = document.querySelector('[data-interactive-preview]');
+  if (preview) {
+    const cover = preview.querySelector('.block-type-cover');
+    const contents = [...preview.querySelectorAll(':scope > .wedding-block:not(.block-type-cover)')];
+    const finishOpening = () => {
+      preview.classList.replace('is-preview-closed', 'is-preview-open');
+      if (cover) cover.hidden = true;
+      contents.forEach(section => { section.inert = false; });
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      if (contents[0]) {
+        contents[0].tabIndex = -1;
+        contents[0].focus({ preventScroll: true });
+      }
+    };
+    contents.forEach(section => { section.inert = Boolean(cover && openBtn); });
+    if (!cover || !openBtn) finishOpening();
+    else openBtn.addEventListener('click', () => {
+      if (openBtn.disabled) return;
+      openBtn.disabled = true;
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduced || !cover.animate) { finishOpening(); return; }
+      cover.animate([{ opacity: 1, transform: 'translateY(0)' }, { opacity: 0, transform: 'translateY(-12%)' }],
+        { duration: 650, easing: 'cubic-bezier(.4,0,.2,1)', fill: 'forwards' }).finished.then(finishOpening, finishOpening);
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && window.parent !== window) {
+        window.parent.postMessage({ type: 'adana:preview-close' }, window.location.origin);
+      }
     });
   }
 });
@@ -703,14 +753,23 @@ document.addEventListener('DOMContentLoaded', () => {
       const image = node.querySelector('.invite-decoration-asset');
       image.src = item.src;
       image.className = `invite-decoration-asset decoration-animation-${item.animation}`;
+      if (builder && !node.querySelector('[data-v67-decoration-toolbar]')) {
+        const toolbar = document.createElement('span');
+        toolbar.className = 'v67-decoration-toolbar';
+        toolbar.dataset.v67DecorationToolbar = '1';
+        toolbar.innerHTML = '<button type="button" data-v67-decoration-action="duplicate">Duplikat</button><button type="button" class="is-danger" data-v67-decoration-action="delete">Hapus</button>';
+        node.appendChild(toolbar);
+      }
       if (builder && !node.querySelector('[data-v54-decoration-resize]')) {
-        const resize = document.createElement('button');
-        resize.type = 'button';
-        resize.className = 'v54-decoration-resize';
-        resize.dataset.v54DecorationResize = '1';
-        resize.title = 'Ubah ukuran ornamen';
-        resize.setAttribute('aria-label', 'Ubah ukuran ornamen');
-        node.appendChild(resize);
+        ['nw', 'ne', 'se', 'sw'].forEach((direction) => {
+          const resize = document.createElement('button');
+          resize.type = 'button';
+          resize.className = 'v54-decoration-resize';
+          resize.dataset.v54DecorationResize = direction;
+          resize.title = 'Tarik sudut untuk mengubah ukuran ornamen';
+          resize.setAttribute('aria-label', 'Ubah ukuran ornamen');
+          node.appendChild(resize);
+        });
       }
     });
     existing.forEach((node) => node.remove());
@@ -821,7 +880,8 @@ document.addEventListener('DOMContentLoaded', () => {
       target.style.opacity = String(item.opacity);
       target.style.zIndex = String(item.zIndex);
       target.style.fontFamily = item.fontFamily === 'inherit' ? '' : fonts[item.fontFamily];
-      target.style.fontSize = item.fontSize > 0 ? `${item.fontSize}px` : '';
+      if (item.fontSize > 0) target.style.setProperty('font-size', `${item.fontSize}px`, 'important');
+      else target.style.removeProperty('font-size');
       target.style.textAlign = item.alignment === 'inherit' ? '' : item.alignment;
     });
     return layouts;
@@ -863,6 +923,13 @@ document.addEventListener('DOMContentLoaded', () => {
     node.style.color = color(style.textColor);
     if (color(style.accentColor)) node.style.setProperty('--block-accent', color(style.accentColor));
     else node.style.removeProperty('--block-accent');
+    if (color(style.headingColor)) node.style.setProperty('--block-heading-color', color(style.headingColor));
+    else node.style.removeProperty('--block-heading-color');
+    if (Number(style.canvasWidth) > 0) {
+      node.style.maxWidth = `${Math.max(320, Math.min(960, Number(style.canvasWidth)))}px`;
+      node.style.width = '100%';
+      node.style.marginInline = 'auto';
+    }
     const blockAlignment = ['left', 'center', 'right'].includes(style.alignment) ? style.alignment : 'center';
     const resolveAlignment = (value) => ['left', 'center', 'right'].includes(value) ? value : blockAlignment;
     node.style.textAlign = blockAlignment;
@@ -914,6 +981,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const photoX = Math.max(0, Math.min(100, Number(style.backgroundPositionX) || 50));
     const photoY = Math.max(0, Math.min(100, Number(style.backgroundPositionY) || 50));
     const photoScale = Math.max(100, Math.min(180, Number(style.backgroundScale) || 100));
+    node.dataset.builderBackgroundX = String(photoX);
+    node.dataset.builderBackgroundY = String(photoY);
+    node.dataset.builderBackgroundScale = String(photoScale);
     node.classList.remove(...coverModes.map((mode) => `cover-media-${mode}`));
     if (type === 'cover') node.classList.add(`cover-media-${coverMode}`);
     node.style.setProperty('--cover-photo-x', `${photoX}%`);
@@ -932,7 +1002,7 @@ document.addEventListener('DOMContentLoaded', () => {
         node.style.backgroundImage = '';
       }
     } else {
-      node.style.backgroundImage = '';
+      node.style.backgroundImage = style.backgroundFallback === 'none' ? 'none' : '';
       const photoLayer = node.querySelector('.invite-cover-photo>i');
       if (photoLayer) photoLayer.style.backgroundImage = '';
     }
@@ -965,9 +1035,9 @@ document.addEventListener('DOMContentLoaded', () => {
       handle.className = 'v491-canvas-drag-handle';
       handle.dataset.v491CanvasHandle = '1';
       handle.draggable = true;
-      handle.setAttribute('aria-label', 'Geser posisi block');
-      handle.title = 'Tarik untuk memindahkan block';
-      handle.textContent = '⋮⋮';
+      handle.setAttribute('aria-label', 'Geser urutan section');
+      handle.title = 'Tarik untuk mengubah urutan section';
+      handle.textContent = 'Move';
       if (node.dataset.blockType === 'cover' || node.classList.contains('invite-cover')) {
         handle.disabled = true;
         handle.draggable = false;
@@ -975,6 +1045,85 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       node.prepend(handle);
     });
+  };
+
+  const ensureCanvasContextTools = () => {
+    root.querySelectorAll('[data-block-uid]').forEach((node) => {
+      if (!node.querySelector(':scope > [data-v67-block-toolbar]')) {
+        const toolbar = document.createElement('span');
+        toolbar.className = 'v67-block-toolbar';
+        toolbar.dataset.v67BlockToolbar = '1';
+        const backgroundMove = document.createElement('button');
+        backgroundMove.type = 'button';
+        backgroundMove.dataset.v67BackgroundPan = '1';
+        backgroundMove.textContent = 'Geser foto';
+        backgroundMove.title = 'Tarik ke semua arah untuk menggeser foto latar';
+        const clearBackground = document.createElement('button');
+        clearBackground.type = 'button';
+        clearBackground.dataset.v67BlockAction = 'clear-background';
+        clearBackground.textContent = 'Lepas foto';
+        const duplicate = document.createElement('button');
+        duplicate.type = 'button';
+        duplicate.dataset.v67BlockAction = 'duplicate';
+        duplicate.textContent = 'Duplikat';
+        const remove = document.createElement('button');
+        remove.type = 'button';
+        remove.className = 'is-danger';
+        remove.dataset.v67BlockAction = 'delete';
+        remove.textContent = 'Hapus';
+        const locked = node.dataset.blockType === 'cover' || node.classList.contains('invite-cover');
+        duplicate.disabled = locked;
+        remove.disabled = locked;
+        toolbar.append(backgroundMove, clearBackground, duplicate, remove);
+        node.appendChild(toolbar);
+      }
+      if (!node.querySelector(':scope > [data-v67-background-resize]')) {
+        const backgroundResize = document.createElement('button');
+        backgroundResize.type = 'button';
+        backgroundResize.className = 'v67-background-resize';
+        backgroundResize.dataset.v67BackgroundResize = '1';
+        backgroundResize.title = 'Tarik untuk memperbesar atau memperkecil foto latar';
+        backgroundResize.setAttribute('aria-label', 'Ubah ukuran foto latar');
+        node.appendChild(backgroundResize);
+      }
+    });
+  };
+
+  const inlineTextSelector = '[data-inline-field],[data-section-title]';
+  const lockInlineEditors = () => {
+    root.querySelectorAll(inlineTextSelector).forEach((target) => {
+      if (target.dataset.builderTextEditing === '1') return;
+      target.contentEditable = 'false';
+      target.dataset.builderTextTarget = '1';
+      target.spellcheck = true;
+    });
+  };
+  const stopInlineEditing = (target) => {
+    if (!target) return;
+    target.contentEditable = 'false';
+    delete target.dataset.builderTextEditing;
+    target.classList.remove('is-builder-text-editing');
+    root.classList.remove('is-builder-text-editing');
+  };
+  const startInlineEditing = (target, clientX = null, clientY = null) => {
+    if (!target) return;
+    root.querySelectorAll('[data-builder-text-editing="1"]').forEach((item) => {
+      if (item !== target) stopInlineEditing(item);
+    });
+    target.dataset.builderTextEditing = '1';
+    target.contentEditable = 'true';
+    target.classList.add('is-builder-text-editing');
+    root.classList.add('is-builder-text-editing');
+    target.focus({ preventScroll: true });
+    const selection = window.getSelection();
+    let range = Number.isFinite(clientX) && Number.isFinite(clientY) ? document.caretRangeFromPoint?.(clientX, clientY) : null;
+    if (!range || !target.contains(range.startContainer)) {
+      range = document.createRange();
+      range.selectNodeContents(target);
+      range.collapse(false);
+    }
+    selection?.removeAllRanges();
+    selection?.addRange(range);
   };
 
   const elementDefaultsFor = (target, block) => {
@@ -994,27 +1143,68 @@ document.addEventListener('DOMContentLoaded', () => {
     };
   };
 
+  const positionElementOverlay = (overlay, block, target) => {
+    if (!overlay || !block || !target) return;
+    const blockRect = block.getBoundingClientRect();
+    const targetRect = target.getBoundingClientRect();
+    overlay.style.left = `${targetRect.left - blockRect.left}px`;
+    overlay.style.top = `${targetRect.top - blockRect.top}px`;
+    overlay.style.width = `${targetRect.width}px`;
+    overlay.style.height = `${targetRect.height}px`;
+  };
+  const refreshElementOverlayBounds = () => {
+    const overlay = root.querySelector('[data-v56-element-overlay]');
+    const block = findBlock(selectedUid);
+    const target = window.AdanaElementRuntime?.targetFor(block, selectedElementField);
+    positionElementOverlay(overlay, block, target);
+  };
   const syncElementOverlay = () => {
     root.querySelectorAll('[data-v56-element-overlay]').forEach((node) => node.remove());
     if (!selectedUid || !selectedElementField) return;
     const block = findBlock(selectedUid);
     const target = window.AdanaElementRuntime?.targetFor(block, selectedElementField);
     if (!block || !target || target.hidden) return;
-    const blockRect = block.getBoundingClientRect();
-    const targetRect = target.getBoundingClientRect();
     const overlay = document.createElement('span');
     overlay.className = 'v56-element-overlay';
     overlay.dataset.v56ElementOverlay = '1';
-    overlay.style.left = `${targetRect.left - blockRect.left}px`;
-    overlay.style.top = `${targetRect.top - blockRect.top}px`;
-    overlay.style.width = `${targetRect.width}px`;
-    overlay.style.height = `${targetRect.height}px`;
-    const resize = document.createElement('button');
-    resize.type = 'button';
-    resize.dataset.v56ElementResize = '1';
-    resize.setAttribute('aria-label', 'Ubah ukuran elemen');
-    resize.title = 'Tarik untuk mengubah lebar dan ukuran huruf';
-    overlay.appendChild(resize);
+    positionElementOverlay(overlay, block, target);
+    const controls = document.createElement('span');
+    controls.className = 'v67-element-toolbar';
+    const edit = document.createElement('button');
+    edit.type = 'button';
+    edit.dataset.v67ElementAction = 'edit';
+    edit.textContent = 'Edit teks';
+    edit.title = 'Ubah isi teks';
+    const smaller = document.createElement('button');
+    smaller.type = 'button';
+    smaller.dataset.v67ElementAction = 'font-smaller';
+    smaller.textContent = '-';
+    smaller.title = 'Kecilkan ukuran teks';
+    const fontSize = document.createElement('span');
+    fontSize.className = 'v67-element-font-size';
+    fontSize.textContent = String(Math.round(parseFloat(window.getComputedStyle(target).fontSize) || 16));
+    const larger = document.createElement('button');
+    larger.type = 'button';
+    const data = larger.dataset;
+    data.v67ElementAction = 'font-larger';
+    larger.textContent = '+';
+    larger.title = 'Besarkan ukuran teks';
+    const remove = document.createElement('button');
+    remove.type = 'button';
+    remove.className = 'is-danger';
+    remove.dataset.v67ElementAction = 'delete';
+    remove.textContent = 'Hapus';
+    remove.title = 'Hapus elemen teks ini';
+    controls.append(edit, smaller, fontSize, larger, remove);
+    const resizeHandles = ['nw', 'n', 'ne', 'e', 'se', 's', 'sw', 'w'].map((direction) => {
+      const resize = document.createElement('button');
+      resize.type = 'button';
+      resize.dataset.v56ElementResize = direction;
+      resize.setAttribute('aria-label', 'Ubah ukuran teks');
+      resize.title = direction.length === 1 ? 'Tarik untuk mengubah lebar atau tinggi teks' : 'Tarik sudut untuk mengubah ukuran teks';
+      return resize;
+    });
+    overlay.append(controls, ...resizeHandles);
     block.appendChild(overlay);
   };
 
@@ -1036,6 +1226,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!node) return;
       node.hidden = !block.visible;
       node.classList.toggle('is-builder-selected', String(block.uid) === nextSelectedUid);
+      node.classList.toggle('has-builder-background', typeof block.style?.backgroundImage === 'string' && /^https?:\/\//i.test(block.style.backgroundImage.trim()));
       const content = block.content || {};
       Object.entries(content).forEach(([field, value]) => {
         const target = node.querySelector(`[data-inline-field="${CSS.escape(field)}"]`)
@@ -1049,6 +1240,8 @@ document.addEventListener('DOMContentLoaded', () => {
       window.AdanaElementRuntime?.syncBlock(node, block.style?.elements || {}, String(block.uid) === nextSelectedUid ? nextElementField : '', true);
       window.AdanaFrameRuntime?.syncBlock(node, block.style?.frame || {}, true);
       window.AdanaOpeningRuntime?.syncBlock(node, block.style?.opening || {}, true);
+      window.AdanaSlideTransitionRuntime?.syncBlock(node, block.style || {});
+      window.AdanaRegionalRuntime?.syncBlock(node, block.style || {}, true);
     });
 
     const desiredNodes = blocks.map((block) => nodes.get(String(block.uid || ''))).filter(Boolean);
@@ -1073,8 +1266,11 @@ document.addEventListener('DOMContentLoaded', () => {
     selectedUid = nextSelectedUid;
     selectedDecorationId = nextDecorationId;
     selectedElementField = nextElementField;
+    root.dataset.selectionKind = ['block', 'element', 'decoration', 'photo'].includes(payload.selectionKind) ? payload.selectionKind : (nextDecorationId ? 'decoration' : nextElementField ? 'element' : 'block');
     ensureCanvasDragHandles();
     ensureCanvasResizeHandles();
+    ensureCanvasContextTools();
+    lockInlineEditors();
 
     requestAnimationFrame(() => {
       syncElementOverlay();
@@ -1092,12 +1288,117 @@ document.addEventListener('DOMContentLoaded', () => {
 
   ensureCanvasDragHandles();
   ensureCanvasResizeHandles();
+  ensureCanvasContextTools();
+  lockInlineEditors();
 
   root.addEventListener('pointerdown', (event) => {
     if (placementDecoration) {
       event.preventDefault();
       return;
     }
+
+    const blockAction = event.target.closest('[data-v67-block-action]');
+    if (blockAction) {
+      const block = blockAction.closest('[data-block-uid]');
+      if (!block) return;
+      event.preventDefault();
+      event.stopPropagation();
+      selectedUid = block.dataset.blockUid || '';
+      selectedDecorationId = '';
+      selectedElementField = '';
+      root.dataset.selectionKind = 'block';
+      window.parent.postMessage({ type: 'adana-v67-block-action', uid: selectedUid, action: blockAction.dataset.v67BlockAction || '' }, origin);
+      return;
+    }
+
+    const elementAction = event.target.closest('[data-v67-element-action]');
+    if (elementAction) {
+      const block = elementAction.closest('[data-block-uid]');
+      if (!block || !selectedElementField) return;
+      event.preventDefault();
+      event.stopPropagation();
+      selectedUid = block.dataset.blockUid || '';
+      root.dataset.selectionKind = 'element';
+      const action = elementAction.dataset.v67ElementAction || '';
+      const target = window.AdanaElementRuntime?.targetFor(block, selectedElementField);
+      if (action === 'edit') startInlineEditing(target);
+      else window.parent.postMessage({ type: 'adana-v67-element-action', uid: selectedUid, field: selectedElementField, action }, origin);
+      return;
+    }
+
+    const backgroundControl = event.target.closest('[data-v67-background-pan],[data-v67-background-resize]');
+    const backgroundSurface = event.target.closest('[data-inline-field],[data-section-title],[data-decoration-id],[data-photo-item-id],button,a,input,textarea,select,label,form,[contenteditable=true]')
+      ? null
+      : event.target.closest('[data-block-uid].has-builder-background');
+    const backgroundBlock = backgroundControl?.closest('[data-block-uid]') || backgroundSurface;
+    if (backgroundBlock) {
+      const block = backgroundBlock;
+      if (!block.classList.contains('has-builder-background')) return;
+      event.preventDefault();
+      event.stopPropagation();
+      selectedUid = block.dataset.blockUid || '';
+      selectedDecorationId = '';
+      selectedElementField = '';
+      root.dataset.selectionKind = 'block';
+      root.querySelectorAll('[data-block-uid]').forEach((item) => item.classList.toggle('is-builder-selected', item === block));
+      const dragTarget = backgroundControl || block;
+      const resizingBackground = Boolean(backgroundControl?.hasAttribute('data-v67-background-resize'));
+      const rect = block.getBoundingClientRect();
+      const startX = event.clientX;
+      const startY = event.clientY;
+      const start = {
+        x: Number(block.dataset.builderBackgroundX) || 50,
+        y: Number(block.dataset.builderBackgroundY) || 50,
+        scale: Number(block.dataset.builderBackgroundScale) || 100,
+      };
+      let changed = false;
+      dragTarget.setPointerCapture?.(event.pointerId);
+      const move = (moveEvent) => {
+        const dx = moveEvent.clientX - startX;
+        const dy = moveEvent.clientY - startY;
+        if (!changed && Math.hypot(dx, dy) < 2) return;
+        const patch = resizingBackground
+          ? { backgroundScale: Math.max(100, Math.min(180, start.scale + ((dx + dy) / Math.max(1, rect.width + rect.height)) * 220)) }
+          : {
+              backgroundPositionX: Math.max(0, Math.min(100, start.x + (dx / Math.max(1, rect.width)) * 100)),
+              backgroundPositionY: Math.max(0, Math.min(100, start.y + (dy / Math.max(1, rect.height)) * 100)),
+            };
+        if (!changed) {
+          changed = true;
+          window.parent.postMessage({ type: 'adana-v67-background-change', phase: 'start', uid: selectedUid, patch }, origin);
+        }
+        if (Object.hasOwn(patch, 'backgroundPositionX')) {
+          block.dataset.builderBackgroundX = String(patch.backgroundPositionX);
+          block.dataset.builderBackgroundY = String(patch.backgroundPositionY);
+          block.style.setProperty('--cover-photo-x', `${patch.backgroundPositionX}%`);
+          block.style.setProperty('--cover-photo-y', `${patch.backgroundPositionY}%`);
+          block.style.backgroundPosition = `${patch.backgroundPositionX}% ${patch.backgroundPositionY}%`;
+        }
+        if (Object.hasOwn(patch, 'backgroundScale')) {
+          block.dataset.builderBackgroundScale = String(patch.backgroundScale);
+          block.style.setProperty('--cover-photo-scale', String(patch.backgroundScale / 100));
+          block.style.backgroundSize = patch.backgroundScale > 100 ? `${patch.backgroundScale}% auto` : 'cover';
+        }
+        window.parent.postMessage({ type: 'adana-v67-background-change', phase: 'move', uid: selectedUid, patch }, origin);
+      };
+      const end = (endEvent) => {
+        dragTarget.releasePointerCapture?.(endEvent.pointerId);
+        window.removeEventListener('pointermove', move);
+        window.removeEventListener('pointerup', end);
+        window.removeEventListener('pointercancel', end);
+        if (changed) {
+          const patch = resizingBackground
+            ? { backgroundScale: Number(block.dataset.builderBackgroundScale) || start.scale }
+            : { backgroundPositionX: Number(block.dataset.builderBackgroundX) || start.x, backgroundPositionY: Number(block.dataset.builderBackgroundY) || start.y };
+          window.parent.postMessage({ type: 'adana-v67-background-change', phase: 'end', uid: selectedUid, patch }, origin);
+        }
+      };
+      window.addEventListener('pointermove', move);
+      window.addEventListener('pointerup', end);
+      window.addEventListener('pointercancel', end);
+      return;
+    }
+
     const decoration = event.target.closest('[data-decoration-id]');
     if (decoration) {
       const block = decoration.closest('[data-block-uid]');
@@ -1107,11 +1408,20 @@ document.addEventListener('DOMContentLoaded', () => {
       selectedUid = block.dataset.blockUid || '';
       selectedDecorationId = decoration.dataset.decorationId || '';
       selectedElementField = '';
+      root.dataset.selectionKind = 'decoration';
       root.querySelectorAll('[data-block-uid]').forEach((item) => item.classList.toggle('is-builder-selected', item === block));
       root.querySelectorAll('[data-decoration-id]').forEach((item) => item.classList.toggle('is-builder-selected', item === decoration));
       window.parent.postMessage({ type: 'adana-v54-select-decoration', uid: selectedUid, decorationId: selectedDecorationId }, origin);
-      const resizing = Boolean(event.target.closest('[data-v54-decoration-resize]'));
+      const decorationAction = event.target.closest('[data-v67-decoration-action]')?.dataset.v67DecorationAction;
+      if (decorationAction) {
+        window.parent.postMessage({ type: 'adana-v67-decoration-action', uid: selectedUid, decorationId: selectedDecorationId, action: decorationAction }, origin);
+        return;
+      }
+      const resizeHandle = event.target.closest('[data-v54-decoration-resize]');
+      const resizing = Boolean(resizeHandle);
+      const resizeDirection = resizeHandle?.dataset.v54DecorationResize || 'se';
       const blockRect = block.getBoundingClientRect();
+      const decorationRect = decoration.getBoundingClientRect();
       const startX = event.clientX;
       const startY = event.clientY;
       const start = {
@@ -1122,20 +1432,39 @@ document.addEventListener('DOMContentLoaded', () => {
       let changed = false;
       decoration.setPointerCapture?.(event.pointerId);
       const move = (moveEvent) => {
-        const patch = resizing
-          ? { width: Math.max(8, Math.min(180, start.width + ((moveEvent.clientX - startX) / Math.max(1, blockRect.width)) * 100)) }
-          : {
+        let patch;
+        if (resizing) {
+          const horizontalPixels = (moveEvent.clientX - startX) * (resizeDirection.includes('w') ? -1 : 1);
+          const verticalPixels = (moveEvent.clientY - startY) * (resizeDirection.includes('n') ? -1 : 1);
+          const verticalAsWidth = verticalPixels * (decorationRect.width / Math.max(1, decorationRect.height));
+          const growthPixels = Math.abs(horizontalPixels) >= Math.abs(verticalAsWidth) ? horizontalPixels : verticalAsWidth;
+          const signedDelta = (growthPixels / Math.max(1, blockRect.width)) * 100;
+          const width = Math.max(8, Math.min(180, start.width + signedDelta));
+          const appliedDelta = width - start.width;
+          const appliedHeight = appliedDelta
+            * (blockRect.width / Math.max(1, blockRect.height))
+            * (decorationRect.height / Math.max(1, decorationRect.width));
+          patch = {
+            width,
+            x: Math.max(-20, Math.min(120, start.x + appliedDelta * (resizeDirection.includes('w') ? -.5 : .5))),
+            y: Math.max(-20, Math.min(120, start.y + appliedHeight * (resizeDirection.includes('n') ? -.5 : .5))),
+          };
+        } else {
+          patch = {
               x: Math.max(-20, Math.min(120, start.x + ((moveEvent.clientX - startX) / Math.max(1, blockRect.width)) * 100)),
               y: Math.max(-20, Math.min(120, start.y + ((moveEvent.clientY - startY) / Math.max(1, blockRect.height)) * 100)),
-            };
+          };
+        }
         if (!changed) {
           changed = true;
           window.parent.postMessage({ type: 'adana-v54-decoration-change', phase: 'start', uid: selectedUid, decorationId: selectedDecorationId, patch }, origin);
         }
         if (Object.prototype.hasOwnProperty.call(patch, 'x')) {
           decoration.style.left = `${patch.x}%`;
-          decoration.style.top = `${patch.y}%`;
           decoration.dataset.decorationX = String(patch.x);
+        }
+        if (Object.prototype.hasOwnProperty.call(patch, 'y')) {
+          decoration.style.top = `${patch.y}%`;
           decoration.dataset.decorationY = String(patch.y);
         }
         if (Object.prototype.hasOwnProperty.call(patch, 'width')) {
@@ -1151,7 +1480,7 @@ document.addEventListener('DOMContentLoaded', () => {
         window.removeEventListener('pointercancel', end);
         if (changed) {
           const patch = resizing
-            ? { width: Number(decoration.dataset.decorationWidth) || start.width }
+            ? { width: Number(decoration.dataset.decorationWidth) || start.width, x: Number(decoration.dataset.decorationX) || start.x, y: Number(decoration.dataset.decorationY) || start.y }
             : { x: Number(decoration.dataset.decorationX) || start.x, y: Number(decoration.dataset.decorationY) || start.y };
           window.parent.postMessage({ type: 'adana-v54-decoration-change', phase: 'end', uid: selectedUid, decorationId: selectedDecorationId, patch }, origin);
         }
@@ -1171,23 +1500,49 @@ document.addEventListener('DOMContentLoaded', () => {
       const blockRect = block.getBoundingClientRect();
       const defaults = elementDefaultsFor(target, block);
       const startX = event.clientX;
+      const startY = event.clientY;
+      const startRect = target.getBoundingClientRect();
+      const direction = elementResize.dataset.v56ElementResize || 'se';
       let changed = false;
       elementResize.setPointerCapture?.(event.pointerId);
       const move = (moveEvent) => {
-        const delta = moveEvent.clientX - startX;
-        const patch = {
-          width: Math.max(10, Math.min(140, defaults.width + (delta / Math.max(1, blockRect.width)) * 100)),
-          fontSize: Math.max(6, Math.min(180, defaults.fontSize + delta * .13)),
-        };
+        const deltaX = moveEvent.clientX - startX;
+        const deltaY = moveEvent.clientY - startY;
+        if (!changed && Math.hypot(deltaX, deltaY) < 2) return;
+        const patch = {};
+        if (direction.includes('e') || direction.includes('w')) {
+          const deltaPercent = (deltaX / Math.max(1, blockRect.width)) * 100;
+          const signedDelta = direction.includes('w') ? -deltaPercent : deltaPercent;
+          patch.width = Math.max(10, Math.min(140, defaults.width + signedDelta));
+          if (direction.includes('w')) patch.x = Math.max(-100, Math.min(100, defaults.x - (patch.width - defaults.width)));
+        }
+        if (direction.includes('n') || direction.includes('s')) {
+          const signedHeight = direction.includes('n') ? -deltaY : deltaY;
+          const scale = Math.max(.25, (startRect.height + signedHeight) / Math.max(1, startRect.height));
+          patch.fontSize = Math.max(6, Math.min(180, Math.round(defaults.fontSize * scale)));
+          if (direction.includes('n')) patch.y = Math.max(-100, Math.min(100, defaults.y - ((patch.fontSize - defaults.fontSize) / Math.max(1, blockRect.height)) * 100));
+        }
         if (!changed) {
           changed = true;
           window.parent.postMessage({ type: 'adana-v56-element-change', phase: 'start', uid: selectedUid, field: selectedElementField, patch }, origin);
         }
-        target.style.width = `${patch.width}%`;
-        target.style.fontSize = `${patch.fontSize}px`;
-        target.dataset.elementWidth = String(patch.width);
-        target.dataset.elementFontSize = String(patch.fontSize);
-        syncElementOverlay();
+        if (Object.hasOwn(patch, 'width')) {
+          target.style.width = `${patch.width}%`;
+          target.dataset.elementWidth = String(patch.width);
+        }
+        if (Object.hasOwn(patch, 'fontSize')) {
+          target.style.setProperty('font-size', `${patch.fontSize}px`, 'important');
+          target.dataset.elementFontSize = String(patch.fontSize);
+        }
+        if (Object.hasOwn(patch, 'x')) {
+          target.style.left = `${patch.x}%`;
+          target.dataset.elementX = String(patch.x);
+        }
+        if (Object.hasOwn(patch, 'y')) {
+          target.style.top = `${patch.y}%`;
+          target.dataset.elementY = String(patch.y);
+        }
+        refreshElementOverlayBounds();
         window.parent.postMessage({ type: 'adana-v56-element-change', phase: 'move', uid: selectedUid, field: selectedElementField, patch }, origin);
       };
       const end = (endEvent) => {
@@ -1195,28 +1550,48 @@ document.addEventListener('DOMContentLoaded', () => {
         window.removeEventListener('pointermove', move);
         window.removeEventListener('pointerup', end);
         window.removeEventListener('pointercancel', end);
-        if (changed) window.parent.postMessage({ type: 'adana-v56-element-change', phase: 'end', uid: selectedUid, field: selectedElementField, patch: { width: Number(target.dataset.elementWidth), fontSize: Number(target.dataset.elementFontSize) } }, origin);
+        if (changed) window.parent.postMessage({
+          type: 'adana-v56-element-change',
+          phase: 'end',
+          uid: selectedUid,
+          field: selectedElementField,
+          patch: {
+            x: Number(target.dataset.elementX) || 0,
+            y: Number(target.dataset.elementY) || 0,
+            width: Number(target.dataset.elementWidth) || defaults.width,
+            fontSize: Number(target.dataset.elementFontSize) || defaults.fontSize,
+          },
+        }, origin);
       };
       window.addEventListener('pointermove', move);
       window.addEventListener('pointerup', end);
       window.addEventListener('pointercancel', end);
       return;
     }
-    const elementTarget = event.target.closest('[data-inline-field],[data-section-title]');
+    const elementTarget = event.target.closest(inlineTextSelector);
     if (elementTarget) {
       const block = elementTarget.closest('[data-block-uid]');
-      if (!block) return;
+      if (!block || elementTarget.dataset.builderTextEditing === '1') return;
+      event.preventDefault();
+      event.stopPropagation();
       const field = elementTarget.dataset.inlineField || 'title';
+      const wasSelected = root.dataset.selectionKind === 'element'
+        && String(selectedUid) === String(block.dataset.blockUid || '')
+        && selectedElementField === field;
       selectedUid = block.dataset.blockUid || '';
       selectedDecorationId = '';
       selectedElementField = field;
+      root.dataset.selectionKind = 'element';
       const defaults = elementDefaultsFor(elementTarget, block);
       window.parent.postMessage({ type: 'adana-v56-select-element', uid: selectedUid, field, defaults }, origin);
       root.querySelectorAll('[data-block-uid]').forEach((item) => item.classList.toggle('is-builder-selected', item === block));
       root.querySelectorAll('[data-decoration-id]').forEach((item) => item.classList.remove('is-builder-selected'));
       root.querySelectorAll('.is-builder-element-selected').forEach((item) => item.classList.toggle('is-builder-element-selected', item === elementTarget));
       requestAnimationFrame(syncElementOverlay);
-      if (event.detail >= 2) return;
+      if (event.detail >= 2) {
+        startInlineEditing(elementTarget, event.clientX, event.clientY);
+        return;
+      }
       const startX = event.clientX;
       const startY = event.clientY;
       const blockRect = block.getBoundingClientRect();
@@ -1240,7 +1615,7 @@ document.addEventListener('DOMContentLoaded', () => {
         elementTarget.style.top = `${patch.y}%`;
         elementTarget.dataset.elementX = String(patch.x);
         elementTarget.dataset.elementY = String(patch.y);
-        syncElementOverlay();
+        refreshElementOverlayBounds();
         window.parent.postMessage({ type: 'adana-v56-element-change', phase: 'move', uid: selectedUid, field, defaults, patch }, origin);
       };
       const end = (endEvent) => {
@@ -1248,19 +1623,27 @@ document.addEventListener('DOMContentLoaded', () => {
         window.removeEventListener('pointermove', move);
         window.removeEventListener('pointerup', end);
         window.removeEventListener('pointercancel', end);
-        if (changed) window.parent.postMessage({ type: 'adana-v56-element-change', phase: 'end', uid: selectedUid, field, defaults, patch: { x: Number(elementTarget.dataset.elementX), y: Number(elementTarget.dataset.elementY) } }, origin);
+        if (changed) {
+          window.parent.postMessage({ type: 'adana-v56-element-change', phase: 'end', uid: selectedUid, field, defaults, patch: { x: Number(elementTarget.dataset.elementX), y: Number(elementTarget.dataset.elementY) } }, origin);
+        } else if (wasSelected) {
+          startInlineEditing(elementTarget, endEvent.clientX, endEvent.clientY);
+        }
       };
       window.addEventListener('pointermove', move);
       window.addEventListener('pointerup', end);
       window.addEventListener('pointercancel', end);
       return;
-    }    const handle = event.target.closest('[data-v53-resize-handle]');
+    }
+    const handle = event.target.closest('[data-v53-resize-handle]');
     if (!handle) return;
     const block = handle.closest('[data-block-uid]');
     if (!block) return;
     event.preventDefault();
     event.stopPropagation();
     selectedUid = block.dataset.blockUid || '';
+    selectedDecorationId = '';
+    selectedElementField = '';
+    root.dataset.selectionKind = 'block';
     const startY = event.clientY;
     const startHeight = block.getBoundingClientRect().height;
     handle.setPointerCapture?.(event.pointerId);
@@ -1292,6 +1675,30 @@ document.addEventListener('DOMContentLoaded', () => {
     event.stopPropagation();
   });
 
+  const isBuilderImageFileDrop = (event) => {
+    const items = [...(event.dataTransfer?.items || [])];
+    if (items.some((item) => item.kind === 'file' && /^image\/(jpeg|png|webp)$/i.test(item.type || ''))) return true;
+    return [...(event.dataTransfer?.files || [])].some((file) => /^image\/(jpeg|png|webp)$/i.test(file.type || ''));
+  };
+
+  root.addEventListener('dragover', (event) => {
+    if (!isBuilderImageFileDrop(event)) return;
+    event.preventDefault();
+    event.stopPropagation();
+    if (event.dataTransfer) event.dataTransfer.dropEffect = 'copy';
+    window.parent.postMessage({ type: 'adana-v66-file-drag' }, origin);
+  });
+
+  root.addEventListener('drop', (event) => {
+    if (!isBuilderImageFileDrop(event)) return;
+    event.preventDefault();
+    event.stopPropagation();
+    const photo = event.target.closest('[data-photo-item-id]');
+    const block = event.target.closest('[data-block-uid]');
+    const files = [...(event.dataTransfer?.files || [])].filter((file) => /^image\/(jpeg|png|webp)$/i.test(file.type || '')).slice(0, 10);
+    window.parent.postMessage({ type: 'adana-v66-file-drop', uid: block?.dataset.blockUid || selectedUid || '', photoId: photo?.dataset.photoItemId || '', files }, origin);
+  });
+
   root.addEventListener('dragover', (event) => {
     if (!canvasDragUid) return;
     const target = event.target.closest('[data-block-uid]');
@@ -1320,6 +1727,21 @@ document.addEventListener('DOMContentLoaded', () => {
     canvasDragUid = '';
   });
 
+  root.addEventListener('dblclick', (event) => {
+    const target = event.target.closest(inlineTextSelector);
+    if (!target) return;
+    event.preventDefault();
+    event.stopPropagation();
+    startInlineEditing(target, event.clientX, event.clientY);
+  });
+
+  root.addEventListener('focusout', (event) => {
+    const target = event.target.closest('[data-builder-text-editing="1"]');
+    if (target) window.setTimeout(() => {
+      if (document.activeElement !== target) stopInlineEditing(target);
+    }, 0);
+  });
+
   root.addEventListener('click', (event) => {
     if (placementDecoration) {
       const block = event.target.closest('[data-block-uid]');
@@ -1332,6 +1754,11 @@ document.addEventListener('DOMContentLoaded', () => {
       window.parent.postMessage({ type: 'adana-v55-place-decoration', uid: block.dataset.blockUid || '', x, y }, origin);
       return;
     }
+    if (event.target.closest('[data-v67-block-toolbar],[data-v67-background-resize],[data-v67-element-action],[data-v67-decoration-action],[data-v56-element-resize]')) {
+      event.preventDefault();
+      event.stopPropagation();
+      return;
+    }
     const decoration = event.target.closest('[data-decoration-id]');
     if (decoration) {
       const block = decoration.closest('[data-block-uid]');
@@ -1341,24 +1768,36 @@ document.addEventListener('DOMContentLoaded', () => {
       selectedUid = block.dataset.blockUid || '';
       selectedDecorationId = decoration.dataset.decorationId || '';
       selectedElementField = '';
+      root.dataset.selectionKind = 'decoration';
       root.querySelectorAll('[data-block-uid]').forEach((item) => item.classList.toggle('is-builder-selected', item === block));
       root.querySelectorAll('[data-decoration-id]').forEach((item) => item.classList.toggle('is-builder-selected', item === decoration));
       window.parent.postMessage({ type: 'adana-v54-select-decoration', uid: selectedUid, decorationId: selectedDecorationId }, origin);
       return;
     }
-    const elementTarget = event.target.closest('[data-inline-field],[data-section-title]');
+    const elementTarget = event.target.closest(inlineTextSelector);
     if (elementTarget) {
       const block = elementTarget.closest('[data-block-uid]');
       if (!block) return;
+      if (elementTarget.dataset.builderTextEditing === '1') {
+        event.stopPropagation();
+        return;
+      }
       if (elementTarget.closest('a')) event.preventDefault();
       event.stopPropagation();
       selectedUid = block.dataset.blockUid || '';
       selectedDecorationId = '';
       selectedElementField = elementTarget.dataset.inlineField || 'title';
+      root.dataset.selectionKind = 'element';
       window.parent.postMessage({ type: 'adana-v56-select-element', uid: selectedUid, field: selectedElementField, defaults: elementDefaultsFor(elementTarget, block) }, origin);
       requestAnimationFrame(syncElementOverlay);
       return;
-    }    if (event.target.closest('[data-v491-canvas-handle]')) {
+    }
+    if (event.target.closest('[data-photo-item-id]')) {
+      event.preventDefault();
+      event.stopPropagation();
+      return;
+    }
+    if (event.target.closest('[data-v491-canvas-handle]')) {
       event.preventDefault();
       event.stopPropagation();
       return;
@@ -1371,16 +1810,37 @@ document.addEventListener('DOMContentLoaded', () => {
     selectedUid = block.dataset.blockUid || '';
     selectedDecorationId = '';
     selectedElementField = '';
+    root.dataset.selectionKind = 'block';
     root.querySelectorAll('[data-decoration-id]').forEach((item) => item.classList.remove('is-builder-selected'));
     root.querySelectorAll('[data-block-uid]').forEach((item) => item.classList.toggle('is-builder-selected', item === block));
     window.parent.postMessage({ type: 'adana-v44-select', uid: selectedUid }, origin);
   });
 
   root.addEventListener('keydown', (event) => {
-    if (!event.target.matches('[contenteditable=true]')) return;
-    if (event.key === 'Enter' && event.target.dataset.inlineField !== 'body') {
+    if (event.target.matches('[contenteditable=true]')) {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        event.target.blur();
+        return;
+      }
+      if (event.key === 'Enter' && event.target.dataset.inlineField !== 'body') {
+        event.preventDefault();
+        event.target.blur();
+      }
+      return;
+    }
+    if (!['Delete', 'Backspace'].includes(event.key) || event.target.closest('input,textarea,select')) return;
+    const kind = root.dataset.selectionKind || 'block';
+    if (kind === 'photo') return;
+    if (kind === 'decoration' && selectedDecorationId) {
       event.preventDefault();
-      event.target.blur();
+      window.parent.postMessage({ type: 'adana-v67-decoration-action', uid: selectedUid, decorationId: selectedDecorationId, action: 'delete' }, origin);
+    } else if (kind === 'element' && selectedElementField) {
+      event.preventDefault();
+      window.parent.postMessage({ type: 'adana-v67-element-action', uid: selectedUid, field: selectedElementField, action: 'delete' }, origin);
+    } else if (kind === 'block' && selectedUid) {
+      event.preventDefault();
+      window.parent.postMessage({ type: 'adana-v67-block-action', uid: selectedUid, action: 'delete' }, origin);
     }
   });
 
@@ -1402,6 +1862,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   window.addEventListener('message', (event) => {
     if (event.origin !== origin) return;
+    if (event.data?.type === 'adana-v70-preview-transition') {
+      const node = findBlock(String(event.data.uid || ''));
+      if (node) window.AdanaSlideTransitionRuntime?.play(node, event.data.transition || {});
+      return;
+    }
     if (event.data?.type === 'adana-v57-preview-opening') {
       const node = findBlock(String(event.data.uid || ''));
       if (node) window.AdanaOpeningRuntime?.play(node, event.data.opening || {});
@@ -1449,6 +1914,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let selectedElementField = '';
     let elementSelectionDefaults = {};
     let selectedUid = state.blocks.find((block) => block.visible)?.uid || state.blocks[0]?.uid || '';
+    let selectionKind = 'block';
     let saveTimer = null;
     let dirty = false;
     let saving = false;
@@ -1475,6 +1941,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const inspectorEmpty = root.querySelector('[data-v44-inspector-empty]');
     const inspectorBody = root.querySelector('[data-v44-inspector-body]');
     const selectedLabel = root.querySelector('[data-v44-selected-label]');
+    const selectedActions = root.querySelector('.v44-selected-actions');
     const visibleInput = root.querySelector('[data-v44-visible]');
     const duplicateButton = root.querySelector('[data-v44-duplicate]');
     const deleteButton = root.querySelector('[data-v44-delete]');
@@ -1496,6 +1963,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const mediaUploadStatus = root.querySelector('[data-v50-upload-status]');
     const backgroundPreview = root.querySelector('[data-v50-background-preview]');
     const animationButtons = [...root.querySelectorAll('[data-v50-animation]')];
+    const slideTransitionCards = [...root.querySelectorAll('[data-v70-transition-card],[data-v70-transition="none"]')];
+    const slideTransitionSearch = root.querySelector('[data-v70-transition-search]');
+    const slideTransitionCategory = root.querySelector('[data-v70-transition-category]');
+    const slideTransitionSelected = root.querySelector('[data-v70-transition-selected]');
     const canvasSelection = root.querySelector('[data-v50-canvas-selection]');
     const decorationEmpty = root.querySelector('[data-v54-decoration-empty]');
     const decorationEditor = root.querySelector('[data-v54-decoration-editor]');
@@ -1532,12 +2003,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const definitionFor = (type) => initial.definitions?.[type] || null;
     const selectedBlock = () => state.blocks.find((block) => String(block.uid) === String(selectedUid)) || null;
-    const snapshot = () => deepClone({ state, selectedUid, selectedDecorationId, selectedElementField });
+    const setSelectionKind = (kind = 'block') => {
+      selectionKind = ['block', 'element', 'decoration', 'photo'].includes(kind) ? kind : 'block';
+      root.dataset.builderSelectionKind = selectionKind;
+      if (selectedActions) selectedActions.hidden = selectionKind !== 'block';
+    };
+    setSelectionKind('block');
+    const snapshot = () => deepClone({ state, selectedUid, selectedDecorationId, selectedElementField, selectionKind });
     const restore = (snap, reload = true) => {
       state = deepClone(snap.state);
       selectedUid = snap.selectedUid;
       selectedDecorationId = snap.selectedDecorationId || '';
       selectedElementField = snap.selectedElementField || '';
+      setSelectionKind(snap.selectionKind || (selectedDecorationId ? 'decoration' : selectedElementField ? 'element' : 'block'));
       elementSelectionDefaults = {};
       structureNeedsReload = structureNeedsReload || reload;
       renderAll();
@@ -1566,7 +2044,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const previewBlocks = initial.mode === 'template'
         ? state.blocks.map((block) => ({ ...block, content: Object.fromEntries(Object.entries(block.content || {}).map(([key, value]) => [key, typeof value === 'string' ? Object.entries(initial.templateTokens || {}).reduce((text, [token, sample]) => text.split(token).join(sample), value) : value])) }))
         : state.blocks;
-      frame.contentWindow.postMessage({ type: 'adana-v44-state', blocks: previewBlocks, basic: state.basic, selectedUid, selectedDecorationId, selectedElementField, placementDecoration: pendingDecoration }, window.location.origin);
+      frame.contentWindow.postMessage({ type: 'adana-v44-state', blocks: previewBlocks, basic: state.basic, selectedUid, selectedDecorationId, selectedElementField, selectionKind, placementDecoration: pendingDecoration }, window.location.origin);
     };
     const revealSelectedInCanvas = (delay = 80) => {
       if (!selectedUid || !frame?.contentWindow) return;
@@ -1649,11 +2127,48 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!Number.isFinite(Number(target.style.overlay))) target.style.overlay = .35;
       if (setAsCover || target.type === 'cover') state.basic.cover_photo = String(url);
       selectedUid = target.uid;
+      setSelectionKind('block');
       renderAll();
       markDirty(false);
     };
+    const closeMediaMenus = (except = null) => {
+      mediaLibrary?.querySelectorAll('[data-v67-media-menu]').forEach((menu) => {
+        menu.hidden = menu !== except;
+        menu.closest('[data-v50-media-item]')?.classList.toggle('is-menu-open', menu === except);
+      });
+    };
+    const enhanceMediaItem = (article) => {
+      if (!article || article.dataset.v67MediaReady === '1') return article;
+      article.dataset.v67MediaReady = '1';
+      const thumb = article.querySelector(':scope > .v50-media-thumb');
+      const meta = article.querySelector(':scope > div');
+      if (!thumb || !meta) return article;
+      delete thumb.dataset.v50UseMedia;
+      thumb.dataset.v67MediaMenuToggle = '1';
+      thumb.title = 'Pilih penggunaan gambar';
+      meta.querySelectorAll('[data-v54-use-decoration],[data-v50-set-cover],[data-v65-use-photo]').forEach((button) => { button.hidden = true; });
+      const use = document.createElement('button');
+      use.type = 'button';
+      use.className = 'v67-media-use';
+      use.dataset.v67MediaMenuToggle = '1';
+      use.textContent = 'Gunakan';
+      const menu = document.createElement('div');
+      menu.className = 'v67-media-menu';
+      menu.dataset.v67MediaMenu = '1';
+      menu.hidden = true;
+      menu.innerHTML = '<button type="button" data-v67-media-use="background">Latar section</button><button type="button" data-v67-media-use="cover">Cover utama</button><button type="button" data-v67-media-use="photo">Isi frame foto</button><button type="button" data-v67-media-use="decoration">Ornamen bebas</button>';
+      meta.append(use, menu);
+      return article;
+    };
     const createMediaItem = (asset) => {
-      if (!mediaLibrary || !asset?.url) return;
+      if (!mediaLibrary || !asset?.url) return null;
+      const url = String(asset.url);
+      const existing = [...mediaLibrary.querySelectorAll('[data-v50-media-item]')].find((item) => String(item.dataset.mediaUrl || '') === url);
+      if (existing) {
+        enhanceMediaItem(existing);
+        mediaLibrary.prepend(existing);
+        return existing;
+      }
       mediaLibrary.querySelector('[data-v50-media-empty]')?.remove();
       const article = document.createElement('article');
       article.className = 'v50-media-item';
@@ -1686,8 +2201,10 @@ document.addEventListener('DOMContentLoaded', () => {
       meta.append(name, ornament, cover);
       article.append(thumb, meta);
       mediaLibrary.prepend(article);
-      return article;
+      return enhanceMediaItem(article);
     };
+    mediaLibrary?.querySelectorAll('[data-v50-media-item]').forEach(enhanceMediaItem);
+    const uploadedImageCache = new Map();
     const uploadBuilderAsset = async (file, assetKind = 'image') => {
       if (!file || !initial.mediaUploadUrl) throw new Error('Endpoint upload belum tersedia.');
       const body = new FormData();
@@ -1700,22 +2217,37 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!response.ok || !result.ok || !result.asset) throw new Error(result.message || 'Upload gagal.');
       return result.asset;
     };
+    const builderImageFiles = (fileList) => [...(fileList || [])].filter((file) => /^image\/(jpeg|png|webp)$/i.test(file.type || ''));
+    const hasBuilderImageDrop = (event) => {
+      const items = [...(event.dataTransfer?.items || [])];
+      if (items.some((item) => item.kind === 'file' && /^image\/(jpeg|png|webp)$/i.test(item.type || ''))) return true;
+      return builderImageFiles(event.dataTransfer?.files || []).length > 0;
+    };
     const uploadMediaFiles = async (fileList) => {
-      const files = [...(fileList || [])].filter((file) => /^image\/(jpeg|png|webp)$/i.test(file.type)).slice(0, 10);
+      const files = builderImageFiles(fileList).slice(0, 10);
       if (!files.length || !initial.mediaUploadUrl) {
         if (mediaUploadStatus) mediaUploadStatus.textContent = 'Pilih file JPG, PNG, atau WebP.';
-        return;
+        return [];
       }
       setSidebarPanel('media');
       if (mediaFileInput) mediaFileInput.disabled = true;
       let uploaded = 0;
+      let reused = 0;
+      const uploadedAssets = [];
       const errors = [];
-      for (const file of files) {
-        if (mediaUploadStatus) mediaUploadStatus.textContent = `Mengupload ${uploaded + 1} dari ${files.length}...`;
+      for (const [index, file] of files.entries()) {
+        if (mediaUploadStatus) mediaUploadStatus.textContent = `Menyiapkan ${index + 1} dari ${files.length} gambar...`;
+        const fingerprint = `${file.name}:${file.size}:${file.lastModified}`;
         try {
-          const asset = await uploadBuilderAsset(file, 'image');
+          let asset = uploadedImageCache.get(fingerprint);
+          if (asset) reused += 1;
+          else {
+            asset = await uploadBuilderAsset(file, 'image');
+            uploadedImageCache.set(fingerprint, asset);
+            uploaded += 1;
+          }
           createMediaItem(asset);
-          uploaded += 1;
+          uploadedAssets.push(asset);
         } catch (error) {
           errors.push(error.message || 'Upload gagal.');
         }
@@ -1724,8 +2256,38 @@ document.addEventListener('DOMContentLoaded', () => {
         mediaFileInput.disabled = false;
         mediaFileInput.value = '';
       }
-      if (mediaUploadStatus) mediaUploadStatus.textContent = errors.length ? `${uploaded} gambar tersimpan. ${errors[0]}` : `${uploaded} gambar masuk ke Media Library.`;
-    };    const previewSelectedAnimation = () => {
+      if (mediaUploadStatus) {
+        const ready = uploadedAssets.length;
+        mediaUploadStatus.textContent = errors.length
+          ? `${ready} gambar siap. ${errors[0]}`
+          : reused > 0
+            ? `${ready} gambar siap, file yang sama dipakai ulang tanpa upload baru.`
+            : `${ready} gambar tersimpan dan bisa dipakai di mana saja.`;
+      }
+      return uploadedAssets;
+    };
+    const handleCanvasImageDropFiles = async (fileList, targetUid = '', event = null) => {
+      const files = builderImageFiles(fileList).slice(0, 10);
+      if (!files.length) return false;
+      const droppedUid = String(targetUid || '') || (event ? canvasTargetUid(event.clientX, event.clientY) : '');
+      if (droppedUid) selectedUid = droppedUid;
+      showCanvasDrop('media', 'Mengupload gambar', 'Gambar akan dipasang ke komponen tujuan');
+      try {
+        const assets = await uploadMediaFiles(files);
+        const asset = assets.find((item) => item?.url);
+        clearLibraryDrag();
+        if (!asset?.url) return false;
+        applyMediaToSelected(asset.url, false);
+        if (mediaUploadStatus) mediaUploadStatus.textContent = 'Gambar terpasang di komponen terpilih.';
+        return true;
+      } catch (error) {
+        clearLibraryDrag();
+        if (mediaUploadStatus) mediaUploadStatus.textContent = error.message || 'Upload gambar gagal.';
+        return false;
+      }
+    };
+
+    const previewSelectedAnimation = () => {
       const block = selectedBlock();
       if (!block || !frame?.contentWindow) return;
       frame.contentWindow.postMessage({ type: 'adana-v50-preview-animation', uid: block.uid, animation: block.style?.animation || 'fade-up' }, window.location.origin);
@@ -1792,6 +2354,98 @@ document.addEventListener('DOMContentLoaded', () => {
       const button = event.target.closest('[data-v69-motion-preset]');
       if (button) applyMotionPreset(button);
     });
+
+    const slideTransitionFamilies = [
+      ['rumah-gadang', 'Rumah Gadang'], ['awan', 'Awan'],
+      ['batik-kawung', 'Batik Kawung'], ['batik-parang', 'Batik Parang'],
+      ['gunungan', 'Gunungan'], ['tirai', 'Tirai'], ['gelombang', 'Gelombang'],
+      ['kelopak', 'Kelopak'], ['geometris', 'Geometris'], ['cahaya', 'Cahaya'],
+    ];
+    const slideTransitionDirections = ['center', 'left', 'right', 'left', 'right', 'up', 'down', 'in', 'out', 'center'];
+    const slideTransitionDurations = [.98, .78, 1.24, 1.02, 1.02, 1.08, 1.08, 1.12, 1.12, 1.42];
+    const slideTransitionForCard = (card) => {
+      if (!card || card.dataset.v70Transition === 'none') {
+        return {
+          id: 'none', family: 'none', familyLabel: 'Tanpa transisi',
+          categoryLabel: '', variant: 0, direction: 'center', duration: .98, name: 'Tanpa transisi',
+        };
+      }
+      const number = Math.max(1, Math.min(100, Number(card.dataset.transitionNumber) || 1));
+      const familyIndex = Math.floor((number - 1) / 10);
+      const variant = ((number - 1) % 10) + 1;
+      const family = slideTransitionFamilies[familyIndex] || slideTransitionFamilies[0];
+      return {
+        id: String(card.dataset.v70Transition || ('slide-transition-' + String(number).padStart(3, '0'))),
+        family: String(card.dataset.transitionFamily || family[0]),
+        familyLabel: String(card.dataset.transitionFamilyLabel || family[1]),
+        categoryLabel: String(card.dataset.transitionCategory || ''),
+        variant: Number(card.dataset.transitionVariant || variant),
+        direction: String(card.dataset.transitionDirection || slideTransitionDirections[variant - 1]),
+        duration: Number(card.dataset.transitionDuration || (Math.round((slideTransitionDurations[variant - 1] + ((familyIndex % 3) * .04)) * 100) / 100)),
+        name: String(card.dataset.transitionName || family[1]),
+      };
+    };
+    const currentSlideTransition = (block = selectedBlock()) => {
+      const id = String(block?.style?.slideTransition || 'none');
+      if (id === 'none') return slideTransitionForCard(null);
+      const number = Number(id.match(/(\d{3})$/)?.[1] || 0);
+      const card = slideTransitionCards.find((item) => Number(item.dataset.transitionNumber) === number);
+      return card ? slideTransitionForCard(card) : slideTransitionForCard(null);
+    };
+    const renderSlideTransitionInspector = (block = selectedBlock()) => {
+      const current = currentSlideTransition(block);
+      slideTransitionCards.forEach((card) => {
+        const transition = slideTransitionForCard(card);
+        const active = transition.id === current.id;
+        card.classList.toggle('is-active', active);
+        card.setAttribute('aria-pressed', String(active));
+      });
+      if (slideTransitionSelected) slideTransitionSelected.textContent = current.name;
+    };
+    const previewSlideTransition = (transition = currentSlideTransition()) => {
+      const block = selectedBlock();
+      if (!block || transition.id === 'none') return;
+      frame?.contentWindow?.postMessage({
+        type: 'adana-v70-preview-transition',
+        uid: block.uid,
+        transition,
+      }, window.location.origin);
+    };
+    const filterSlideTransitions = () => {
+      const query = String(slideTransitionSearch?.value || '').trim().toLowerCase();
+      const category = String(slideTransitionCategory?.value || '').trim().toLowerCase();
+      slideTransitionCards.forEach((card) => {
+        const transition = slideTransitionForCard(card);
+        const text = (transition.name + ' ' + transition.familyLabel).toLowerCase();
+        const matchesQuery = !query || text.includes(query);
+        const matchesCategory = !category || transition.categoryLabel.toLowerCase() === category;
+        card.hidden = !matchesQuery || !matchesCategory;
+      });
+    };
+    root.addEventListener('click', (event) => {
+      const transitionCard = event.target.closest('[data-v70-transition-card],[data-v70-transition="none"]');
+      if (transitionCard) {
+        const block = selectedBlock();
+        if (!block) return;
+        const transition = slideTransitionForCard(transitionCard);
+        pushHistory();
+        block.style ||= {};
+        Object.assign(block.style, {
+          slideTransition: transition.id,
+          slideTransitionFamily: transition.family,
+          slideTransitionVariant: transition.variant,
+          slideTransitionDirection: transition.direction,
+          slideTransitionDuration: transition.duration,
+        });
+        renderSlideTransitionInspector(block);
+        markDirty(false);
+        window.setTimeout(() => previewSlideTransition(transition), 40);
+        return;
+      }
+      if (event.target.closest('[data-v70-preview-transition]')) previewSlideTransition();
+    });
+    slideTransitionSearch?.addEventListener('input', filterSlideTransitions);
+    slideTransitionCategory?.addEventListener('change', filterSlideTransitions);
 
     const createUploadedOrnamentCard = (asset) => {
       if (!decorationLibrary || !asset?.url) return null;
@@ -1947,6 +2601,20 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!block.style.elements[selectedElementField] && create) block.style.elements[selectedElementField] = defaultElementLayout(selectedElementField, defaults);
       return block.style.elements[selectedElementField] || defaultElementLayout(selectedElementField, defaults);
     };
+    const deleteSelectedElement = () => {
+      const block = selectedBlock();
+      const field = selectedElementField;
+      if (!block || !field) return;
+      pushHistory();
+      block.content ||= {};
+      block.content[field] = '';
+      if (block.style?.elements) delete block.style.elements[field];
+      selectedElementField = '';
+      elementSelectionDefaults = {};
+      setSelectionKind('block');
+      renderAll();
+      markDirty(false);
+    };
     const renderElementInspector = (block = selectedBlock()) => {
       const def = block ? definitionFor(block.type) : null;
       const available = Boolean(block && selectedElementField && ((def?.fields || []).includes(selectedElementField) || (block.type === 'cover' && ['headline', 'date', 'guest'].includes(selectedElementField))));
@@ -1958,14 +2626,15 @@ document.addEventListener('DOMContentLoaded', () => {
       const layout = selectedElementLayout(false);
       elementInputs.forEach((input) => {
         const field = input.dataset.v56ElementField;
-        input.value = layout?.[field] ?? '';
+        const value = layout?.[field] ?? '';
+        input.value = ['x', 'y', 'width', 'fontSize', 'rotation'].includes(field) && Number.isFinite(Number(value)) ? String(Math.round(Number(value))) : value;
         if (field === 'fontFamily') input.style.fontFamily = window.AdanaElementRuntime?.fonts?.[input.value] || '';
       });
       elementOutputs.forEach((output) => {
         const field = output.dataset.v56OutputFor || '';
         const value = layout?.[field] ?? '';
         const numeric = Number(value);
-        output.textContent = `${Number.isFinite(numeric) ? Math.round(numeric * 100) / 100 : value}${output.dataset.suffix || ''}`;
+        output.textContent = `${Number.isFinite(numeric) ? Math.round(numeric) : value}${output.dataset.suffix || ''}`;
       });
     };
 
@@ -1996,7 +2665,11 @@ document.addEventListener('DOMContentLoaded', () => {
       if (decorationName) decorationName.textContent = String(selected.name || 'Ornamen');
       decorationInputs.forEach((input) => {
         const field = input.dataset.v54DecorationField;
-        input.value = selected[field] ?? '';
+        const value = selected[field] ?? '';
+        if (input.type === 'number' && Number.isFinite(Number(value))) {
+          const step = Number(input.step || 1);
+          input.value = String(step < 1 ? Math.round(Number(value) * 100) / 100 : Math.round(Number(value)));
+        } else input.value = value;
       });
       decorationOutputs.forEach((output) => {
         const field = output.dataset.v54OutputFor || '';
@@ -2060,7 +2733,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const suffix = output.dataset.suffix || '';
         const numeric = Number(value);
         output.textContent = Number.isFinite(numeric) ? `${Math.round(numeric * 100) / 100}${suffix}` : `${value}${suffix}`;
-      });      animationButtons.forEach((button) => button.classList.toggle('is-active', button.dataset.v50Animation === (block.style?.animation || 'fade-up')));
+      });
+      animationButtons.forEach((button) => button.classList.toggle('is-active', button.dataset.v50Animation === (block.style?.animation || 'fade-up')));
+      renderSlideTransitionInspector(block);
       if (backgroundPreview) {
         const imageUrl = String(block.style?.backgroundImage || '');
         backgroundPreview.classList.toggle('has-image', /^https?:\/\//i.test(imageUrl));
@@ -2165,10 +2840,103 @@ document.addEventListener('DOMContentLoaded', () => {
       const safeIndex = Math.max(minimumIndex, Math.min(requestedIndex, state.blocks.length));
       state.blocks.splice(safeIndex, 0, block);
       selectedUid = block.uid;
+      setSelectionKind('block');
       renderAll();
       layers?.querySelector(`[data-uid="${CSS.escape(String(block.uid))}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
       markDirty(true);
     };
+
+
+    const regionalPanel = root.querySelector('.nusantara-generator');
+    if (regionalPanel) {
+      const themes = JSON.parse(regionalPanel.querySelector('[data-nusantara-themes]').textContent);
+      const provinceInput = regionalPanel.querySelector('[data-nusantara-province]');
+      const colorInput = regionalPanel.querySelector('[data-nusantara-color]');
+      const traditionInput = regionalPanel.querySelector('[data-nusantara-tradition]');
+      const chosenTheme = () => themes.find((theme) => theme.id === provinceInput.value) || themes[0];
+      const updateProvince = () => {
+        const theme = chosenTheme();
+        colorInput.value = theme.style.accentColor;
+        regionalPanel.querySelector('[data-nusantara-traditions]').textContent = theme.scene?.label || theme.traditions;
+        const picture = regionalPanel.querySelector('[data-nusantara-poster]');
+        if (picture) { picture.src = theme.poster; picture.alt = theme.scene?.label || theme.province; }
+      };
+      provinceInput.addEventListener('change', updateProvince);
+      const savedScene = state.blocks.find(block => block.type === 'cover')?.style?.regionalScene;
+      const savedTheme = themes.find(theme => theme.style.regionalScene === savedScene);
+      if (savedTheme) provinceInput.value = savedTheme.id;
+      updateProvince();
+      const applyRegional = (generate) => {
+        const theme = chosenTheme();
+        if (!theme) return;
+        pushHistory();
+        if (generate) {
+          const types = ['cover', ...Array.from(regionalPanel.querySelectorAll('[data-nusantara-component]:checked'), (input) => input.value), 'footer'];
+          state.blocks = types.flatMap((type) => {
+            const existing = state.blocks.filter((block) => block.type === type);
+            if (existing.length) return existing;
+            const def = definitionFor(type);
+            return def ? [{ uid: newUid(), type, visible: true, content: deepClone(def.content || {}), style: deepClone(def.style || {}) }] : [];
+          });
+        }
+        const motion = regionalPanel.querySelector('[data-nusantara-motion]').value;
+        state.blocks.forEach((block) => {
+          block.style = { ...block.style, ...deepClone(theme.style), accentColor: colorInput.value, regionalMotion: motion };
+          if (block.type === 'footer' && theme.ending) Object.assign(block.style, deepClone(theme.ending));
+          if (block.type === 'cover') {
+            Object.assign(block.style, deepClone(theme.cover));
+            if (traditionInput.value.trim()) block.content.subtitle = traditionInput.value.trim();
+            block.style.frame.color = colorInput.value;
+
+          }
+          if (motion !== 'cinematic') {
+            block.style.cinematicParallax = 0;
+            block.style.ambientEffect = 'none';
+            block.style.decorations.forEach((decoration) => { decoration.animation = 'none'; });
+          }
+          if (motion === 'none') {
+            block.style.animation = 'none';
+            block.style.cinematicMotion = 'none';
+            block.style.slideTransition = 'none';
+            block.style.loaderStyle = 'none';
+            block.style.borderAnimation = 'none';
+            if (block.style.frame) block.style.frame.animation = 'none';
+            if (block.style.opening) block.style.opening.preset = 'none';
+            (block.style.mediaItems || []).forEach((item) => { item.animation = 'none'; });
+            Object.values(block.style.elements || {}).forEach((element) => {
+              if (element && typeof element === 'object') element.animation = 'none';
+            });
+          }
+        });
+        selectedUid = state.blocks[0]?.uid || '';
+        selectedDecorationId = '';
+        setSelectionKind('block');
+        renderAll();
+        markDirty(generate);
+        regionalPanel.querySelector('[data-nusantara-status]').textContent =
+          theme.province + (traditionInput.value.trim() ? ' · ' + traditionInput.value.trim() : '') +
+          ': ' + state.blocks.length + ' komponen siap diedit. Perubahan masuk antrean simpan.';
+      };
+      regionalPanel.querySelectorAll('[data-nusantara-layer]').forEach(button => button.addEventListener('click', () => {
+        const theme = chosenTheme();
+        const layer = theme.layers?.find(item => item.id === 'regional-' + button.dataset.nusantaraLayer);
+        const target = selectedBlock();
+        if (!layer || !target) return;
+        if ((target.style.decorations || []).length >= 24) {
+          regionalPanel.querySelector('[data-nusantara-status]').textContent = 'Komponen ini sudah memiliki 24 ornamen. Hapus satu ornamen sebelum menambahkan lagi.';
+          return;
+        }
+        pushHistory();
+        target.style.regionalScene = theme.scene.id;
+        target.style.regionalMotion ||= 'cinematic';
+        target.style.decorations ||= [];
+        target.style.decorations.push({ ...deepClone(layer), id: newUid(), width: 85, y: 78 });
+        renderAll(); markDirty(false);
+        regionalPanel.querySelector('[data-nusantara-status]').textContent = layer.name + ' ditambahkan ke komponen terpilih.';
+      }));
+      regionalPanel.querySelector('[data-nusantara-apply]').addEventListener('click', () => applyRegional(false));
+      regionalPanel.querySelector('[data-nusantara-generate]').addEventListener('click', () => applyRegional(true));
+    }
 
     const moveSelectedBy = (delta) => {
       const block = selectedBlock();
@@ -2213,6 +2981,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const index = state.blocks.findIndex((item) => item.uid === block.uid);
       state.blocks.splice(index, 1);
       selectedUid = state.blocks[Math.min(index, state.blocks.length - 1)]?.uid || state.blocks[0]?.uid || '';
+      selectedDecorationId = '';
+      selectedElementField = '';
+      setSelectionKind('block');
       renderAll();
       markDirty(true);
     };
@@ -2227,6 +2998,9 @@ document.addEventListener('DOMContentLoaded', () => {
       copy.content.title = `${copy.content.title || definitionFor(copy.type)?.title || 'Block'} — Salinan`;
       state.blocks.splice(index + 1, 0, copy);
       selectedUid = copy.uid;
+      selectedDecorationId = '';
+      selectedElementField = '';
+      setSelectionKind('block');
       renderAll();
       markDirty(true);
     };
@@ -2386,6 +3160,20 @@ document.addEventListener('DOMContentLoaded', () => {
       mediaUploadDrop.classList.remove('is-dragging');
       uploadMediaFiles(event.dataTransfer.files);
     });
+    ['dragenter', 'dragover'].forEach((type) => stage?.addEventListener(type, (event) => {
+      if (!hasBuilderImageDrop(event)) return;
+      event.preventDefault();
+      if (event.dataTransfer) event.dataTransfer.dropEffect = 'copy';
+      const targetUid = canvasTargetUid(event.clientX, event.clientY);
+      showCanvasDrop('media', 'Pasang gambar', targetUid ? 'Lepas untuk mengganti gambar block tujuan' : 'Lepas di canvas atau pilih block dulu');
+    }));
+    stage?.addEventListener('drop', (event) => {
+      if (!hasBuilderImageDrop(event)) return;
+      event.preventDefault();
+      event.stopPropagation();
+      handleCanvasImageDropFiles(event.dataTransfer?.files || [], '', event);
+    });
+
     root.querySelector('[data-v50-media-search]')?.addEventListener('input', (event) => {
       const query = event.target.value.trim().toLowerCase();
       mediaLibrary?.querySelectorAll('[data-v50-media-item]').forEach((item) => item.classList.toggle('is-hidden-by-search', query && !String(item.dataset.mediaName || '').toLowerCase().includes(query)));
@@ -2393,9 +3181,34 @@ document.addEventListener('DOMContentLoaded', () => {
     mediaLibrary?.addEventListener('click', (event) => {
       const item = event.target.closest('[data-v50-media-item]');
       if (!item) return;
+      const toggle = event.target.closest('[data-v67-media-menu-toggle]');
+      if (toggle) {
+        event.preventDefault();
+        event.stopPropagation();
+        const menu = item.querySelector('[data-v67-media-menu]');
+        const willOpen = Boolean(menu?.hidden);
+        closeMediaMenus(willOpen ? menu : null);
+        return;
+      }
+      const action = event.target.closest('[data-v67-media-use]')?.dataset.v67MediaUse;
+      if (action) {
+        event.preventDefault();
+        event.stopPropagation();
+        const url = item.dataset.mediaUrl || '';
+        const name = item.dataset.mediaName || 'Gambar';
+        closeMediaMenus();
+        if (action === 'background') applyMediaToSelected(url, false);
+        if (action === 'cover') applyMediaToSelected(url, true);
+        if (action === 'photo') root.dispatchEvent(new CustomEvent('adana:media-use-photo', { detail: { url, name } }));
+        if (action === 'decoration') setPendingDecoration({ url, name, defaults: {} });
+        return;
+      }
       if (event.target.closest('[data-v54-use-decoration]')) setPendingDecoration({ url: item.dataset.mediaUrl, name: item.dataset.mediaName || 'Ornamen upload', defaults: {} });
       else if (event.target.closest('[data-v50-set-cover]')) applyMediaToSelected(item.dataset.mediaUrl, true);
       else if (event.target.closest('[data-v50-use-media]')) applyMediaToSelected(item.dataset.mediaUrl, false);
+    });
+    root.addEventListener('click', (event) => {
+      if (!event.target.closest('[data-v50-media-item]')) closeMediaMenus();
     });
     decorationLibrary?.addEventListener('click', (event) => {
       const button = event.target.closest('[data-v54-add-decoration]');
@@ -2434,6 +3247,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!button) return;
       selectedDecorationId = button.dataset.v54SelectDecoration || '';
       selectedElementField = '';
+      setSelectionKind('decoration');
       renderDecorationInspector();
       postState();
     });
@@ -2477,6 +3291,7 @@ document.addEventListener('DOMContentLoaded', () => {
       pushHistory();
       block.style.decorations = (block.style.decorations || []).filter((item) => String(item.id) !== String(selectedDecorationId));
       selectedDecorationId = block.style.decorations[0]?.id || '';
+      setSelectionKind(selectedDecorationId ? 'decoration' : 'block');
       renderAll();
       markDirty(false);
     });
@@ -2555,6 +3370,7 @@ document.addEventListener('DOMContentLoaded', () => {
       selectedUid = chip.dataset.uid;
       selectedDecorationId = '';
       selectedElementField = '';
+      setSelectionKind('block');
       renderAll();
       revealSelectedInCanvas(20);
     });
@@ -2689,6 +3505,7 @@ document.addEventListener('DOMContentLoaded', () => {
       renderElementInspector();
       markDirty(false);
     }));
+    root.querySelector('[data-v67-delete-element]')?.addEventListener('click', deleteSelectedElement);
     root.querySelector('[data-v56-reset-element]')?.addEventListener('click', () => {
       const block = selectedBlock();
       if (!block?.style?.elements || !selectedElementField) return;
@@ -2902,6 +3719,85 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 80));
     window.addEventListener('message', (event) => {
       if (event.origin !== window.location.origin) return;
+      if (event.data?.type === 'adana-v67-block-action') {
+        const block = state.blocks.find((item) => String(item.uid) === String(event.data.uid || ''));
+        if (!block) return;
+        selectedUid = block.uid;
+        selectedDecorationId = '';
+        selectedElementField = '';
+        setSelectionKind('block');
+        const action = String(event.data.action || '');
+        if (action === 'duplicate') duplicateSelected();
+        if (action === 'delete') removeSelected();
+        if (action === 'clear-background') {
+          pushHistory();
+          block.style ||= {};
+          block.style.backgroundImage = '';
+          if (block.type === 'cover') state.basic.cover_photo = '';
+          renderAll();
+          markDirty(false);
+        }
+        return;
+      }
+      if (event.data?.type === 'adana-v67-background-change') {
+        const block = state.blocks.find((item) => String(item.uid) === String(event.data.uid || ''));
+        if (!block) return;
+        selectedUid = block.uid;
+        selectedDecorationId = '';
+        selectedElementField = '';
+        setSelectionKind('block');
+        if (event.data.phase === 'start') pushHistory();
+        block.style ||= {};
+        Object.assign(block.style, event.data.patch || {});
+        renderInspector();
+        if (event.data.phase === 'end') markDirty(false);
+        return;
+      }
+      if (event.data?.type === 'adana-v67-element-action') {
+        const block = state.blocks.find((item) => String(item.uid) === String(event.data.uid || ''));
+        const field = String(event.data.field || '');
+        if (!block || !window.AdanaElementRuntime?.fields.includes(field)) return;
+        selectedUid = block.uid;
+        selectedDecorationId = '';
+        selectedElementField = field;
+        setSelectionKind('element');
+        const action = String(event.data.action || '');
+        if (action === 'delete') {
+          deleteSelectedElement();
+          return;
+        }
+        if (action === 'font-smaller' || action === 'font-larger') {
+          pushHistory();
+          const layout = selectedElementLayout(true, elementSelectionDefaults);
+          const currentSize = Number(layout.fontSize) > 0 ? Number(layout.fontSize) : Number(elementSelectionDefaults.fontSize) || 16;
+          layout.fontSize = Math.max(6, Math.min(180, Math.round(currentSize) + (action === 'font-larger' ? 1 : -1)));
+          renderElementInspector(block);
+          markDirty(false);
+        }
+        return;
+      }
+      if (event.data?.type === 'adana-v67-decoration-action') {
+        const block = state.blocks.find((item) => String(item.uid) === String(event.data.uid || ''));
+        const decorationId = String(event.data.decorationId || '');
+        if (!block || !(block.style?.decorations || []).some((item) => String(item.id) === decorationId)) return;
+        selectedUid = block.uid;
+        selectedDecorationId = decorationId;
+        selectedElementField = '';
+        setSelectionKind('decoration');
+        renderDecorationInspector(block);
+        const selector = event.data.action === 'duplicate' ? '[data-v54-duplicate]' : event.data.action === 'delete' ? '[data-v54-delete]' : '';
+        if (selector) root.querySelector(selector)?.click();
+        return;
+      }
+      if (event.data?.type === 'adana-v66-file-drag') {
+        showCanvasDrop('media', 'Pasang gambar', 'Lepas pada block tujuan');
+        return;
+      }
+      if (event.data?.type === 'adana-v66-file-drop') {
+        if (event.data.photoId) return;
+        handleCanvasImageDropFiles(event.data.files || [], String(event.data.uid || ''));
+        return;
+      }
       if (event.data?.type === 'adana-v44-ready') {
         postState();
         revealSelectedInCanvas(100);
@@ -2910,6 +3806,7 @@ document.addEventListener('DOMContentLoaded', () => {
         selectedUid = String(event.data.uid || '');
         selectedDecorationId = '';
         selectedElementField = '';
+        setSelectionKind('block');
         elementSelectionDefaults = {};
         renderLayers();
         renderInspector();
@@ -2928,6 +3825,7 @@ document.addEventListener('DOMContentLoaded', () => {
         selectedUid = String(event.data.uid || '');
         selectedDecorationId = String(event.data.decorationId || '');
         selectedElementField = '';
+        setSelectionKind('decoration');
         elementSelectionDefaults = {};
         renderLayers();
         renderInspector();
@@ -2948,6 +3846,7 @@ document.addEventListener('DOMContentLoaded', () => {
         selectedUid = String(event.data.uid || '');
         selectedElementField = String(event.data.field || '');
         selectedDecorationId = '';
+        setSelectionKind('element');
         elementSelectionDefaults = event.data.defaults && typeof event.data.defaults === 'object' ? deepClone(event.data.defaults) : {};
         renderLayers();
         renderInspector();
@@ -2967,7 +3866,6 @@ document.addEventListener('DOMContentLoaded', () => {
         Object.assign(layout, event.data.patch || {});
         renderElementInspector(block);
         if (event.data.phase === 'end') markDirty(false);
-        else postState();
       }      if (event.data?.type === 'adana-v491-reorder') {
         moveUidRelativeTo(String(event.data.uid || ''), String(event.data.targetUid || ''), event.data.placement === 'before' ? 'before' : 'after');
       }
@@ -3026,11 +3924,16 @@ document.addEventListener('DOMContentLoaded', () => {
     window.AdanaBuilderBridge = {
       getState: () => state,
       selectedBlock,
-      selectBlock: (uid) => {
+      getSelectionKind: () => selectionKind,
+      setSelectionKind,
+      selectBlock: (uid, kind = 'block') => {
         if (!state.blocks.some((block) => String(block.uid) === String(uid))) return;
         selectedUid = String(uid);
-        selectedDecorationId = '';
-        selectedElementField = '';
+        if (kind === 'block') {
+          selectedDecorationId = '';
+          selectedElementField = '';
+        }
+        setSelectionKind(kind);
         elementSelectionDefaults = {};
         renderLayers();
         renderInspector();
@@ -3045,6 +3948,7 @@ document.addEventListener('DOMContentLoaded', () => {
       postState,
       setTab,
       setSidebarPanel,
+      uploadMediaFiles,
       newUid,
       saveNow,
     };
@@ -3674,70 +4578,6 @@ document.addEventListener('DOMContentLoaded', () => {
   form.addEventListener('input', update);
   form.addEventListener('change', update);
   update();
-})();
-
-/* Catalog invitation preview modal */
-(() => {
-  const modal = document.querySelector('[data-catalog-preview-modal]');
-  if (!modal) return;
-
-  const frame = modal.querySelector('[data-catalog-preview-frame]');
-  const workspace = modal.querySelector('[data-catalog-preview-workspace]');
-  const title = modal.querySelector('[data-catalog-preview-title]');
-  const address = modal.querySelector('[data-catalog-preview-address]');
-  const fullLink = modal.querySelector('[data-catalog-preview-full]');
-  const deviceButtons = [...modal.querySelectorAll('[data-catalog-preview-device]')];
-  let returnFocus = null;
-
-  const selectDevice = (device) => {
-    const allowed = ['desktop', 'tablet', 'mobile'];
-    const selected = allowed.includes(device) ? device : 'desktop';
-    workspace.dataset.device = selected;
-    deviceButtons.forEach((button) => button.setAttribute('aria-pressed', button.dataset.catalogPreviewDevice === selected ? 'true' : 'false'));
-  };
-
-  const closePreview = () => {
-    if (modal.hidden) return;
-    modal.hidden = true;
-    modal.setAttribute('aria-hidden', 'true');
-    document.body.classList.remove('has-catalog-preview');
-    frame.src = 'about:blank';
-    returnFocus?.focus();
-  };
-
-  document.addEventListener('click', (event) => {
-    const trigger = event.target.closest('[data-catalog-preview-open]');
-    if (!trigger) return;
-    const previewUrl = trigger.dataset.previewUrl;
-    if (!previewUrl) return;
-
-    event.preventDefault();
-    returnFocus = trigger;
-    title.textContent = trigger.dataset.previewTitle || 'Preview Undangan';
-    fullLink.href = trigger.dataset.previewFullUrl || previewUrl;
-    try {
-      const url = new URL(previewUrl, window.location.href);
-      address.textContent = url.pathname.split('/').filter(Boolean).slice(-2).join('/') || 'preview-undangan';
-    } catch (_) {
-      address.textContent = 'preview-undangan';
-    }
-    selectDevice(trigger.dataset.previewDevice || 'desktop');
-    workspace.classList.add('is-loading');
-    modal.hidden = false;
-    modal.setAttribute('aria-hidden', 'false');
-    document.body.classList.add('has-catalog-preview');
-    frame.src = previewUrl;
-    modal.querySelector('[data-catalog-preview-close]:not(.catalog-preview-backdrop)')?.focus();
-  });
-
-  modal.querySelectorAll('[data-catalog-preview-close]').forEach((button) => button.addEventListener('click', closePreview));
-  deviceButtons.forEach((button) => button.addEventListener('click', () => selectDevice(button.dataset.catalogPreviewDevice)));
-  frame.addEventListener('load', () => {
-    if (frame.src !== 'about:blank') workspace.classList.remove('is-loading');
-  });
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && !modal.hidden) closePreview();
-  });
 })();
 
 /* Searchable local music picker */

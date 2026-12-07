@@ -1,0 +1,259 @@
+{
+  "status": "restored-and-verified",
+  "session": "Codex-12 / 01a23a61-9f7b-7d30-96f6-176bff244b45",
+  "source_url": "https://indoinvite.com/khitanan-dan-aqiqah",
+  "excluded_other_session_ids": [
+    18,
+    22,
+    26,
+    32,
+    33,
+    35,
+    37,
+    44,
+    54,
+    58,
+    63,
+    69,
+    73,
+    78,
+    79,
+    91,
+    101,
+    108,
+    112,
+    113,
+    114,
+    127,
+    134,
+    161,
+    166,
+    191,
+    198,
+    393,
+    395,
+    406,
+    482,
+    483,
+    484,
+    485,
+    486,
+    487,
+    488,
+    489,
+    490,
+    492,
+    493,
+    494,
+    495,
+    496,
+    497,
+    498,
+    500,
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    515,
+    516,
+    517,
+    518,
+    519,
+    520,
+    521,
+    522,
+    523
+  ],
+  "templates": [
+    {
+      "source_id": 476,
+      "name": "Sonic-City",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1770446202.webp",
+      "preview_url": "https://indoinvite.com/s/488777/undangan/476?contoh=1",
+      "event_type": "khitanan",
+      "category": "modern"
+    },
+    {
+      "source_id": 461,
+      "name": "Plant-Zombie",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1764823637.webp",
+      "preview_url": "https://indoinvite.com/s/488777/undangan/461?contoh=1",
+      "event_type": "khitanan",
+      "category": "modern"
+    },
+    {
+      "source_id": 459,
+      "name": "New-Party",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1763706313.webp",
+      "preview_url": "https://indoinvite.com/s/488777/undangan/459?contoh=1",
+      "event_type": "khitanan",
+      "category": "modern"
+    },
+    {
+      "source_id": 454,
+      "name": "New-Sky",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1761547127.webp",
+      "preview_url": "https://indoinvite.com/s/488777/undangan/454?contoh=1",
+      "event_type": "khitanan",
+      "category": "modern"
+    },
+    {
+      "source_id": 451,
+      "name": "Fantasy-Green",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1760581331.webp",
+      "preview_url": "https://indoinvite.com/s/488777/undangan/451?contoh=1",
+      "event_type": "khitanan",
+      "category": "modern"
+    },
+    {
+      "source_id": 449,
+      "name": "Thinker-Bell",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1758613092.webp",
+      "preview_url": "https://indoinvite.com/s/488777/undangan/449?contoh=1",
+      "event_type": "khitanan",
+      "category": "modern"
+    },
+    {
+      "source_id": 448,
+      "name": "One-Piece",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1757898755.webp",
+      "preview_url": "https://indoinvite.com/s/488777/undangan/448?contoh=1",
+      "event_type": "khitanan",
+      "category": "modern"
+    },
+    {
+      "source_id": 444,
+      "name": "My-Melody",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1754705857.webp",
+      "preview_url": "https://indoinvite.com/s/488777/undangan/444?contoh=1",
+      "event_type": "khitanan",
+      "category": "modern"
+    },
+    {
+      "source_id": 456,
+      "name": "New-Arabic",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1761787280.webp",
+      "preview_url": "https://indoinvite.com/s/488777/undangan/456?contoh=1",
+      "event_type": "khitanan",
+      "category": "modern"
+    },
+    {
+      "source_id": 325,
+      "name": "Green-Cars-C",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/Green-Cars.jpg",
+      "preview_url": "https://indoinvite.com/s/488777/undangan/325?contoh=1",
+      "event_type": "khitanan",
+      "category": "modern"
+    },
+    {
+      "source_id": 301,
+      "name": "Customs-Anime-C",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Customs-Anime-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/301?contoh=1",
+      "event_type": "aqiqah",
+      "category": "modern"
+    },
+    {
+      "source_id": 294,
+      "name": "Happy-Football-C",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Happy-Football-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/294?contoh=1",
+      "event_type": "aqiqah",
+      "category": "modern"
+    },
+    {
+      "source_id": 237,
+      "name": "Creative-Rainbow",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1727839246.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/237?contoh=1",
+      "event_type": "aqiqah",
+      "category": "modern"
+    },
+    {
+      "source_id": 193,
+      "name": "Super-Football",
+      "thumbnail_url": "https://media.indoinvite.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1717071067.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/193?contoh=1",
+      "event_type": "aqiqah",
+      "category": "modern"
+    },
+    {
+      "source_id": 169,
+      "name": "Minimalist-BasketBall",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1715831594.png",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/169?contoh=1",
+      "event_type": "aqiqah",
+      "category": "modern"
+    },
+    {
+      "source_id": 61,
+      "name": "Pandora-Jungle",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Pandora-Jungle-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/61?contoh=1",
+      "event_type": "aqiqah",
+      "category": "modern"
+    },
+    {
+      "source_id": 60,
+      "name": "Honey-Momo",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Honey-Momo-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/60?contoh=1",
+      "event_type": "aqiqah",
+      "category": "modern"
+    },
+    {
+      "source_id": 144,
+      "name": "White-Arabic",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/White-Arabic.jpg",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/144?contoh=1",
+      "event_type": "aqiqah",
+      "category": "modern"
+    },
+    {
+      "source_id": 28,
+      "name": "Simple-Java",
+      "thumbnail_url": "https://indoinvite.com/nikah/theme/mini/new/Simple-Java-portrait.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/28?contoh=1",
+      "event_type": "aqiqah",
+      "category": "modern"
+    },
+    {
+      "source_id": 481,
+      "name": "Lentera-Taqwa",
+      "thumbnail_url": "https://sin1.contabostorage.com/2db3bf1e16cd47a08843bb881e39cce7:indoinvite-staging/indoinvite-staging/indoinvite-staging/nikah/upload/media/1770873980.webp",
+      "preview_url": "https://indoinvite.com/s/36769/undangan/481?contoh=1",
+      "event_type": "aqiqah",
+      "category": "modern"
+    }
+  ],
+  "replacements": [
+    {
+      "source_id": 345,
+      "replacement_id": 456,
+      "reason": "Required ornament https://indoinvite.com/nikah/template/pandora-rainbow/rainbow_top.png returns HTTP404."
+    }
+  ],
+  "verification": {
+    "staging_checks": 40,
+    "installed_preview_checks": 40,
+    "owner_personalization_checks": 20,
+    "php_tests": 23,
+    "php_assertions": 2680,
+    "apply_edit_save_rollback_templates": 40,
+    "invitation_fingerprints_equal": true,
+    "evidence": "storage/app/indoinvite-research/extra20/"
+  },
+  "replacement_manifest": "indoinvite-wedding-extra20-2026-12-03.json",
+  "active_batch": "resources/catalog/indoinvite/batch-extra-family-005.json",
+  "retained_alongside_wedding_addition": true
+}

@@ -1,0 +1,28 @@
+.km-lain { display: block; width: 100%; margin-top: 10px; padding: 10px; border: 1px solid; border-radius: 999px; background: transparent; color: inherit; font-size: 14px; opacity: 0.85; }
+.standalone-container { max-width: 400px; margin: 0px auto; padding: 3rem 1rem; }
+.darkMode #rsvp .modal-body, .darkMode #rsvp .modal-content { background-color: rgb(45, 45, 45); }
+.standalone-container .rsvp-terima { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 1.75rem 0.5rem 1.25rem; color: inherit; animation: 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0s 1 normal both running rsvp-terima-masuk; }
+.rsvp-terima__ikon { display: grid; place-items: center; width: 56px; height: 56px; margin-bottom: 1rem; border-radius: 50%; color: var(--rsvp-btn-text,#fff); background: var(--rsvp-btn,currentColor); box-shadow: 0 0 0 6px color-mix(in srgb,var(--rsvp-btn,currentColor) 18%,transparent); }
+.rsvp-terima__ikon svg { width: 26px; height: 26px; fill: none; stroke: currentcolor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.rsvp-terima__nama { margin: 0px 0px 0.2rem; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.7; }
+.rsvp-terima__judul { margin: 0px; font-size: 1.6rem; line-height: 1.25; font-family: var(--rsvp-btn-font,inherit); }
+.rsvp-terima__garis { display: block; width: 44px; height: 1px; margin: 0.9rem auto; background: currentcolor; opacity: 0.35; }
+.rsvp-terima__pesan { max-width: 30ch; margin: 0px; font-size: 0.95rem; line-height: 1.6; opacity: 0.85; }
+.standalone-container .rsvp-galat { margin: 0px 0px 0.9rem; padding: 0.6rem 0.9rem; border-radius: 10px; font-size: 0.88rem; color: inherit; background: rgba(217, 45, 32, 0.14); box-shadow: rgba(217, 45, 32, 0.45) 0px 0px 0px 1px inset; }
+@-webkit-keyframes rsvp-terima-masuk { 
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes rsvp-terima-masuk { 
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .standalone-container .rsvp-terima { animation: auto ease 0s 1 normal none running none; }
+}
+#card-rsvp { background: rgb(255, 255, 255); padding-top: 3rem; }
+.standalone-container #card-rsvp.cover { background: transparent; padding: 1.25rem 0.75rem 0.5rem; text-align: center; color: inherit; }
+.standalone-container #card-rsvp.cover h3 { font-size: 1.35rem; line-height: 1.3; color: inherit; margin: 0px 0px 1rem !important; }
+.standalone-container #card-rsvp.cover canvas { display: block; aspect-ratio: 1 / 1; margin: 0px auto 1rem; padding: 10px; background: rgb(255, 255, 255); border-radius: 14px; box-sizing: border-box; box-shadow: rgba(0, 0, 0, 0.08) 0px 2px 10px; width: min(220px, 72%) !important; height: auto !important; }
+.standalone-container #card-rsvp.cover p { margin: 0px 0px 0.35rem; color: inherit; }
+.standalone-container #card-rsvp.cover p:last-child { font-size: 11px; letter-spacing: 0.03em; opacity: 0.6; margin-bottom: 0px; }

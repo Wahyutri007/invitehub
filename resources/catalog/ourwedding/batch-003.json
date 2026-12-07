@@ -1,0 +1,503 @@
+[
+  {
+    "provider": "ourwedding",
+    "source_id": 1851601958,
+    "remote_id": "5ff8031150ce4331aec06a9a",
+    "source_slug": "black-gold",
+    "name": "Black & gold",
+    "event_type": "wedding",
+    "category": "elegan, dark, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/black-gold",
+    "preview_image": "assets/images/ourwedding/batch-003/1851601958.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 452957088,
+    "remote_id": "6088f18c4ec89e2a6771e367",
+    "source_slug": "elegant-leaves",
+    "name": "Elegant Leaves",
+    "event_type": "wedding",
+    "category": "elegan, floral, minimalis, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/elegant-leaves",
+    "preview_image": "assets/images/ourwedding/batch-003/452957088.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1139821014,
+    "remote_id": "5fd1a3d08086e82629f03768",
+    "source_slug": "gold-batik",
+    "name": "Gold Batik",
+    "event_type": "wedding",
+    "category": "adat, elegan, dark, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/gold-batik",
+    "preview_image": "assets/images/ourwedding/batch-003/1139821014.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1242009652,
+    "remote_id": "60726e79ca83c16fbadd4ef9",
+    "source_slug": "lilac-flower",
+    "name": "Lilac flower",
+    "event_type": "wedding",
+    "category": "floral, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/lilac-flower",
+    "preview_image": "assets/images/ourwedding/batch-003/1242009652.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1906324621,
+    "remote_id": "6066846fa2259d16d3f99285",
+    "source_slug": "vintage-flowers",
+    "name": "Vintage flowers",
+    "event_type": "wedding",
+    "category": "vintage, floral, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/vintage-flowers",
+    "preview_image": "assets/images/ourwedding/batch-003/1906324621.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1463593849,
+    "remote_id": "602a4909ff2c3802e2e7f302",
+    "source_slug": "garden-watercolor",
+    "name": "Garden Watercolor",
+    "event_type": "wedding",
+    "category": "floral, minimalis, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/garden-watercolor",
+    "preview_image": "assets/images/ourwedding/batch-003/1463593849.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1197646415,
+    "remote_id": "609200178bad673415a79fc2",
+    "source_slug": "arabian-gold-pattern",
+    "name": "Arabian Gold Pattern",
+    "event_type": "wedding",
+    "category": "islami, elegan, aqiqah, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/arabian-gold-pattern",
+    "preview_image": "assets/images/ourwedding/batch-003/1197646415.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1168673067,
+    "remote_id": "603607af5c353a11dab41cfe",
+    "source_slug": "aesthetic-tosca-flower",
+    "name": "Aesthetic Tosca Flower",
+    "event_type": "wedding",
+    "category": "floral, minimalis, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/aesthetic-tosca-flower",
+    "preview_image": "assets/images/ourwedding/batch-003/1168673067.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 2002664296,
+    "remote_id": "5fd9e167cae5f116b505e1fc",
+    "source_slug": "ecalyptus",
+    "name": "Ecalyptus",
+    "event_type": "wedding",
+    "category": "floral, minimalis, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/ecalyptus",
+    "preview_image": "assets/images/ourwedding/batch-003/2002664296.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 2128663608,
+    "remote_id": "606934dc3d02c061b0eb0adf",
+    "source_slug": "romantic-purple",
+    "name": "Romantic Purple",
+    "event_type": "wedding",
+    "category": "floral, elegan, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/romantic-purple",
+    "preview_image": "assets/images/ourwedding/batch-003/2128663608.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 262224869,
+    "remote_id": "6005632300776d17fe200b63",
+    "source_slug": "sakura-in-japan",
+    "name": "Sakura in japan",
+    "event_type": "wedding",
+    "category": "floral, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/sakura-in-japan",
+    "preview_image": "assets/images/ourwedding/batch-003/262224869.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1064964289,
+    "remote_id": "5fcba180ccef743af87be2b7",
+    "source_slug": "elegant-rose",
+    "name": "Elegant Rose",
+    "event_type": "wedding",
+    "category": "floral, elegan, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/elegant-rose",
+    "preview_image": "assets/images/ourwedding/batch-003/1064964289.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1850337947,
+    "remote_id": "5fb4cd3449a6993c3c3b6da9",
+    "source_slug": "brown-flower",
+    "name": "Brown Flower",
+    "event_type": "wedding",
+    "category": "floral, vintage, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/brown-flower",
+    "preview_image": "assets/images/ourwedding/batch-003/1850337947.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 980126743,
+    "remote_id": "65c0f125f28f724edbdd4545",
+    "source_slug": "olive-flowers-ornament",
+    "name": "Olive Flowers Ornament",
+    "event_type": "wedding",
+    "category": "floral, minimalis, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/olive-flowers-ornament",
+    "preview_image": "assets/images/ourwedding/batch-003/980126743.jpg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1023050110,
+    "remote_id": "5fbddd156dd8900889bf33bd",
+    "source_slug": "nice-flower",
+    "name": "Nice Flower",
+    "event_type": "wedding",
+    "category": "floral, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/nice-flower",
+    "preview_image": "assets/images/ourwedding/batch-003/1023050110.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1181697929,
+    "remote_id": "5ffea159540f575ac9e524d9",
+    "source_slug": "vintage-brown",
+    "name": "Vintage brown",
+    "event_type": "wedding",
+    "category": "vintage, elegan, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/vintage-brown",
+    "preview_image": "assets/images/ourwedding/batch-003/1181697929.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 763933848,
+    "remote_id": "5fb64b5da9a572661150acc8",
+    "source_slug": "tropical",
+    "name": "Tropical",
+    "event_type": "wedding",
+    "category": "floral, minimalis, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/tropical",
+    "preview_image": "assets/images/ourwedding/batch-003/763933848.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 951931302,
+    "remote_id": "5fb7ed770f06f7065132c1f5",
+    "source_slug": "pink-rose-gold",
+    "name": "Pink Rose Gold",
+    "event_type": "wedding",
+    "category": "floral, elegan, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/pink-rose-gold",
+    "preview_image": "assets/images/ourwedding/batch-003/951931302.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1081397032,
+    "remote_id": "610a87015e7e091b310308b2",
+    "source_slug": "minimalist-style",
+    "name": "Minimalist Style",
+    "event_type": "wedding",
+    "category": "minimalis, resmi, lamaran",
+    "source_url": "https://our-wedding.link/design/coba/minimalist-style",
+    "preview_image": "assets/images/ourwedding/batch-003/1081397032.jpeg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  },
+  {
+    "provider": "ourwedding",
+    "source_id": 1291585636,
+    "remote_id": "67a863f10057bec679f5a755",
+    "source_slug": "glass-wonder",
+    "name": "Glass Wonder",
+    "event_type": "wedding",
+    "category": "animasi, floral, elegan",
+    "source_url": "https://our-wedding.link/design/coba/glass-wonder",
+    "preview_image": "assets/images/ourwedding/batch-003/1291585636.jpg",
+    "preview_origin": "original-source-mockup",
+    "accent_color": "#8f7956",
+    "sections": {
+      "cover": {
+        "background_image": "",
+        "background_color": "#ffffff",
+        "text_color": "#212529",
+        "heading_color": "#212529",
+        "title_font_key": "serif",
+        "body_font_key": "sans",
+        "title_size": 40,
+        "layers": []
+      }
+    }
+  }
+]
+                                                                                                                                                                                                                                                                                                                                                         

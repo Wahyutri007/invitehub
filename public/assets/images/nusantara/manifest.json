@@ -1,0 +1,306 @@
+[
+  {
+    "id": "aceh",
+    "label": "Masjid Raya Baiturrahman",
+    "type": "mosque",
+    "accent": "#4d7063",
+    "paper": "#f6e9cf",
+    "terrain": "garden"
+  },
+  {
+    "id": "sumatera-utara",
+    "label": "Rumah Bolon dan Danau Toba",
+    "type": "bolon",
+    "accent": "#83524d",
+    "paper": "#f2e0c8",
+    "terrain": "lake"
+  },
+  {
+    "id": "sumatera-barat",
+    "label": "Rumah Gadang dan perbukitan Minangkabau",
+    "type": "gadang",
+    "accent": "#9a513f",
+    "paper": "#f3e2c4",
+    "terrain": "hill"
+  },
+  {
+    "id": "riau",
+    "label": "Istana Siak Sri Indrapura",
+    "type": "palace",
+    "accent": "#a58641",
+    "paper": "#f6ebce",
+    "terrain": "garden"
+  },
+  {
+    "id": "kepulauan-riau",
+    "label": "Masjid Penyengat dan pesisir Melayu",
+    "type": "penyengat",
+    "accent": "#b79946",
+    "paper": "#f6efd3",
+    "terrain": "sea"
+  },
+  {
+    "id": "jambi",
+    "label": "Menara Gentala Arasy dan Sungai Batanghari",
+    "type": "gentala",
+    "accent": "#9b7548",
+    "paper": "#f6e8ce",
+    "terrain": "river"
+  },
+  {
+    "id": "sumatera-selatan",
+    "label": "Jembatan Ampera dan Sungai Musi",
+    "type": "ampera",
+    "accent": "#a85546",
+    "paper": "#f5e6d0",
+    "terrain": "river"
+  },
+  {
+    "id": "bengkulu",
+    "label": "Benteng Marlborough",
+    "type": "fort",
+    "accent": "#896d63",
+    "paper": "#f5e5d4",
+    "terrain": "sea"
+  },
+  {
+    "id": "lampung",
+    "label": "Mahkota Siger dan bukit Lampung",
+    "type": "siger",
+    "accent": "#a58338",
+    "paper": "#faf0cf",
+    "terrain": "hill"
+  },
+  {
+    "id": "bangka-belitung",
+    "label": "Mercusuar Lengkuas dan batu granit",
+    "type": "lighthouse",
+    "accent": "#689493",
+    "paper": "#f3edda",
+    "terrain": "sea"
+  },
+  {
+    "id": "jakarta",
+    "label": "Monas dan atap rumah Betawi",
+    "type": "monas",
+    "accent": "#718463",
+    "paper": "#f3edda",
+    "terrain": "garden"
+  },
+  {
+    "id": "banten",
+    "label": "Menara Masjid Agung Banten",
+    "type": "banten",
+    "accent": "#7d8060",
+    "paper": "#f3ecdc",
+    "terrain": "garden"
+  },
+  {
+    "id": "jawa-barat",
+    "label": "Gedung Sate dan pegunungan Priangan",
+    "type": "sate",
+    "accent": "#667f74",
+    "paper": "#edf0dd",
+    "terrain": "hill"
+  },
+  {
+    "id": "jawa-tengah",
+    "label": "Stupa Borobudur",
+    "type": "borobudur",
+    "accent": "#998363",
+    "paper": "#f6eddd",
+    "terrain": "hill"
+  },
+  {
+    "id": "yogyakarta",
+    "label": "Tugu Yogyakarta dan pendopo Joglo",
+    "type": "tugu",
+    "accent": "#a0844b",
+    "paper": "#f8eecf",
+    "terrain": "garden"
+  },
+  {
+    "id": "jawa-timur",
+    "label": "Bromo dan gapura candi",
+    "type": "bromo",
+    "accent": "#8c7e78",
+    "paper": "#f4e8db",
+    "terrain": "volcano"
+  },
+  {
+    "id": "bali",
+    "label": "Candi Bentar dan Meru",
+    "type": "bali",
+    "accent": "#9c6b4a",
+    "paper": "#f8e8ce",
+    "terrain": "garden"
+  },
+  {
+    "id": "nusa-tenggara-barat",
+    "label": "Lumbung Sasak dan Rinjani",
+    "type": "sasak",
+    "accent": "#a08461",
+    "paper": "#f3e8d1",
+    "terrain": "hill"
+  },
+  {
+    "id": "nusa-tenggara-timur",
+    "label": "Rumah menara Sumba",
+    "type": "sumba",
+    "accent": "#a46f53",
+    "paper": "#f4e5ca",
+    "terrain": "hill"
+  },
+  {
+    "id": "kalimantan-barat",
+    "label": "Rumah Panjang",
+    "type": "panjang",
+    "accent": "#7c8056",
+    "paper": "#f1edd4",
+    "terrain": "forest"
+  },
+  {
+    "id": "kalimantan-tengah",
+    "label": "Rumah Betang",
+    "type": "betang",
+    "accent": "#947343",
+    "paper": "#f6ebcf",
+    "terrain": "forest"
+  },
+  {
+    "id": "kalimantan-selatan",
+    "label": "Rumah Bubungan Tinggi",
+    "type": "banjar",
+    "accent": "#8d7663",
+    "paper": "#f6e7d4",
+    "terrain": "river"
+  },
+  {
+    "id": "kalimantan-timur",
+    "label": "Rumah Lamin",
+    "type": "lamin",
+    "accent": "#688263",
+    "paper": "#eef0d9",
+    "terrain": "forest"
+  },
+  {
+    "id": "kalimantan-utara",
+    "label": "Rumah Baloy",
+    "type": "baloy",
+    "accent": "#6d8b83",
+    "paper": "#edf0e0",
+    "terrain": "forest"
+  },
+  {
+    "id": "sulawesi-utara",
+    "label": "Rumah Walewangko",
+    "type": "walewangko",
+    "accent": "#8d756c",
+    "paper": "#f6e9db",
+    "terrain": "hill"
+  },
+  {
+    "id": "gorontalo",
+    "label": "Rumah Dulohupa",
+    "type": "dulohupa",
+    "accent": "#a08a52",
+    "paper": "#f8efcf",
+    "terrain": "garden"
+  },
+  {
+    "id": "sulawesi-tengah",
+    "label": "Rumah Tambi",
+    "type": "tambi",
+    "accent": "#81716f",
+    "paper": "#f0e6db",
+    "terrain": "hill"
+  },
+  {
+    "id": "sulawesi-barat",
+    "label": "Perahu Sandeq",
+    "type": "sandeq",
+    "accent": "#688e94",
+    "paper": "#f1eedc",
+    "terrain": "sea"
+  },
+  {
+    "id": "sulawesi-selatan",
+    "label": "Rumah Tongkonan Toraja",
+    "type": "tongkonan",
+    "accent": "#975b48",
+    "paper": "#f3e4ca",
+    "terrain": "hill"
+  },
+  {
+    "id": "sulawesi-tenggara",
+    "label": "Banua Tada Buton",
+    "type": "buton",
+    "accent": "#9a8057",
+    "paper": "#f5e9d2",
+    "terrain": "sea"
+  },
+  {
+    "id": "maluku",
+    "label": "Baileo dan pesisir Maluku",
+    "type": "baileo",
+    "accent": "#668c89",
+    "paper": "#f2ecda",
+    "terrain": "sea"
+  },
+  {
+    "id": "maluku-utara",
+    "label": "Gamalama dan benteng Ternate",
+    "type": "ternate",
+    "accent": "#778862",
+    "paper": "#f2ebd5",
+    "terrain": "volcano"
+  },
+  {
+    "id": "papua",
+    "label": "Kampung dan Danau Sentani",
+    "type": "sentani",
+    "accent": "#678f82",
+    "paper": "#edf1dd",
+    "terrain": "lake"
+  },
+  {
+    "id": "papua-barat",
+    "label": "Rumah Kaki Seribu Arfak",
+    "type": "arfak",
+    "accent": "#7d8959",
+    "paper": "#f1edd3",
+    "terrain": "forest"
+  },
+  {
+    "id": "papua-barat-daya",
+    "label": "Gugusan karst Raja Ampat",
+    "type": "raja-ampat",
+    "accent": "#518d8a",
+    "paper": "#ecf0d9",
+    "terrain": "sea"
+  },
+  {
+    "id": "papua-tengah",
+    "label": "Danau Paniai dan perbukitan",
+    "type": "paniai",
+    "accent": "#86906c",
+    "paper": "#f2ead5",
+    "terrain": "lake"
+  },
+  {
+    "id": "papua-pegunungan",
+    "label": "Honai dan Lembah Baliem",
+    "type": "honai",
+    "accent": "#93775b",
+    "paper": "#f3e6cf",
+    "terrain": "hill"
+  },
+  {
+    "id": "papua-selatan",
+    "label": "Rumah Jeu dan tepian sungai Asmat",
+    "type": "jeu",
+    "accent": "#8e7954",
+    "paper": "#f2e8d1",
+    "terrain": "river"
+  }
+]

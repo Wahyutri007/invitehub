@@ -1,0 +1,2 @@
+<iframe class="invitation-section-embed" data-section-embed="{{ $uid }}" title="{{ $label }}" srcdoc="{{ $html }}" loading="{{ $cover ? 'eager' : 'lazy' }}" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-downloads allow-top-navigation-by-user-activation" referrerpolicy="same-origin" height="844"></iframe>
+@if($cover)<a href="#content" data-open-invite class="invitation-section-open-proxy" tabindex="-1" aria-hidden="true">Buka undangan</a>@endif

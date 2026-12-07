@@ -1,0 +1,65 @@
+.sz-hias:not(.is-editor), .sz-satin:not(.is-editor) { pointer-events: none; }
+.sz-satin { mask: url("/assets/templates/ourwedding/dbb0028dcb7c0a460819c389.png") center center / 100% 100% no-repeat; isolation: isolate; }
+.sz-satin::before { content: ""; position: absolute; inset: 0px; background: url("/assets/templates/ourwedding/d21d8f9074daee654f6fbc43.png") center center / 100% 100% no-repeat; mix-blend-mode: hard-light; opacity: 0.92; }
+.sz-satin-balik { transform: scaleX(-1); }
+.sz-foto-sampul img { animation: 18s ease-in-out 0s infinite alternate none running sz-napas; transform-origin: 50% 70%; }
+@keyframes sz-napas { 
+  0% { transform: scale(1.02); }
+  100% { transform: scale(1.09); }
+}
+.sz-tamu .gn-name { display: block; line-height: 1.12; letter-spacing: 0.03em; font-weight: 500 !important; }
+.sz-tombol-buka .obtn-widget { font-weight: 700 !important; font-size: 11px !important; letter-spacing: 0.2em !important; text-transform: uppercase !important; padding: 12px 28px !important; border-radius: 999px !important; background: transparent !important; border: 1px solid !important; box-shadow: none !important; }
+.sz-tombol-buka .obtn-widget:active { transform: scale(0.98); }
+.sz-lampu img { transform-origin: 50% 0px; animation: 6s ease-in-out 0s infinite normal none running sz-ayun; }
+@keyframes sz-ayun { 
+  0%, 100% { transform: rotate(-1.6deg); }
+  50% { transform: rotate(1.6deg); }
+}
+.sz-kala img { animation: 9s ease-in-out 0s infinite alternate none running sz-angin; transform-origin: 50% 100%; }
+@keyframes sz-angin { 
+  0% { transform: rotate(-2deg); }
+  100% { transform: rotate(2deg); }
+}
+.sz-lengkung { width: 300px !important; align-self: center; }
+.sz-lengkung::after { content: ""; position: absolute; left: 0px; right: 0px; top: 50%; height: 1px; background: linear-gradient(90deg, transparent, currentcolor 30%, currentcolor 70%, transparent); opacity: 0.45; }
+.sz-lengkung::before { content: ""; position: absolute; left: 50%; top: 50%; width: 7px; height: 7px; margin: -3.5px 0px 0px -3.5px; background: currentcolor; transform: rotate(45deg); }
+.sz-garis { width: 120px !important; align-self: center; }
+.sz-garis::after { content: ""; position: absolute; inset: 0px; background: currentcolor; opacity: 0.3; }
+.sz-jeda { opacity: 0; }
+.sz-foto-bulat .image-block { box-shadow: rgba(255, 255, 255, 0.55) 0px 0px 0px 6px, rgba(0, 0, 0, 0.35) 0px 14px 30px -14px; }
+.sz-foto-lengkung .image-block { border-radius: 120px 120px 0px 0px !important; }
+.sz-warna { box-shadow: rgba(0, 0, 0, 0.45) 0px 6px 14px -8px; border-radius: 50% !important; }
+.sz-kalender { align-self: stretch !important; }
+.sz-kalender .db-cal__title { font-size: 13px; letter-spacing: 0.3em; }
+.sz-acara::before { content: ""; position: absolute; inset: 34px 14px 148px; background: currentcolor; -webkit-mask-box-image-source: url("/assets/templates/ourwedding/5f0131fb4918aba18eb8b393.png"); -webkit-mask-box-image-slice: 205 fill; -webkit-mask-box-image-width: 64px; -webkit-mask-box-image-outset: initial; -webkit-mask-box-image-repeat: round; pointer-events: none; }
+.sz-acara::after { content: ""; position: absolute; inset: 86px 66px 200px; background: currentcolor; pointer-events: none; }
+.sz-acara { isolation: isolate; }
+.sz-acara::before, .sz-acara::after { z-index: -1; }
+.sz-waktu .text-block-wrap::before, .sz-merpati .text-block-wrap::before { content: ""; display: block; width: 40px; height: 40px; margin: 0px auto 6px; background: currentcolor; mask: var(--sz-ikon) center / contain no-repeat; }
+.sz-merpati .text-block-wrap::before { width: 54px; height: 54px; }
+.sz-ikon-cincin { --sz-ikon: url("/assets/templates/ourwedding/73833026d4a5a2a0768b0223.png"); }
+.sz-ikon-gelas { --sz-ikon: url("/assets/templates/ourwedding/2016b7a31e09f121324a765e.png"); }
+.sz-ikon-piring { --sz-ikon: url("/assets/templates/ourwedding/59f3420b95e5ce94c303cf6c.png"); }
+.sz-ikon-kue { --sz-ikon: url("/assets/templates/ourwedding/7c18318d5b1c6d9ca72e7d05.png"); }
+.sz-ikon-merpati { --sz-ikon: url("/assets/templates/ourwedding/04c9107bd8b3c0861112a6aa.png"); }
+.sz-tombol .btn-widget { height: 38px; align-items: center; justify-content: center; width: 100%; white-space: nowrap; box-sizing: border-box; font-weight: 700 !important; font-size: 10.5px !important; letter-spacing: 0.2em !important; text-transform: uppercase !important; padding: 0px 22px !important; border-radius: 999px !important; display: inline-flex !important; border: 1px solid !important; background: transparent !important; }
+.sz-tombol .btn-widget:active { transform: scale(0.98); }
+.sz-borang * { font-family: var(--rsvp-btn-font, inherit) !important; }
+.sz-ucapan * { font-family: var(--wish-btn-font, inherit) !important; }
+.sz-hadiah * { font-family: var(--gift-btn-font, inherit) !important; }
+.sz-borang, .sz-ucapan, .sz-hadiah { align-self: stretch !important; font-size: 13px; }
+.sz-borang input, .sz-borang select, .sz-borang textarea, .sz-hadiah input, .sz-hadiah select, .sz-hadiah textarea { background: transparent !important; border-width: 0px 0px 1px !important; border-style: none none solid !important; border-color: currentcolor !important; border-image: none !important; border-radius: 0px !important; color: inherit !important; font-size: 13px !important; }
+.sz-borang input::placeholder, .sz-borang textarea::placeholder, .sz-hadiah input::placeholder, .sz-hadiah textarea::placeholder { color: inherit !important; opacity: 0.6; }
+.sz-borang label, .sz-borang p, .sz-hadiah p, .sz-hadiah label { color: inherit !important; }
+.sz-ucapan input, .sz-ucapan textarea { background: rgba(255, 255, 255, 0.6) !important; border: 1px solid rgba(0, 0, 0, 0.12) !important; border-radius: 12px !important; color: inherit !important; font-size: 13px !important; }
+.sz-borang button, .sz-ucapan button, .sz-hadiah button { font-weight: 700 !important; font-size: 11px !important; letter-spacing: 0.18em !important; text-transform: uppercase !important; border-radius: 999px !important; }
+.sz-hadiah .gw__btn { color: rgba(0, 0, 0, 0.75) !important; }
+.sz-borang .custom-control-label::before { border-color: currentcolor !important; background-color: transparent !important; box-shadow: none !important; }
+.sz-borang .custom-control-input:checked ~ .custom-control-label::before { background-color: currentcolor !important; }
+.sz-ucapan b { font-weight: 700; font-size: 14px; letter-spacing: 0.04em; color: inherit; }
+.sz-ucapan .message-wish { border-radius: 14px !important; box-shadow: none !important; }
+.km { --km-paper: rgb(247, 243, 232) !important; --km-ink: rgb(46, 52, 37) !important; --km-accent: rgb(62, 70, 50) !important; --km-on-accent: rgb(243, 238, 223) !important; --km-line: rgba(62, 70, 50, 0.26) !important; --km-tint: rgb(236, 233, 220) !important; --km-mute: rgb(110, 114, 98) !important; }
+@media (prefers-reduced-motion: reduce) {
+  .animate__animated { animation: auto ease 0s 1 normal none running none !important; }
+  .sz-foto-sampul img, .sz-lampu img, .sz-kala img { animation: auto ease 0s 1 normal none running none !important; }
+}

@@ -1,0 +1,460 @@
+#welcome { position: relative; }
+#welcome .flowerGallery { top: 0px; }
+#welcome .wrapper .wishesOrnament img:nth-child(2) { left: 40px !important; bottom: 33px !important; }
+#welcome .wrapper .wishesOrnament img:nth-child(3) { bottom: 29px !important; left: 67% !important; }
+#welcome .wrapper .wishesOrnament img:nth-child(4) { bottom: -7px !important; left: 64% !important; }
+#welcome .wrapper .wishesOrnament img:first-child { bottom: -48px !important; width: 116px; }
+#welcome .wrapper .wishesOrnament img:last-child { bottom: -45px !important; width: 111px !important; }
+#welcome .wrapper .wishesOrnament img:nth-child(5) { bottom: -54px !important; width: 73px !important; }
+.treeCover { position: absolute; inset: 0px; z-index: 3; }
+.treeCover .orn-1 { position: absolute; top: 0px; left: -20%; animation-name: slidetoLeft; animation-duration: 2s; }
+.treeCover .orn-2 { position: absolute; top: 0px; right: -20%; animation-name: slidetoRight; animation-duration: 2s; }
+@keyframes slidetoLeft { 
+  0% { left: -20%; transform: scale(0.8) rotate(30deg); }
+  100% { top: -15%; left: -40%; transform: scale(0.8) rotate(0deg); }
+}
+@keyframes slidetoRight { 
+  0% { transform: scale(0.8) rotate(-30deg); right: -20%; }
+  100% { transform: scale(0.8) rotate(0deg); top: -15%; right: -40%; }
+}
+.coverFlowers { position: absolute; inset: 0px; overflow: hidden; }
+.coverFlowers img:first-child { bottom: -42px; z-index: 2; left: -16px; position: absolute; }
+.coverFlowers img:nth-child(2) { bottom: -16px; width: 207px; z-index: 3; left: calc(50% - 85px); transform: translateX(-50%); position: absolute; }
+.coverFlowers img:nth-child(3) { bottom: -29px; width: 119px; z-index: 4; left: 50%; transform: translateX(-50%); position: absolute; }
+.coverFlowers img:nth-child(4) { bottom: -16px; width: 207px; z-index: 5; left: calc(50% + 85px); transform: translateX(-50%); position: absolute; }
+.coverFlowers img:last-child { bottom: -42px; width: 162px; z-index: 2; right: -24px; position: absolute; transform: scaleX(-1); }
+#welcome .wrapper .wrap-overlay.top { border-radius: 150px; padding: 1rem; margin: 3% 7%; width: 86% !important; height: 96% !important; }
+#button-open { text-transform: capitalize; border-radius: 5px !important; }
+.new_premCover-top { padding: 1rem 0px !important; width: 100% !important; }
+.new_premCover-top #couple-name { margin-top: 1rem !important; margin-bottom: 0px !important; }
+#couple-name-wrap { font-family: "Cormorant Garamond"; }
+.new_premCover-top #wedding-of { font-size: 18px !important; margin-bottom: 20px !important; }
+.new_premCover-top #date-text { }
+.new_premCover-top .text-wrapper img { max-width: 205px; margin: 2rem auto; display: inherit; aspect-ratio: 3 / 4; object-fit: cover; border: 2px solid rgb(239, 233, 230); width: 67% !important; border-bottom-right-radius: inherit !important; border-bottom-left-radius: inherit !important; border-top-left-radius: 150px !important; border-top-right-radius: 150px !important; }
+.new_premCover-top .text-wrapper { text-align: center !important; }
+.invitation_to { background: radial-gradient(circle, rgb(255, 255, 255) 0%, rgba(105, 11, 11, 0) 85%); position: unset !important; }
+.invitation_to b { margin: 5px !important; }
+#separator { position: relative; background-color: rgb(239, 233, 230); background-image: url("/assets/templates/ourwedding/batch-002/fa05c7cc15642746053d8975.png"); background-size: cover; }
+.decorSeparator { position: absolute; inset: 0px; }
+.decorSeparator .chandelierRight { position: absolute; width: 158px; right: -20px; top: -20px; --animate-duration: 2.5s; visibility: hidden; }
+.decorSeparator .chandelierLeft { position: absolute; width: 158px; left: -20px; top: -20px; --animate-duration: 2.5s; visibility: hidden; }
+#widget { position: relative; width: 72%; margin: 6rem auto 0px; --animate-duration: 2.5s; visibility: hidden; padding: 2rem 0px; }
+#widget .box-separator { width: 100%; padding-top: 127%; position: relative; background: transparent; }
+.mobile #widget .separator-img, .style-mobile #widget .separator-img, .image-separator-background.mobile .item { position: absolute; top: 1.5%; left: 1.5%; right: 0px; border-radius: 50%; border: 1px solid rgb(90, 87, 78); width: 97% !important; height: 100% !important; }
+.style-mobile #widget .separator-img { height: 97% !important; }
+.style-mobile #owl-separator .owl-stage { height: 97%; }
+#widget .box-separator::before { content: ""; position: absolute; background-image: url("/assets/templates/ourwedding/batch-002/e0046ceb2be3495e991f7ea4.png"); background-size: cover; z-index: 3; inset: -5px -5px -26px; }
+#quote { position: relative; min-height: 300px; background-image: url("/assets/templates/ourwedding/batch-002/fa05c7cc15642746053d8975.png"); background-size: cover; padding: 0px 0px 3rem !important; }
+#quote .container { position: relative; }
+#quote .decorQuote { position: absolute; inset: 0px; }
+.decorQuote .orn-1 { position: absolute; left: -23px; width: 97px; top: 100px; z-index: 1; }
+.decorQuote .orn-2 { position: absolute; --animate-delay: 0.5s; left: -32px; width: 101px; top: 297px; z-index: 2; }
+.decorQuote .orn-3 { --animate-delay: 1s; position: absolute; left: -46px; width: 114px; top: 369px; z-index: 2; transform: rotate(130deg) scaleX(-1); }
+.decorQuote .orn-4 { position: absolute; right: -37px; width: 122px; top: 100px; z-index: 2; }
+.decorQuote .orn-5 { --animate-delay: 0.9s; position: absolute; right: -26px; width: 107px; top: 349px; z-index: 1; }
+.decorQuote .dividerQuote { position: absolute; right: 0px; width: 100%; bottom: 0px; left: 0px; z-index: 1; }
+.quotes { padding: 1rem 0px; font-family: "Cormorant Garamond"; width: calc(100% - 120px); margin: 0px auto; color: rgb(90, 87, 78) !important; font-size: 14px !important; font-weight: 500 !important; }
+.padding-balance { padding-left: 1rem !important; padding-right: 1rem !important; }
+#coupleProfile { background-image: url("/assets/templates/ourwedding/batch-002/fa05c7cc15642746053d8975.png"); background-size: cover; padding: 4rem 0px !important; }
+#coupleProfile.minimalis .grid-profile:first-child { grid-template-areas: "photoProfile photoProfile" "profileInfo profileInfo"; }
+#coupleProfile.minimalis .grid-profile { position: relative; padding-left: 2rem !important; padding-right: 2rem !important; align-self: end !important; grid-template-rows: 1fr !important; grid-template-columns: 1fr !important; }
+#coupleProfile .female { text-align: left !important; }
+.flowerProfile { position: absolute; inset: 0px; z-index: 3; }
+.flowerProfileBack { position: absolute; inset: 0px; }
+#coupleProfile.minimalis .grid-profile:last-child .imgWrapper .flowerProfileBack { transform: scaleX(-1); }
+#coupleProfile.minimalis .grid-profile:last-child .imgWrapper .flowerProfile { transform: scaleX(-1); }
+.flowerProfileBack::before { content: ""; width: 112px; height: 108px; top: -71px; right: -41px; background-image: url("/assets/templates/ourwedding/batch-002/5b898922aa376e6dbe38b8f3.png"); position: absolute; background-size: cover; animation: 2s ease-in-out 0s infinite alternate none running quoteOrn1 !important; }
+.flowerProfile .orn-1 { position: absolute; right: -91px; bottom: -77px; width: 168px; z-index: 3; }
+.flowerProfile .orn-2 { position: absolute; right: -100px; top: 49%; width: 122px; z-index: 0; --animate-delay: 0.5s; }
+.flowerProfile .orn-3 { position: absolute; right: -123px; top: 7%; width: 140px; z-index: 3; --animate-delay: 1s; }
+.flowerProfileBack .orn-4 { position: absolute; right: -98px; top: 0%; width: 108px; }
+#galleries .galleriSection { position: relative; padding: 1rem 2rem; }
+#galleries #owl-slider .item { height: 230px; }
+#coupleProfile.minimalis .imgWrapper { position: relative; margin-bottom: 4rem; width: 60% !important; padding-top: 86% !important; }
+#coupleProfile .grid-profile:last-child .imgWrapper { float: right; }
+#coupleProfile.minimalis .imgWrapper::after { content: ""; position: absolute; top: -5rem; transform: translateX(-50%); width: 130%; height: 142%; left: 50%; background-image: url("/assets/templates/ourwedding/batch-002/a3c5fddc61a736022b9b4f0f.png"); background-size: cover; z-index: 2; }
+#coupleProfile.minimalis .imgWrapper::before { content: " "; position: absolute; inset: 0px; background-image: url("/assets/templates/ourwedding/batch-002/a979586c409b81b3aa61e97c.png"); display: block; }
+#coupleProfile .call-name { font-size: 3rem; }
+#coupleProfile .grid-profile:first-child { margin-bottom: 3rem; margin-top: 3rem; }
+#coupleProfile .grid-profile:last-child { margin-top: 3rem; }
+#coupleProfile.minimalis .grid-profile:first-child .box { grid-area: photoProfile; width: 100%; }
+#coupleProfile.minimalis .grid-profile:last-child .box { grid-area: photoProfile; width: 100%; }
+#coupleProfile.minimalis .grid-profile:last-child { grid-template-areas: "photoProfile photoProfile" "profileInfo profileInfo"; }
+#coupleProfile .male { text-align: unset !important; }
+#coupleProfile .grid-profile .profil-info p { color: rgb(90, 87, 78); font-size: 14px !important; }
+#coupleProfile .grid-profile:last-child .profil-info p, #coupleProfile .grid-profile:last-child .profil-info h5 { text-align: right !important; }
+#coupleProfile .grid-profile:first-child .profil-info p, #coupleProfile .grid-profile:first-child .profil-info h5 { text-align: left !important; }
+#coupleProfile .grid-profile .profil-info { padding: 10px 0px !important; }
+#coupleProfile .grid-profile:first-child .profil-info { grid-area: profileInfo; }
+#coupleProfile .grid-profile .profil-info .instagram-profil b { color: rgb(109, 73, 63); font-size: 16px; }
+#coupleProfile .grid-profile .profil-info h5 b { font-family: dream_avenue; color: rgb(109, 73, 63); font-size: 34px; }
+#coupleProfile .grid-profile .profil-info h5 { margin: 1rem 0px; text-align: left; }
+#story { background-color: rgb(239, 233, 230); padding: 8rem 0px 4rem; min-height: 400px; position: relative; background-image: url("/assets/templates/ourwedding/batch-002/fa05c7cc15642746053d8975.png"); background-size: cover; }
+.storyDivider { transform: rotate(180deg); position: absolute; top: 0px; width: 140%; left: -20%; height: 200px; background-image: -webkit-radial-gradient(50% -50%, circle closest-corner, rgba(0, 0, 0, 0) 0px, rgba(0, 0, 0, 0) 100%, rgb(239, 233, 230) 56px, rgb(239, 233, 230) 57px); }
+.storyDivider svg { width: calc(100% + 1.3px); height: 80px; fill: rgb(239, 233, 230); }
+.storyDivider svg g { fill: rgb(239, 233, 230); }
+#story .chandelierStory { position: absolute; width: 141px; height: 150px; transform: translateX(-50%); left: 50%; background-image: url("/assets/templates/ourwedding/batch-002/d9b705bc826da402c5efb591.png"); top: 0px; background-size: cover; background-position: center bottom; background-repeat: repeat-x; }
+#story .card-photo .card-photo-text .card-photo-text-container { background: linear-gradient(0deg, rgba(239, 233, 230, 0.9) 34%, rgba(239, 233, 230, 0.5) 64%, rgba(239, 233, 230, 0.21) 86%, rgba(239, 233, 230, 0)); }
+.slider-story { min-height: 500px; }
+#story-slider { width: 80%; }
+#story-vertical .item-story-v .content-story-v .content-story-title { position: unset !important; line-height: 1 !important; margin-bottom: 1rem !important; font-family: dream_avenue !important; }
+#story-vertical .item-story-v .background-story-v { padding-top: 70% !important; border-top-left-radius: 50px !important; border-bottom-right-radius: 50px !important; }
+#story-vertical .item-story-v .background-story-v img { border-top-left-radius: 50px; border-bottom-right-radius: 50px; }
+#rsvp p { color: rgb(109, 73, 63); }
+#story-vertical { margin: auto; width: 70% !important; }
+.card-photo-wrapper { padding: 0px !important; }
+#story-vertical .item-story-v { max-height: 400px; overflow: scroll; margin-top: 0px !important; }
+#story-vertical .item-story-v .content-story-v { background-color: transparent !important; padding: 0px 1rem 1rem 0px !important; }
+#story-vertical .item-story-v .content-story-v .content-story { color: rgb(90, 87, 78) !important; }
+#coupleProfile h4 b { font-family: dream_avenue; }
+#coupleProfile .container { }
+.box-female { margin-bottom: 0px; }
+#coupleProfile p { margin: 0px; }
+.female .text-center p:nth-child(1) { text-transform: uppercase; }
+#story h1 { color: rgb(109, 73, 63); font-family: dream_avenue; font-size: 36px; }
+#story .container { padding: 1rem; }
+#galleries { padding-top: 1rem; position: relative; padding-bottom: 255px !important; }
+#galleries .decorGallery { position: absolute; left: 0px; bottom: -22px; right: 0px; }
+#galleries h1 { text-transform: capitalize; }
+#galleries .owl-carousel .owl-stage-outer { border-radius: 15px; }
+#galleries p { margin-bottom: 0px !important; }
+#galleries .quoteGalleries { width: 100%; position: relative; float: left; padding: 1.5rem 0px; }
+.flowerGallery { position: absolute; top: 0px; left: 0px; width: 100%; height: 100%; z-index: 4; }
+#story .flowerGallery img { bottom: -80px; }
+.flowerGallery img { position: absolute; max-width: 230px; animation: moveclouds calc(7s * var(--i)) linear infinite; z-index: 2; }
+@-webkit-keyframes moveclouds { 
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+#galleries .quoteGalleries .container { padding-top: 1rem; }
+#galleries .quoteGalleries .container p { color: rgb(90, 87, 78); font-size: 16px; padding: 0px !important; }
+.video { padding: 1rem 2rem; }
+.fitVids-wrapper iframe { border-radius: 15px; }
+#galleries .quoteGalleries h1 { color: rgb(109, 73, 63); margin: 3rem auto 0px; padding-top: 0px; padding-right: 1rem; padding-left: 1rem; font-family: dream_avenue; font-size: 36px; width: 80%; padding-bottom: 0px !important; }
+.quoteGalleries .ornGallery img { position: absolute; z-index: 3; width: 200px; top: -100px; }
+.quoteGalleries .ornGallery img:first-child { left: -100px; }
+.quoteGalleries .ornGallery img:last-child { right: -85px; transform: scaleX(-1); }
+#countdown { position: relative; background-image: url("/assets/templates/ourwedding/batch-002/fa05c7cc15642746053d8975.png"); background-size: cover; background-position: center center; min-height: 400px; padding: 5rem 0px 2rem !important; }
+#countdown.going_on { display: block !important; }
+#countdown .ornCountdown { position: absolute; inset: 0px; }
+.ornCountdown .orn-1 { position: absolute; right: -38px; top: -28px; width: 118px; }
+.ornCountdown .orn-2 { position: absolute; right: -44px; top: 107px; width: 80px; transform: rotate(-141deg); --animate-delay: 0.5s; }
+.ornCountdown .orn-3 { position: absolute; left: -66px; bottom: 123px; width: 150px; }
+.ornCountdown .orn-4 { position: absolute; left: -55px; bottom: 52px; width: 95px; --animate-delay: 0.5s; }
+#countdown ul li span b, #countdown li#days span { font-weight: 500; font-family: "Cormorant Garamond"; line-height: 1; color: rgb(90, 87, 78); margin-bottom: 5px; font-size: 25px !important; }
+#countdown #hours, #countdown #seconds { padding-right: 40px !important; }
+#countdown #days, #countdown #minutes { padding-left: 40px !important; }
+#countdown ul { background-image: url("/assets/templates/ourwedding/batch-002/2c8fda7878ac1d17e5395d1b.png"); background-size: contain; background-repeat: no-repeat; background-position: center center; height: 450px; padding-top: 45% !important; }
+#countdown li#days { font-size: 1em !important; display: inline-block !important; }
+#countdown li { border-radius: 5px; color: rgb(45, 45, 45); width: 50%; float: left; line-height: 1; padding: 10px !important; }
+#countdown li::before, #countdown li::after { content: ""; width: 50px; display: block; margin: 0px auto; height: 0px; border-bottom: 1px solid rgb(90, 87, 78); }
+#countdown li::before { margin-bottom: 7px; }
+#countdown li::after { margin-top: 7px; }
+#countdown li span { font-size: 20px !important; }
+#countdown ul li b { font-family: "Cormorant Garamond"; text-transform: capitalize; font-size: 14px; font-weight: 500; line-height: 1; color: rgb(90, 87, 78); display: block; }
+#countdown .tgl-acara { font-size: 18px; margin-bottom: 1rem; }
+#countdown h1 { font-size: 36px; margin: auto; font-family: dream_avenue; }
+#countdown.finish h1 { top: 0px; background-color: rgba(239, 233, 230, 0.57); }
+.card-photo .card-photo-text .card-photo-text-container .wish-from { font-family: dream_avenue; font-size: 30px; color: rgb(109, 73, 63); }
+#story .card-photo.no-image { background-image: url("/assets/templates/ourwedding/batch-002/c3b5358bd220e03d33f5c771.jpg") !important; background-size: cover !important; }
+#countdown .countdown-section, #countdown.going_on .event-going-on { z-index: 3; padding-top: 1.5rem; padding-bottom: 3.5rem; width: 359px; margin: auto; display: flex; flex-direction: column; justify-content: center; }
+#countdown.finish::before, #countdown.finish .dcrCount, #countdown.finish .dcrCount3, #countdown.finish .dcrCount2 { display: none; }
+.wrapBtn .btn { background-color: rgb(109, 73, 63); color: rgb(239, 233, 230); padding: 7px 15px; font-size: 12px; border-color: rgb(239, 233, 230); border-radius: 5px !important; }
+.wrapBtn .notif-wrap { margin-top: 10px; }
+.rundown { position: relative; border-bottom-right-radius: 85px; border-bottom-left-radius: 85px; background-color: rgb(239, 233, 230); background-image: url("/assets/templates/ourwedding/batch-002/fa05c7cc15642746053d8975.png"); background-size: contain; }
+#list-rundown { max-width: 400px; margin: auto; padding: 208px 0px 6rem; position: relative; }
+#list-rundown .row { position: relative; }
+.dcrBottomRundown { position: absolute; inset: 0px; }
+.dcrBottomRundown div { position: absolute; }
+.dcrBottomRundown .orn-1 { z-index: 3; left: 10px; width: 68px; bottom: 4rem; --animate-delay: 0.5s; }
+.dcrBottomRundown .orn-2 { z-index: 3; right: 10px; width: 68px; bottom: 4rem; --animate-delay: 0.5s; }
+.dcrBottomRundown .orn-3 { z-index: 3; right: 0px; width: 111px; bottom: 5rem; --animate-delay: 0.8s; }
+.dcrBottomRundown .orn-4 { z-index: 4; right: 6px; width: 211px; bottom: 3rem; }
+.dcrBottomRundown .orn-5 { z-index: 5; left: 10px; width: 211px; bottom: 1rem; }
+.dcrBottomRundown .orn-6 { z-index: 3; left: 42px; width: 66px; bottom: 6rem; --animate-delay: 0.8s; }
+.dcrBottomRundown .orn-7 { z-index: 3; left: 26%; width: 53px; bottom: 4rem; --animate-delay: 1s; }
+.wrapItemRundown:first-child .item-rundown .dcrList { display: none; }
+.dcrList, .dcrListTop { position: absolute; inset: 0px; overflow: visible; }
+.dcrList .orn-1 { position: absolute; right: 0px; width: 175px; top: -150px; z-index: 4; }
+.dcrList .orn-2 { position: absolute; left: 0px; width: 171px; top: -150px; z-index: 4; }
+.dcrListTop .orn-1 { position: absolute; left: -30px; width: 219px; top: -34px; z-index: 2; }
+.dcrListTop .orn-2 { position: absolute; right: -11px; width: 201px; top: -34px; z-index: 2; }
+.dcrListTop .orn-3 { position: absolute; right: 48%; transform: translateX(50%); width: 56px; top: -31px; z-index: 2; }
+.end-rundown { float: left; position: relative; background-color: rgb(239, 233, 230); background-image: url("/assets/templates/ourwedding/batch-002/fa05c7cc15642746053d8975.png"); background-size: contain; padding: 3rem 2.5rem 0px; }
+.end-rundown::before { content: " "; position: absolute; width: 100%; height: 75px; background-image: url("/assets/templates/ourwedding/batch-002/ff32e36847ef7eadb452d9da.png"); background-size: contain; background-repeat: repeat-x; }
+.end-rundown::before { top: -13px; right: 0px; }
+.end-rundown::after { bottom: -13px; left: 0px; }
+#adressWrapper .adress { border-radius: 1rem; padding-bottom: 1rem; }
+#adressWrapper::before { content: "Maps"; font-size: 34px; font-family: dream_avenue; text-align: center; display: block; margin-bottom: 1rem; color: rgb(109, 73, 63); }
+.google-maps { border-radius: 25px; border: 1px solid rgb(109, 73, 63); margin-bottom: 0px; }
+.wedding_address { color: rgb(90, 87, 78) !important; font-size: 14px; }
+#maps { margin-bottom: 2rem; padding: 5px !important; }
+#adressWrapper { padding: 4rem 0px 2rem; }
+.rsvpFlower { z-index: -1; width: 85%; position: absolute; right: 36px; top: -11rem; }
+#rsvp .will-join { color: rgb(109, 73, 63); border-bottom: 1px solid rgb(239, 233, 230) !important; }
+#rsvp .btn { background-color: rgb(239, 233, 230); border-color: rgb(109, 73, 63); border-radius: 5px; font-size: 14px; letter-spacing: 1px; color: rgb(90, 87, 78); position: relative; z-index: 99; }
+#rsvp .btn b { font-weight: 400; font-family: "Cormorant Garamond"; }
+#rsvp { padding: 6rem 1px 1px; position: relative; z-index: 1; min-height: 300px; overflow: hidden; margin-bottom: 1rem !important; }
+#live .btn, #pay .btn, .filterIgWrap .btn { position: relative; z-index: 9; background-color: rgb(239, 233, 230) !important; color: rgb(109, 73, 63) !important; }
+#live h1, #pay h1, .filterIgWrap h1 { text-align: center !important; }
+#live > div { background-color: rgb(198, 194, 188) !important; text-align: center !important; }
+#pay > div { background-color: rgb(198, 194, 188) !important; text-align: center; }
+.filterIgWrap section { background-color: rgb(198, 194, 188) !important; text-align: center; }
+.rsvp-group-decor { position: absolute; width: 100%; left: 0px; top: 0px; }
+.rsvp-group-decor div { position: absolute; }
+.rsvp-group-decor div img { transform: scale(0.4); transform-origin: 0px 0px; max-width: none !important; }
+.decor-rsvp-one { left: -16%; top: 0px; }
+.decor-rsvp-two { left: 13%; top: -30px; }
+.decor-rsvp-third { left: 55%; top: -30px; }
+.decor-rsvp-four { top: 10px; left: 85%; z-index: 6; }
+.decor-rsvp-five { top: 16px; left: 78%; z-index: 5; }
+.rsvpWrapper { float: left; width: calc(100% + 5rem); margin-left: -2.5rem; background-color: rgb(198, 194, 188); border-top-right-radius: 190px; border-top-left-radius: 190px; border-top: 1px solid rgb(109, 73, 63); position: relative; padding-bottom: 3rem !important; }
+#rsvp .text-center { border-color: rgb(109, 73, 63); font-size: 14px; padding: 1rem; text-align: center; min-height: 200px; display: flex; flex-direction: column; justify-content: center; overflow: hidden; position: relative; }
+#wrapping-bottom .list-extra-feature { position: relative; }
+.list-extra-feature > div, .list-extra-feature > section { position: relative; }
+.list-extra-feature > div::before, .list-extra-feature > section::before { content: ""; background-image: url("/assets/templates/ourwedding/batch-002/a34bc6219d754c6546e44dd7.png"); position: absolute; width: 408px; height: 401px; background-size: cover; transform: scale(0.4); transform-origin: 0px 115%; left: -5%; bottom: 0px; z-index: 1; }
+.list-extra-feature:nth-child(2n) > div::before { transform: scaleX(-1) scale(0.4); left: 111% !important; }
+#instagram-filter::before { }
+.rsvp-background-top { position: absolute; transform-origin: 0px 0px; top: -11px; left: 50%; transform: translateX(-50%); width: 115px; }
+.rsvp-background-left { width: 115px; position: absolute; transform-origin: 0px 0px; transform: translateX(-50%); left: 0px; top: 32%; z-index: 1; }
+.rsvp-background-bottom { position: absolute; transform-origin: 0px 0px; transform: translateX(50%); right: 0px; bottom: 11px; width: 115px; }
+#rsvp .text-center::before { content: "RSVP"; font-size: 34px; font-family: "Cormorant Garamond"; color: rgb(109, 73, 63); margin-bottom: 10px; display: block; }
+#bottom-rundown p { margin-top: 1rem; color: rgb(109, 73, 63); }
+#bottom-rundown { margin-top: 0px !important; }
+#also_inviting li { font-family: "Cormorant Garamond"; color: rgb(109, 73, 63); }
+#weddingDetail { padding-bottom: 0px !important; padding-top: 0px; }
+#live .container, #instagram-filter, #pay .cover { width: 90%; margin: auto 5%; border: 1px solid rgb(109, 73, 63); border-radius: 10px; padding: 2rem !important; }
+#live { background-color: transparent; }
+#live .container p, #instagram-filter p, #pay .cover p { position: relative; z-index: 9; text-align: center !important; }
+#live, .filterIgWrap, #pay { padding-bottom: 2rem; }
+#pay { width: 100%; }
+#wraping-bottom { position: relative; width: 100%; float: left; padding: 3rem 0px; background-color: rgb(239, 233, 230); background-image: url("/assets/templates/ourwedding/batch-002/fa05c7cc15642746053d8975.png"); background-size: contain; background-position: center bottom; }
+#wraping-bottom .treeGallery2 { position: absolute; bottom: 10px; right: -175px; transform: rotate(26deg) scaleX(-1); width: 300px; }
+#live .container h1, #instagram-filter h1, #pay .cover h1 { margin-bottom: 1rem; font-size: 26px; border-bottom: 1px solid rgb(109, 73, 63); padding-bottom: 1rem; font-style: italic; font-family: "Cormorant Garamond" !important; text-align: center !important; }
+.btn-lokasi { margin-top: 1rem; border-color: rgb(109, 73, 63) !important; color: rgb(109, 73, 63) !important; }
+.btn-lokasi.rounded-pill { border-radius: 5px !important; }
+#live .btn, #instagram-filter .btn, #pay .btn { width: 100% !important; border-radius: 5px !important; }
+#pay, .filterIgWrap { float: left; }
+.filterIgWrap { width: 100%; }
+#instagram-filter { margin-bottom: 0px !important; }
+#instagram-filter .btn { background-color: rgb(109, 73, 63); border-color: rgb(109, 73, 63); border-radius: 50px; color: rgb(239, 233, 230); }
+#wishes { padding: 5rem 0px; position: relative; background-image: url("/assets/templates/ourwedding/batch-002/c3ecd4e0dcdd2d5e51db48e2.png"); background-size: cover; overflow: visible; border-bottom: 2px solid rgb(109, 73, 63); }
+.divider-wishes { position: absolute; z-index: 2; width: 100%; height: 150px; top: -1px; left: 0px; }
+#wishes .cover { width: 90%; margin: 0px 5%; background-color: transparent; padding: 10px; position: relative; z-index: 1; }
+.moment-list { padding: 0px !important; }
+.wish_noimage_wrap.bubble-chat { padding: 3rem 1rem; position: relative; z-index: 1; border-radius: 15px; background: inherit !important; }
+.wrapper-moment { position: relative; padding-top: 10px; }
+.wrapper-moment .moment-list { float: none !important; }
+.wrapper-moment::before { content: ""; position: absolute; background: inherit; z-index: -1; inset: 0px; box-shadow: rgba(255, 255, 255, 0.2) 0px 0px 2000px inset; filter: blur(2px); border-radius: 15px; backdrop-filter: blur(1px) !important; }
+.wish_noimage_wrap { margin: 0px !important; }
+#wishes .cover .cover { border: 0px !important; background-color: transparent !important; width: 100% !important; margin: 0px !important; }
+#wishes .avatar-item { font-family: dream_avenue; color: rgb(255, 255, 255); border-right: 1px solid rgb(255, 255, 255); border-radius: 0px; background-color: transparent !important; }
+#wishes .message-wish { background-color: transparent !important; box-shadow: none; }
+#wishes .message-wish p b { color: rgb(255, 255, 255) !important; text-transform: uppercase; }
+#wishes .message-wish p { color: rgb(255, 255, 255) !important; }
+.message-wish .arrow-left { display: none; }
+#section-bottom { overflow: visible !important; }
+.wish_noimage_wrap .item-wish .col-2, wish_noimage_wrap .item-wish .col { align-self: center; }
+.wishes input, .wishes textarea, .wishes .custom-file { border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important; background-color: rgba(109, 73, 63, 0.5) !important; color: rgb(198, 194, 188) !important; }
+.wishes input::placeholder, .wishes textarea::placeholder, .wishes .custom-file-label { color: rgb(239, 233, 230) !important; }
+.wishes .btn { color: rgb(109, 73, 63) !important; background-color: rgba(239, 233, 230, 0.8) !important; }
+.wishes { position: relative; padding: 1rem !important; }
+.wishes p { color: rgb(255, 255, 255); }
+.wishes::before { content: ""; position: absolute; inset: 0px; z-index: -1; box-shadow: rgba(255, 255, 255, 0.2) 0px 0px 2000px inset; filter: blur(2px); border-radius: 15px; backdrop-filter: blur(1px) !important; }
+#wishes .cover .cover { padding: 1rem 0px !important; }
+.couple-separator-and h1 { margin: 2rem 0px; }
+#footer { background-color: rgb(198, 194, 188); padding: 5rem 1rem !important; }
+#wishes h1 { margin-top: 2rem; text-transform: capitalize; font-family: dream_avenue; color: rgb(239, 233, 230); font-size: 36px; }
+.wishesOrnament { position: absolute; inset: 0px; z-index: 1; }
+.wishesOrnament img:first-child { position: absolute; bottom: -18px; z-index: 4; width: 93px; right: -20px; animation: 2.2s ease-in-out 0s infinite alternate none running miniFlowerAnimation !important; }
+.wishesOrnament img:nth-child(2) { position: absolute; bottom: 7px; left: 32%; width: 70px; z-index: 3; animation: 2s ease-in-out 0s infinite alternate none running miniFlowerAnimation !important; }
+.wishesOrnament img:nth-child(3) { position: absolute; bottom: 14px; left: 62%; width: 70px; z-index: 3; animation: 2.2s ease-in-out 0s infinite alternate none running miniFlowerAnimation !important; }
+.wishesOrnament img:nth-child(4) { position: absolute; bottom: 42px; left: 53%; width: 63px; z-index: 3; animation: 2s ease-in-out 0s infinite alternate none running miniFlowerAnimation !important; }
+.wishesOrnament img:nth-child(5) { position: absolute; bottom: 30px; left: 20%; width: 65px; z-index: 3; }
+.wishesOrnament img:last-child { position: absolute; bottom: -12px; left: -17px; width: 98px; z-index: 4; animation: 2.2s ease-in-out 0s infinite alternate none running miniFlowerAnimation !important; }
+.item-rundown { position: relative; z-index: 0; display: flex; flex-direction: column; justify-content: center; height: 100%; margin: 0px auto !important; padding: 1rem 63px !important; }
+.item-rundown:last-child { padding: 1rem 63px 3rem !important; }
+.wrapItemRundown { width: 100%; background-image: url("/assets/templates/ourwedding/batch-002/69ce2d83ffe1d1e803244f0e.png"); background-size: 100% auto; background-position: center center; background-repeat: repeat-y; position: relative; }
+.wrapItemRundown:first-child::before { content: ""; position: absolute; background-image: url("/assets/templates/ourwedding/batch-002/9bb71de3eedc370e21af028b.png"); background-size: 100% auto; background-position: center center; bottom: 83%; left: -2px; width: 100%; padding-bottom: 71%; background-repeat: no-repeat; }
+.schedule_location { position: relative; z-index: 99; }
+.item-rundown h1 { border-bottom: 1px solid rgb(90, 87, 78); width: fit-content; margin: 0rem auto 2rem; line-height: 2; font-size: 34px; font-style: italic; font-family: "Cormorant Garamond" !important; }
+.item-rundown .akad_date, .item-rundown .resepsi_date, .item-rundown .schedule_date { font-size: 18px; text-transform: uppercase; padding: 0px 10px; }
+.item-rundown .akad_address, .item-rundown .resepsi_address, .item-rundown .schedule_address { padding: 0px 10px; font-size: 14px; }
+.item-rundown .btn { position: relative; z-index: 9; border-radius: 5px !important; }
+.instagram-profil { text-transform: uppercase; }
+.wishes .btn { border-radius: 5px !important; }
+#moment-wishes .item { border-radius: 1rem; height: 250px !important; }
+#moment-wishes .item .img-wrap { border-radius: 1rem; }
+#moment-wishes .item .img-wrap .text-wrap .text-container { border-bottom-left-radius: 1rem; border-bottom-right-radius: 1rem; background: linear-gradient(0deg, rgba(255, 255, 255, 0.9) 34%, rgba(255, 255, 255, 0.53) 64%, rgba(255, 255, 255, 0.216) 86%, rgba(255, 255, 255, 0) 100%) !important; padding: 1rem !important; }
+#moment-wishes .item .img-wrap .text-wrap { padding: 0px; }
+#moment-wishes .item .img-wrap, #moment-wishes .item .img-wrap .text-wrap .text-container h4, .text-wrap .text-container h4 b { font-size: 20px; font-family: dream_avenue; margin-right: 10px; }
+#moment-wishes .item .img-wrap .text-wrap .text-container h4 { display: inline-block; }
+#moment-wishes .item .img-wrap .text-wrap .text-container svg { font-size: 20px; display: inline-block; position: unset; }
+#moment-wishes .item .img-wrap .text-wrap .text-container p { color: rgb(0, 0, 0); font-size: 12px; }
+.is_preview .wow { visibility: visible !important; }
+#button-open { z-index: 999999; }
+@-webkit-keyframes slideInUpCustom { 
+  0% { transform: rotate(130deg) scaleX(-1) translateY(50px); }
+  100% { transform: rotate(130deg) scaleX(-1) translateY(0px); }
+}
+@keyframes slideInUpCustom { 
+  0% { transform: rotate(130deg) scaleX(-1) translateY(50px); }
+  100% { transform: rotate(130deg) scaleX(-1) translateY(0px); }
+}
+.animate__slideInUpCustom { animation-name: slideInUpCustom; }
+@-webkit-keyframes slideInRightCustom { 
+  0% { transform: translateX(100%); visibility: visible; }
+  100% { transform: translateX(0px); }
+}
+@keyframes slideInRightCustom { 
+  0% { transform: scaleX(-1) translateX(100%); }
+  100% { transform: scaleX(-1) translateX(0px); }
+}
+.animate__slideInRightCustom { animation-name: slideInRightCustom !important; }
+@-webkit-keyframes slideInRightCount { 
+  0% { transform: rotate(-141deg) translateX(-100%); }
+  100% { transform: rotate(-141deg) translateX(0px); }
+}
+@keyframes slideInRightCount { 
+  0% { transform: rotate(-141deg) translateX(-100%); }
+  100% { transform: rotate(-141deg) translateX(0px); }
+}
+.animate__slideInRightCount { animation-name: slideInRightCount; }
+@-webkit-keyframes slideInUpStory { 
+  0% { transform: translate(-50%, 100%); }
+  100% { transform: translate(-50%, 100%); }
+}
+@keyframes slideInUpStory { 
+  0% { transform: translate(-50%, 100%); }
+  100% { transform: translate(-50%, 100%); }
+}
+.animate__slideInUpStory { animation-name: slideCountFlower; }
+@-webkit-keyframes slideTree { 
+  0% { right: -120px; visibility: visible; }
+  100% { right: -85px; }
+}
+@keyframes slideTree { 
+  0% { right: -120px; visibility: visible; }
+  100% { right: -85px; }
+}
+.animate__slideTree { animation-name: slideTree; }
+@-webkit-keyframes treeCoverSliding { 
+  0% { right: -120px; visibility: visible; }
+  100% { right: -85px; }
+}
+@keyframes treeCoverSliding { 
+  0% { right: -120px; visibility: visible; }
+  100% { right: -85px; }
+}
+.animate__slideTree { animation-name: treeCoverSliding; }
+.desktop .content-layout #quote .container { min-height: 500px; display: flex; }
+.animation-flower { animation: 2s ease-in-out 0s infinite alternate none running quoteOrn1 !important; }
+.animation-countdown-flower { animation: 2s ease-in-out 0s infinite alternate none running countdownAnim !important; }
+@keyframes quoteOrn1 { 
+  0% { transform: rotate(3deg); }
+  100% { transform: rotate(-3deg); }
+}
+@keyframes coverOrn { 
+  0% { transform: rotate(3deg) scaleX(-1); }
+  100% { transform: rotate(-3deg) scaleX(-1); }
+}
+@keyframes countdownAnim { 
+  0% { transform: rotate(-144deg); }
+  100% { transform: rotate(-137deg); }
+}
+@keyframes miniFlowerAnimation { 
+  0% { transform: rotateZ(-5deg); }
+  100% { transform: rotateZ(5deg); }
+}
+@keyframes quoteOrnDown { 
+  0% { transform: scaleY(-1) rotate(-36deg); }
+  100% { transform: scaleY(-1) rotate(-26deg); }
+}
+.animation-couple-flower { animation: 2.7s ease-in-out 1s infinite alternate none running quoteOrn2 !important; }
+.animation-tree-left { animation: 2.8s ease-in-out 3s infinite alternate none running quoteOrn2 !important; }
+.animation-tree-right { animation: 2.5s ease-in-out 0s infinite alternate none running movingTree !important; }
+@keyframes quoteOrn2 { 
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(10deg); }
+}
+@keyframes quoteOrn3 { 
+  0% { transform: rotate(142deg); }
+  100% { transform: rotate(128deg); }
+}
+@keyframes movingTree { 
+  0% { transform: scaleX(-1) rotate(0deg); }
+  100% { transform: scaleX(-1) rotate(-10deg); }
+}
+@keyframes upDown { 
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+@keyframes zoomOut { 
+  0% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+.animated_zoomUp { animation: auto ease 0s 1 normal none running zoomUp; }
+@keyframes zoomUp { 
+  0% { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+.initial-quote { text-align: center; margin-bottom: -40px; padding-top: 70px; }
+.initial-quote #initial-name { font-size: 3rem; font-family: dream_avenue; color: rgb(109, 73, 63); }
+.initial-quote #initial-name span:first-child { top: -30px; left: 7px; position: relative; }
+.initial-quote #initial-name span::before { transform: scale(0.4); width: 192px; height: 91px; content: ""; background-size: cover; position: absolute; background-image: url("/assets/templates/ourwedding/batch-002/e3de0cd0173c1e0948fd83f3.png"); right: -20px; top: -10px; }
+.initial-quote #initial-name span:last-child::before { transform: scaleX(-1) scale(0.4); left: -20px; top: -35px; }
+.initial-quote #initial-name span:last-child { right: 7px; position: relative; }
+.candle { opacity: 0.65; width: 34px; margin: 30px auto 0px; height: 80%; align-self: flex-end; position: absolute; animation: 1s ease 0s infinite normal none running blink; }
+.orn-4 .candle { transform: scale(0.25); transform-origin: 94px -80px; }
+.candle.lamp { transform: scale(0.1); }
+.candle.lamp.for-9 { left: 80%; top: -5%; animation-duration: 2.9s; opacity: 0.3; }
+.candle.lamp.for-8 { left: 71%; top: -9%; animation-duration: 2.7s; opacity: 0.3; }
+.candle.lamp.for-7 { left: 69%; top: -22%; animation-duration: 2.8s; opacity: 0.3; }
+.candle.lamp.for-6 { left: 55%; top: -28%; animation-duration: 2.4s; opacity: 0.3; }
+.candle.lamp.for-5 { left: 51%; top: -9%; animation-duration: 2.6s; opacity: 0.3; }
+.candle.lamp.for-4 { left: 27%; top: -9%; animation-duration: 2.9s; opacity: 0.3; }
+.candle.lamp.for-3 { left: 22%; top: -28%; animation-duration: 2.7s; opacity: 0.3; }
+.candle.lamp.for-2 { left: 9%; top: -22%; animation-duration: 2.8s; opacity: 0.3; }
+.candle.lamp.for-1 { left: 6%; top: -9%; animation-duration: 2.4s; opacity: 0.3; }
+.candle.lamp.for-0 { left: -3%; top: -5%; animation-duration: 2.6s; opacity: 0.3; }
+.orn-1 .candle { transform: scale(0.25); transform-origin: 54px -82px; }
+.flame { width: 20px; height: 150px; margin: 0px auto; position: relative; animation: 5s ease 0s infinite normal none running move, 5s ease 0s infinite normal none running move-left; transform-origin: 50% 90%; }
+.flame .top { width: 20px; height: 100%; position: absolute; top: 0px; left: 0px; background: white; border-radius: 500% 500% 50px 50px; transform: skewY(-10deg); box-shadow: white 0px 0px 0px 3px, white 0px -20px 1px 4px, gold 0px -25px 2px 3px, rgb(255, 106, 0) 0px -30px 5px 4px, rgb(255, 106, 0) 0px 0px 150px 10px, white 0px -10px 2px 4px, white 0px -5px 3px 3px; animation: 2s ease 0s infinite normal none running flame-up; }
+.flame .shadows { position: absolute; left: 50%; top: 0px; width: 1px; height: 60px; border-radius: 50%; box-shadow: gold 0px 5px 20px 15px, rgb(255, 106, 0) 0px 0px 100px 20px, rgb(255, 106, 0) 0px 15px 50px 15px, rgb(255, 106, 0) 5px 30px 5px 13px, rgb(255, 106, 0) 5px 50px 5px 13px, rgb(194, 194, 194) 0px 75px 50px 30px; }
+.flame .bottom { transform: scale(0.9); position: absolute; bottom: 6px; left: 9px; width: 1px; height: 8px; border-radius: 1%; background: rgb(44, 43, 57); box-shadow: rgba(60, 76, 125, 0.3) 0px 6px 10px 12px, rgb(44, 43, 57) 0px 0px 4px 8px, rgba(255, 106, 0, 0.5) 0px -12px 10px 8px, rgb(44, 43, 57) 0px 5px 7px 12px, rgb(44, 43, 57) 0px -3px 10px 12px, red 5px -10px 10px 5px, gold 0px -15px 10px 10px, gold 5px -25px 10px 5px, rgb(48, 83, 125) 0px 2px 5px 10px, rgb(118, 218, 255) 0px -2px 2px 14px, rgb(118, 218, 255) 0px 2px 10px 12px; }
+@-webkit-keyframes move { 
+  0% { transform: skewX(5deg) skewY(5deg); }
+  50% { transform: skewX(-7deg) skewY(0deg); }
+  100% { transform: skewX(5deg) skewY(5deg); }
+}
+@keyframes move { 
+  0% { transform: skewX(5deg) skewY(5deg); }
+  50% { transform: skewX(-7deg) skewY(0deg); }
+  100% { transform: skewX(5deg) skewY(5deg); }
+}
+@-webkit-keyframes move-left { 
+  50% { transform: skewX(6deg); }
+}
+@keyframes move-left { 
+  50% { transform: skewX(6deg); }
+}
+@-webkit-keyframes flame-up { 
+  50% { box-shadow: white 0px 0px 0px 3px, white 0px -38px 1px 2px, gold 0px -41px 2px 3px, rgb(255, 106, 0) 0px -50px 5px 4px, rgb(255, 106, 0) 0px 0px 150px 10px, white 0px -10px 2px 4px, white 0px -5px 3px 3px; }
+}
+@keyframes flame-up { 
+  50% { box-shadow: white 0px 0px 0px 3px, white 0px -38px 1px 2px, gold 0px -41px 2px 3px, rgb(255, 106, 0) 0px -50px 5px 4px, rgb(255, 106, 0) 0px 0px 150px 10px, white 0px -10px 2px 4px, white 0px -5px 3px 3px; }
+}
+@-webkit-keyframes blink { 
+  50% { opacity: 0.8; }
+}
+@keyframes blink { 
+  50% { opacity: 0.8; }
+}
+@media only screen and (min-width: 1024px) {
+  .layout-cover:not(.mobile) #quote .container { min-height: 500px; display: flex; }
+  .layout-cover:not(.mobile) #coupleProfile.minimalis .imgWrapper { width: 50% !important; padding-top: 73% !important; }
+  .layout-cover:not(.mobile) .rsvpWrapper { border-top-right-radius: 230px; border-top-left-radius: 230px; }
+  .layout-cover:not(.mobile) .decor-rsvp-one { left: -10%; top: -6px; }
+  .layout-cover:not(.mobile) .decor-rsvp-two { left: 16%; }
+}

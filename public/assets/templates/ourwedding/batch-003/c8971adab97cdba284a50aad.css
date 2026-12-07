@@ -1,0 +1,61 @@
+
+      
+      @font-face { 
+        font-family: 'honey-carrot'; 
+        src: local("__unavailable_source_font__"); 
+      } 
+      .font-title, .hover-title:hover, .after-title:after, .before-title:before {
+        font-family: 'honey-carrot' !important; 
+      }
+       
+      #bottom-bar .wrapper {
+        background-color: rgba(34,38,49,1) !important;
+      }
+      #quote, #live, #coupleProfile, #galleries, #weddingDetail, #story, #wishes, #footer, .premium #hours, .premium #minutes, .premium #seconds, .premium #days, .premium #rsvp, .btn-premium{
+        background-color: #222631;
+      }
+      .content-layout p, #also_inviting li {
+        color: #e3c37d;
+      }
+      .content-layout h4, .content-layout h3, .content-layout h1, .btn-premium {
+        color: #e7b870;
+      }
+      .content-layout .alert {
+        border-color: #e7b870;
+        background-color: rgba(231,184,112,0.1);
+        color: #e7b870;
+      }
+      .content-layout .btn.btn-outline-primary {
+        border-color: #e7b870;
+        color: #e7b870;
+      }
+      .content-layout .btn.btn-primary:not(.btn-calendar) {
+        background-color: rgba(231,184,112,1);
+        border-color: rgba(231,184,112,1);
+        color: rgba(34,38,49,1);
+      }
+      .content-layout .custom-file-label, .content-layout .form-control,.content-layout .form-control::placeholder {
+        color: rgba(227,195,125,0.5);
+      }
+      #wishes .text-container {
+        color: rgba(231,184,112,1);
+        background-color: rgba(34,38,49,1) !important;
+      }
+      .content-layout .music-control {
+        background-color: #e7b870;
+        color: #222631;
+      }
+      #countdown ul li{
+        color: rgba(227,195,125,1)
+      }
+      #countdown ul li span{
+        color: rgba(231,184,112,1)
+      }
+      #bottom-bar .wrapper ul li a {
+        color: rgba(231,184,112,1) !important;
+      }
+      #bottom-bar .wrapper ul li a.active {
+        color: rgba(34,38,49,1) !important;
+        background-color: rgba(231,184,112,1) !important;
+      }
+      

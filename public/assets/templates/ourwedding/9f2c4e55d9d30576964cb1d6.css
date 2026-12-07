@@ -1,0 +1,7 @@
+.bank-list[data-v-c1798df2] { padding-top: 10px; margin-top: 10px; border-top: 1px solid rgb(238, 238, 238); }
+.bank-list[data-v-c1798df2]:first-child { border-top-width: medium; border-top-style: none; border-top-color: currentcolor; }
+.bank-list li[data-v-c1798df2] { list-style: none; }
+#pay.float[data-v-c1798df2] { position: fixed; z-index: 99; right: 10px; top: 60px; padding: 0px !important; width: auto !important; background: transparent !important; }
+#pay .pay-stick[data-v-c1798df2] { text-align: center; padding: 40px; }
+#pay .pay-btn[data-v-c1798df2] { width: 60px; height: 60px; border-radius: 50%; text-align: center; display: flex; justify-content: center; align-items: center; background-color: rgb(35, 203, 167); font-size: 12px; }
+#pay .pay-btn img[data-v-c1798df2] { width: 60%; }

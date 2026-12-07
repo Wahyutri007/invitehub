@@ -34,10 +34,16 @@
   };
   const prepareMotion = (element) => {
     const config = motionConfig(element);
+    if (config.family === 'none') {
+      element.dataset.cinematicFamily = 'none';
+      element.classList.remove('cinematic-pending');
+      element.classList.add('is-cinematic-visible');
+      return config;
+    }
     element.dataset.cinematicFamily = config.family;
     element.style.setProperty('--cinematic-intensity', String(config.intensity));
-    element.style.setProperty('--cinematic-distance', `${14 + (config.intensity * 10)}px`);
-    element.style.setProperty('--cinematic-scale', String(1 - (.018 * config.intensity)));
+    element.style.setProperty('--cinematic-distance', `${10 + (config.intensity * 5)}px`);
+    element.style.setProperty('--cinematic-scale', String(1 - (.008 * config.intensity)));
     element.style.setProperty('--cinematic-duration', `${config.duration}s`);
     element.style.setProperty('--cinematic-delay', `${config.delay}s`);
     element.classList.add('cinematic-pending');
@@ -62,6 +68,105 @@
       }
     }), { rootMargin: '0px 0px -8% 0px', threshold: .12 });
     motionElements.forEach((element) => observer.observe(element));
+  }
+
+  const slideFamilies = [
+    'rumah-gadang', 'awan', 'batik-kawung', 'batik-parang', 'gunungan',
+    'tirai', 'gelombang', 'kelopak', 'geometris', 'cahaya',
+  ];
+  const slideDirections = ['center', 'left', 'right', 'up', 'down', 'in', 'out'];
+  const slideTransitionConfig = (element, override = {}) => {
+    const stored = parse(element?.dataset?.cinematicJson, {});
+    const config = { ...stored, ...(override && typeof override === 'object' ? override : {}) };
+    const family = slideFamilies.includes(String(config.family || config.slideTransitionFamily))
+      ? String(config.family || config.slideTransitionFamily)
+      : 'none';
+    const direction = slideDirections.includes(String(config.direction || config.slideTransitionDirection))
+      ? String(config.direction || config.slideTransitionDirection)
+      : 'center';
+    return {
+      id: String(config.id || config.slideTransition || 'none'),
+      family,
+      direction,
+      variant: Math.max(0, Math.min(10, Number(config.variant || config.slideTransitionVariant || 0))),
+      duration: Math.max(.7, Math.min(2.4, Number(config.duration || config.slideTransitionDuration || 1.18))),
+    };
+  };
+  let slideTransitionLayer = null;
+  let slideTransitionTimer = 0;
+  let slideTransitionTarget = null;
+  const ensureSlideTransitionLayer = () => {
+    if (slideTransitionLayer?.isConnected) return slideTransitionLayer;
+    slideTransitionLayer = document.createElement('div');
+    slideTransitionLayer.className = 'invite-slide-transition-v70';
+    slideTransitionLayer.setAttribute('aria-hidden', 'true');
+    for (let index = 0; index < 6; index += 1) slideTransitionLayer.append(document.createElement('i'));
+    document.body.append(slideTransitionLayer);
+    return slideTransitionLayer;
+  };
+  const playSlideTransition = (element, override = {}) => {
+    const config = slideTransitionConfig(element, override);
+    if (reduced || config.id === 'none' || config.family === 'none') return;
+    const layer = ensureSlideTransitionLayer();
+    const targetStyle = element ? getComputedStyle(element) : rootStyle;
+    const background = targetStyle.backgroundColor;
+    const accent = targetStyle.getPropertyValue('--block-accent').trim()
+      || targetStyle.getPropertyValue('--invite-primary').trim()
+      || invitePrimary
+      || '#8b6b3f';
+    layer.dataset.family = config.family;
+    layer.dataset.direction = config.direction;
+    layer.dataset.variant = String(config.variant);
+    layer.style.setProperty('--slide-duration', config.duration + 's');
+    layer.style.setProperty('--slide-color', background && background !== 'rgba(0, 0, 0, 0)' ? background : '#f8f5ef');
+    layer.style.setProperty('--slide-accent', accent);
+    if (slideTransitionTarget && slideTransitionTarget !== element) {
+      slideTransitionTarget.classList.remove('is-slide-transition-target');
+    }
+    slideTransitionTarget = element || null;
+    if (slideTransitionTarget) {
+      slideTransitionTarget.style.setProperty('--slide-reveal-duration', config.duration + 's');
+      slideTransitionTarget.classList.remove('is-slide-transition-target');
+      void slideTransitionTarget.offsetWidth;
+      slideTransitionTarget.classList.add('is-slide-transition-target');
+    }
+    layer.classList.remove('is-playing');
+    void layer.offsetWidth;
+    layer.classList.add('is-playing');
+    window.clearTimeout(slideTransitionTimer);
+    slideTransitionTimer = window.setTimeout(() => {
+      layer.classList.remove('is-playing');
+      slideTransitionTarget?.classList.remove('is-slide-transition-target');
+      slideTransitionTarget = null;
+    }, (config.duration * 1000) + 260);
+  };
+  const syncSlideTransition = (element, style = {}) => {
+    if (!element) return;
+    const current = parse(element.dataset.cinematicJson, {});
+    element.dataset.cinematicJson = JSON.stringify({
+      ...current,
+      slideTransition: style.slideTransition || 'none',
+      slideTransitionFamily: style.slideTransitionFamily || 'none',
+      slideTransitionVariant: Number(style.slideTransitionVariant || 0),
+      slideTransitionDirection: style.slideTransitionDirection || 'center',
+      slideTransitionDuration: Number(style.slideTransitionDuration || 1.18),
+    });
+  };
+  window.AdanaSlideTransitionRuntime = {
+    config: slideTransitionConfig,
+    syncBlock: syncSlideTransition,
+    play: playSlideTransition,
+  };
+
+  if (!builder && !reduced && !root.classList.contains('catalog-template-thumbnail') && 'IntersectionObserver' in window) {
+    const transitionObserver = new IntersectionObserver((entries) => entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      transitionObserver.unobserve(entry.target);
+      playSlideTransition(entry.target);
+    }), { threshold: .38, rootMargin: '-8% 0px -18% 0px' });
+    motionElements.slice(1).forEach((element) => {
+      if (slideTransitionConfig(element).id !== 'none') transitionObserver.observe(element);
+    });
   }
 
   if (!reduced) {

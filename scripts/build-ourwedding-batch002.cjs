@@ -1,0 +1,21 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.resolve(__dirname, '..');
+const read = file => JSON.parse(fs.readFileSync(path.join(root, file), 'utf8').replace(/^\uFEFF/, ''));
+const entries = read('docs/references/ourwedding-batch002-2026-12-03.json').templates;
+const thumbnailDirectory = path.join(root, 'public/assets/images/ourwedding/batch-002');
+fs.mkdirSync(thumbnailDirectory, {recursive: true});
+const designs = entries.map(entry => {
+  const source = read(`resources/catalog/ourwedding/previews/${entry.source_id}.json`);
+  if (source.source_url !== entry.source_url || !source.body.includes('data-open-invite')) throw Error('Invalid source: ' + entry.name);
+  const schemaFile = `storage/app/ourwedding-research/batch-002/${entry.source_id}-schema.json`;
+  const theme = fs.existsSync(path.join(root, schemaFile)) ? read(schemaFile).data.layout_schema.theme || {} : {};
+  const extension = fs.existsSync(path.join(root, `public/assets/images/ourwedding/batch-002/${entry.source_id}.jpg`)) || fs.existsSync(path.join(root, `storage/app/ourwedding-research/batch-002/rendered/${entry.source_id}-source.jpg`)) ? 'jpg' : 'png';
+  const thumbnail = `assets/images/ourwedding/batch-002/${entry.source_id}.${extension}`;
+  if (!fs.existsSync(path.join(root, 'public', thumbnail))) fs.copyFileSync(path.join(root, `storage/app/ourwedding-research/batch-002/rendered/${entry.source_id}-source.${extension}`), path.join(root, 'public', thumbnail));
+  return {...entry, category: entry.tags.join(' '), accent_color: theme.secondary_color || '#6e6553', preview_image: thumbnail, preview_origin: 'local-source-browser-render', sections: {cover: {background_image: '', background_color: theme.background_color || '#ffffff', text_color: theme.text_color || '#252525', heading_color: theme.title_color || '#252525', title_font_key: 'serif', body_font_key: 'sans', title_size: 40}}};
+});
+const target = path.join(root, 'resources/catalog/ourwedding/batch-002.json');
+fs.writeFileSync(target + '.partial', JSON.stringify(designs, null, 2) + '\n');
+fs.renameSync(target + '.partial', target);
+console.log('Built20 OurWedding batch002 designs.');

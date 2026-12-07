@@ -1,0 +1,14 @@
+@font-face {
+    font-family: 'Fontdinerdotcom';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Fontdinerdotcom'), url(/assets/templates/indoinvite/157896de13fa53aa13987744.woff) format('woff');
+}
+@font-face {
+    font-family: 'Fontdinerdotcom Sparkly';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Fontdinerdotcom Sparkly'), url(/assets/templates/indoinvite/1619e8dff8d9c562ca2a17a5.woff) format('woff');
+}
+
+

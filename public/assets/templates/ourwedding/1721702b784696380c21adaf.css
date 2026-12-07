@@ -1,0 +1,3 @@
+.vb-empty[data-v-2b9f5f99] { padding: 2rem; text-align: center; color: rgb(170, 170, 170); border: 1px dashed rgb(221, 221, 221); border-radius: 6px; }
+.vb-video[data-v-2b9f5f99] { border-radius: inherit; background: rgb(0, 0, 0); }
+.vb-bare[data-v-2b9f5f99]::-webkit-media-controls, .vb-bare[data-v-2b9f5f99]::-webkit-media-controls-overlay-play-button, .vb-bare[data-v-2b9f5f99]::-webkit-media-controls-panel, .vb-bare[data-v-2b9f5f99]::-webkit-media-controls-start-playback-button { display: none !important; appearance: none; }

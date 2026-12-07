@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: normal;
+  src: url(/assets/templates/indoinvite/640c25e0587e4f3bfe5c67cf.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: normal;
+  src: url(/assets/templates/indoinvite/d8f99fb48842f2a6b113cb99.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: normal;
+  src: url(/assets/templates/indoinvite/0da08354e9db8b0d47832c36.ttf) format('truetype');
+}

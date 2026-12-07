@@ -1,0 +1,48 @@
+.style-mobile .video-background { width: 100vw; height: 100dvh; object-fit: cover; object-position: center center; transform: scale(1) !important; }
+.preview-wrapper .background-video-fixed { width: 100%; height: 100%; }
+#countdown-sec .btn-calendar { background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); border: 0px; display: inline-block; border-radius: 5px !important; }
+.container-onepage.fullphoto #background_music { bottom: inherit; top: 5%; }
+#story-slider-fullpage .owl-nav [class*="owl-"]:hover { background: transparent; color: rgb(45, 45, 45); }
+#story-slider-fullpage .owl-nav { text-align: right; margin-right: 30%; }
+#story-slider-fullpage .owl-nav button { display: inline-block; font-size: 2.5rem; }
+#story-slider-fullpage .owl-dots { position: absolute; bottom: 2vh; left: 2rem; }
+#story-slider-fullpage .owl-dots .owl-dot span { height: 7px !important; width: 7px !important; margin: 0px 3px !important; background: rgb(153, 153, 153) !important; }
+#story-slider-fullpage .owl-dots .owl-dot.active span { background: rgb(45, 45, 45) !important; }
+#five-sec #gallery #sync2 .owl-item { opacity: 0.6; transform: rotate(-90deg); }
+#five-sec #gallery #sync2 .owl-item.active.current { opacity: 1; }
+#rundown-slider .owl-stage { display: flex; }
+#rundown-slider .owl-nav { text-align: left; padding-left: 20%; font-size: 3rem; margin-top: -10px; }
+#rundown-slider .owl-nav [class*="owl-"]:hover { background: transparent; color: rgb(45, 45, 45); }
+#seven-sec #rsvp .custom-control-label { padding-top: 0px; }
+#seven-sec #rsvp .rsvp-wrap { position: relative; z-index: 5; }
+#seven-sec #rsvp .rsvp-wrap .text-center { text-align: left !important; }
+#seven-sec #rsvp .rsvp-wrap .text-center .container { padding: 0px !important; }
+#seven-sec #rsvp .rsvp-wrap .will-join { border: 0px; margin-bottom: 5vh; font-size: 14px; }
+#seven-sec #rsvp .btn { width: 100%; text-transform: uppercase; border-radius: 17px !important; }
+#seven-sec #rsvp .btn svg { display: none; }
+#live { width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; }
+#live .live-wrap { opacity: 0; }
+#wish-slider-fullpage .owl-nav [class*="owl-"]:hover { background: transparent; color: rgb(45, 45, 45); }
+#wish-slider-fullpage .owl-dots { width: 100vw; }
+#wish-slider-fullpage .owl-dots span { height: 7px !important; width: 7px !important; margin: 0px 3px !important; background: rgb(153, 153, 153) !important; }
+#wish-slider-fullpage .owl-dots.active span { background: rgb(45, 45, 45) !important; }
+#wish-slider-fullpage .owl-nav { width: 100vw; }
+#wish-slider-fullpage .owl-nav button { font-size: 2rem; font-weight: 700; }
+#fullpage-content .wow { visibility: visible !important; }
+#fullpage-content .fp-overflow { height: 100%; }
+.backgroundvideotemplate #card-rsvp { padding: 2rem 1.5rem; }
+.backgroundvideotemplate #live-streaming h1, .backgroundvideotemplate #live-streaming p { color: rgb(255, 255, 255); }
+.backgroundvideotemplate #live-streaming .btn { background-color: rgb(255, 255, 255); color: rgb(45, 45, 45); border: 1px solid transparent; }
+.backgroundvideotemplate #seven-sec #rsvp .text-muted { color: rgb(255, 255, 255) !important; }
+.backgroundvideotemplate #two-sec .overshade { opacity: 0.8 !important; z-index: 5 !important; height: 100% !important; }
+.backgroundvideotemplate #two-sec .bottom-text { position: absolute; z-index: 9; bottom: 0px; left: 0px; width: 100%; padding: 1rem; }
+.backgroundvideotemplate #three-sec .overshade { opacity: 0.8 !important; z-index: 5 !important; height: 100% !important; }
+.backgroundvideotemplate #three-sec .bottom-text { position: absolute; z-index: 9; bottom: 0px; left: 0px; width: 100%; padding: 1rem; }
+.backgroundvideotemplate #four-sec .overshade { opacity: 0.8 !important; z-index: 5 !important; height: 100% !important; }
+.backgroundvideotemplate #four-sec .bottom-text { position: absolute; z-index: 9; bottom: 0px; left: 0px; width: 100%; padding: 1rem; }
+.backgroundvideotemplate #seven-sec .form-control { color: rgb(255, 255, 255); background: transparent; border: 1px solid rgb(255, 255, 255); border-radius: 0px; }
+.backgroundvideotemplate #seven-sec .form-control::placeholder { color: rgb(255, 255, 255) !important; }
+.backgroundvideotemplate #ten-sec .title-wrap { padding: 2rem 1rem; }
+.backgroundvideotemplate #ten-sec .overshade { opacity: 0.8 !important; z-index: 5 !important; height: 100% !important; }
+.backgroundvideotemplate #ten-sec .bottom-text { position: absolute; z-index: 9; bottom: 0px; left: 0px; width: 100%; padding: 1rem; }
+.backgroundvideotemplate #eleven-sec .gallery-container #owl-slider .owl-item { height: 80vh !important; }

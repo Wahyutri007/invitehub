@@ -1,0 +1,54 @@
+/* Shared layout rules apply after the original theme styles. */
+/* Source covers share an axis; inline editor overrides still take precedence. */
+body[data-source-provider="indoinvite"] [data-source-cover]{text-align:center!important}
+body[data-source-provider="indoinvite"] [data-source-cover].awal{max-width:min(100vw,440px)!important}
+.invitation-section-frame body[data-source-provider="indoinvite"] [data-source-cover]{max-width:min(100%,440px)!important;margin-inline:auto!important}
+body[data-source-provider="indoinvite"] :is([data-source-cover].cover-section,[data-source-cover] .cover-section){width:min(100vw,440px)!important;max-width:100%!important;left:50%!important;right:auto!important;transform:translateX(-50%)!important}
+body[data-source-provider="indoinvite"] [data-source-cover] :is(div,section,article,header,h1,h2,h3,h4,h5,h6,p){text-align:inherit!important}
+body[data-source-provider="indoinvite"] [data-source-cover] .container{box-sizing:border-box!important;width:100%!important;max-width:100%!important;margin-inline:auto!important}
+body[data-source-provider="indoinvite"] [data-source-cover] :is(h1,h2,h3,h4,h5,h6,p):not([data-source-event-date]){box-sizing:border-box!important;min-width:0!important;max-width:100%!important;margin-inline:auto!important}
+body[data-source-provider="indoinvite"] [data-source-cover] .workspace.cover .position-relative.d-flex>.p-4{height:auto!important;min-height:300px}
+body[data-source-provider="indoinvite"] [data-source-cover] [data-open-invite]{float:none!important;max-width:100%;box-sizing:border-box;white-space:normal}
+img[data-invitation-photo],img[src*="/uploads/"],img[src*="/storage/"]{object-fit:contain!important;object-position:center!important}
+[data-invitation-photo-frame]{border-radius:0!important;clip-path:none!important;mask:none!important;-webkit-mask:none!important}
+[data-invitation-background-photo]{background-size:contain!important;background-position:center!important;background-repeat:no-repeat!important;border-radius:0!important;clip-path:none!important;mask:none!important;-webkit-mask:none!important}
+.invite-cover-photo>i[data-invitation-background-photo]{inset:0!important;transform:none!important}
+[data-invitation-text-fit]{box-sizing:border-box!important;max-width:100%!important;min-width:0!important;margin-inline:auto!important;text-align:center!important;overflow-wrap:anywhere;white-space:normal!important}
+body[data-source-provider] .source-local-form{box-sizing:border-box;min-width:0;max-width:100%}
+body[data-source-provider] .source-local-form :is(input,textarea,select){box-sizing:border-box;min-width:0;max-width:100%}
+body[data-source-provider] :is(.source-detail-dialog,.source-gallery-dialog){box-sizing:border-box;max-width:calc(100vw - 24px)}
+.invitation-gallery-slide img{object-fit:contain!important;object-position:center!important}
+.invitation-story-entry figure img{object-fit:contain!important;object-position:center!important}
+.ow-preview .dynamic-layout .dl-col{margin-inline:auto!important;float:none!important}
+.ow-preview .ow-legacy #wrapperUndangan .scrollableUndangan{box-sizing:border-box;width:100%!important;max-width:100%;max-height:none!important;overflow:visible!important}
+.ow-legacy-preview.source-preview-open{height:auto!important;overflow-y:auto!important}
+.ow-legacy-preview.source-preview-open body{height:auto!important;min-height:100svh;overflow-y:visible!important}
+.ow-legacy-preview #main-wrap,.ow-legacy-preview .ow-legacy,.ow-legacy-preview .ow-legacy :is(.layout-cover,#wrapperUndangan,.scrollableUndangan,.content-layout){float:none!important;display:flow-root;height:auto!important}
+.ow-preview .ow-legacy .dl-col{width:min(100%,390px)!important;max-width:100%!important;zoom:1!important}
+.ow-preview .ow-legacy .dl-col__cover{width:100%!important;height:100svh!important;min-height:100svh!important;max-height:100svh!important}
+.ow-legacy #welcome .text-wrapper.hide{display:block!important;opacity:1!important;visibility:visible!important}
+.ow-legacy #welcome>.ow-legacy-open{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);z-index:20;max-width:90%;margin:0;white-space:nowrap}
+.ow-legacy #welcome:has(>.ow-legacy-open) #scroll-down{display:none}
+body[data-source-provider] .animasi-ucapan{display:none!important}
+body[data-source-provider="indoinvite"] .row{box-sizing:border-box;min-width:0!important;max-width:100%!important;margin-inline:0!important}
+body[data-source-provider="indoinvite"] .row>[class*="col-"]{min-width:0!important;max-width:100%}
+body[data-source-provider] :is(h1,h2,h3){min-width:0;overflow-wrap:anywhere}
+body[data-source-provider="indoinvite"] .story_cli{box-sizing:border-box;width:100%!important;max-width:100%!important;min-width:0!important;margin-inline:auto!important}
+body[data-source-provider="indoinvite"] .story_cli :is(div,article,figure){box-sizing:border-box;min-width:0;max-width:100%!important}
+body[data-source-provider="indoinvite"] .titip_hadiah_cli{box-sizing:border-box;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.uw-app :is(.uw-invitation-photo img,.uw-cover-upload>img,.uw-gallery img){object-fit:contain;background:#f6f2f0}
+.uw-app .uw-main,.uw-app .uw-editor-content,.uw-app .uw-panel{min-width:0}
+.uw-app :is(.uw-page-heading h1,.uw-invitation-info h2,.uw-guest h3){overflow-wrap:anywhere;min-width:0}
+.dashboard-body .gateway-settings-form{min-width:0;grid-template-columns:minmax(0,1fr)}
+.dashboard-body .gateway-config-grid{min-width:0;max-width:100%}
+.dashboard-body :is(.gateway-settings-form,.gateway-config-grid) :is(label,input,select,textarea){min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+@media(max-width:540px){
+  body[data-source-provider] [data-source-cover]{max-height:100svh;overflow-y:auto;overscroll-behavior:contain}
+  .source-preview-closed body[data-source-provider="indoinvite"] :is([data-source-cover].cover-section,[data-source-cover] .cover-section){height:100svh!important;min-height:0!important;max-height:100svh!important;overflow-y:auto!important;overscroll-behavior:contain}
+  .uw-app :is(.uw-fields,.uw-person-columns){grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:540px) and (max-height:650px){
+  .source-preview-closed body[data-source-provider="indoinvite"] .cover-section .cover-wrapper{min-height:100svh!important;height:auto!important;max-height:none!important;align-items:flex-start!important;justify-content:flex-start!important}
+}
+html.source-preview-open body[data-source-provider="akaddigitech"]{position:static!important;top:auto!important;height:auto!important;min-height:100svh}
+@media(prefers-reduced-motion:reduce){body[data-source-provider] :is(.aos-init,[data-aos]){transform:none!important;opacity:1!important;transition:none!important}}

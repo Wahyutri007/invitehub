@@ -1,0 +1,737 @@
+[
+    {
+        "id": "aceh",
+        "province": "Aceh",
+        "tradition": "Aceh",
+        "label": "Pinto emas",
+        "ornaments": [
+            "Rumoh Aceh",
+            "Pinto Aceh",
+            "Songket Aceh"
+        ],
+        "summary": "Rumoh Aceh berpanggung, detail Pinto Aceh keemasan, dan songket hijau menjadi latar berlapis dengan anggrek gading.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "287a3d1751e117f193c792739062dffe6def5e240ffbf35b286df91ddf08b9c4",
+        "evidence": [
+            "https://www.indonesia.travel/id/id/destination/sumatra/aceh/pusaka-souvenir-gallery",
+            "https://repositori.kemendikdasmen.go.id/27680/1/TENUN%20DAN%20PAKAIAN%20TRADISIONAL%20ACEH.pdf"
+        ]
+    },
+    {
+        "id": "sumatera-utara",
+        "province": "Sumatera Utara",
+        "tradition": "Batak Toba",
+        "label": "Gorga merah",
+        "ornaments": [
+            "Rumah Bolon",
+            "Ulos",
+            "Ukiran gorga"
+        ],
+        "summary": "Atap Rumah Bolon, ukiran gorga merah-hitam, dan ulos berumbai menyusun suasana Batak Toba dengan bunga merah anggur.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "85604e9684fbff635b2a6f9bd501946fb54cc0209e1f24d4eef2e7c27a9514dc",
+        "evidence": [
+            "https://www.indonesia.travel/id/id/travel-ideas/heritage/rumah-bolon"
+        ]
+    },
+    {
+        "id": "sumatera-barat",
+        "province": "Sumatera Barat",
+        "tradition": "Minangkabau",
+        "label": "Songket gonjong",
+        "ornaments": [
+            "Rumah Gadang dan gonjong",
+            "Pucuk rebung",
+            "Songket Minangkabau"
+        ],
+        "summary": "Gonjong Rumah Gadang, songket pucuk rebung, dan bunga mawar-biru membentuk komposisi Minangkabau yang lembut.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "35a3550b174d36da936b29c476be82b76298a86be618e8888f65bd5c1720c2f1",
+        "evidence": [
+            "https://www.indonesia.travel/id/id/travel-ideas/culture/rumah-gadang"
+        ]
+    },
+    {
+        "id": "riau",
+        "province": "Riau",
+        "tradition": "Melayu Riau",
+        "label": "Rebung zamrud",
+        "ornaments": [
+            "Selaso Jatuh Kembar",
+            "Pucuk rebung Melayu",
+            "Songket Melayu Riau"
+        ],
+        "summary": "Selaso Jatuh Kembar, ukiran selasar kayu, dan songket pucuk rebung tampil dengan hijau zamrud serta bunga gading.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "2027929ead056e6da8e13911e509bea993f156fb0d29636d20536028d3066298",
+        "evidence": [
+            "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/48._Isi_dan_Sampul_Mengenal_Rancang_Bangun_Rumah_Adat_di_Indonesia.pdf"
+        ]
+    },
+    {
+        "id": "kepulauan-riau",
+        "province": "Kepulauan Riau",
+        "tradition": "Melayu Kepulauan",
+        "label": "Songket bahari",
+        "ornaments": [
+            "Beranda rumah Melayu",
+            "Songket Melayu",
+            "Ukiran kayu pesisir"
+        ],
+        "summary": "Beranda rumah panggung Melayu, ukiran kayu, dan songket berwarna hijau laut membangun suasana pesisir Kepulauan Riau.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "68b9a54af32951f865d20d55cd1f91b9cce9a04f7eb4ee7e14e727f4249b37a8",
+        "evidence": [
+            "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/48._Isi_dan_Sampul_Mengenal_Rancang_Bangun_Rumah_Adat_di_Indonesia.pdf"
+        ]
+    },
+    {
+        "id": "jambi",
+        "province": "Jambi",
+        "tradition": "Melayu Jambi",
+        "label": "Angso tembaga",
+        "ornaments": [
+            "Kajang Lako",
+            "Batik angso duo",
+            "Ukiran kayu Jambi"
+        ],
+        "summary": "Rumah Kajang Lako, batik angso duo, dan ukiran kayu hangat dipadukan dengan bunga gading pada tema Melayu Jambi.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "6d7556a2e4454c4fc74182056b80473b4f5755aeeeb3237383d6940dadef7c41",
+        "evidence": [
+            "https://repositori.kemendikdasmen.go.id/26997/2/Arsitektur%20Rumah%20Tradisional%20Melayu%20Batin%20Jambi.pdf"
+        ]
+    },
+    {
+        "id": "sumatera-selatan",
+        "province": "Sumatera Selatan",
+        "tradition": "Palembang",
+        "label": "Lepus marun",
+        "ornaments": [
+            "Rumah Limas",
+            "Songket lepus",
+            "Ukiran kayu Palembang"
+        ],
+        "summary": "Rumah Limas, songket lepus marun-emas, dan ukiran kayu membentuk suasana Palembang dengan melati serta bunga merah lembut.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "83015c1e5be5b255c287722648d0704877091252545461e5065a97e0af2aa0af",
+        "evidence": [
+            "https://www.indonesia.travel/id/id/destination/sumatra/south-sumatra"
+        ]
+    },
+    {
+        "id": "bengkulu",
+        "province": "Bengkulu",
+        "tradition": "Melayu Bengkulu",
+        "label": "Besurek lembayung",
+        "ornaments": [
+            "Bubungan Lima",
+            "Besurek floral",
+            "Ukiran beranda"
+        ],
+        "summary": "Bubungan Lima dan kain terinspirasi unsur floral besurek dibalut bunga lembayung; tanpa menambahkan kaligrafi rekaan.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "f7b023f7a7175a05c5c0dfb64172e3f972188a786eee7d50ba322d0b605eedfb",
+        "evidence": [
+            "https://repositori.kemendikdasmen.go.id/5530/1/70.%20Isi%20dan%20Sampul%20Yuk%20Mengenal%20Rumah%20Adat%20Sumatra.pdf"
+        ]
+    },
+    {
+        "id": "lampung",
+        "province": "Lampung",
+        "tradition": "Lampung Pepadun",
+        "label": "Tapis siger",
+        "ornaments": [
+            "Nuwo Sesat",
+            "Tapis",
+            "Siger Pepadun"
+        ],
+        "summary": "Nuwo Sesat, tapis merah-emas, dan siger menjadi fokus visual Lampung Pepadun, dengan melati serta bunga merah.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "3f751b67b7cccf091b02291121fca6e8e559942d483c2392c8e57625694c097d",
+        "evidence": [
+            "https://penerbit.brin.go.id/others/catalog/download/1000/966/23513?inline=1",
+            "https://lampung.kemenag.go.id/lamteng/berita/adat-lampung-tetap-lestari-kua-padang-ratu-kenalkan-filosofi-pernikahan-pepadun-kepada-generasi-muda"
+        ]
+    },
+    {
+        "id": "bangka-belitung",
+        "province": "Kepulauan Bangka Belitung",
+        "tradition": "Melayu Bangka Belitung",
+        "label": "Cual mutiara",
+        "ornaments": [
+            "Rumah panggung Melayu",
+            "Tenun cual",
+            "Ukiran beranda"
+        ],
+        "summary": "Rumah panggung Melayu dan tenun cual disandingkan dengan anggrek gading pada suasana Bangka Belitung bernuansa hijau laut.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "5f6b1ffe3e27d72c34f88e0cf40b997d2c3b9e16ddfcfb27c1699b930288456a",
+        "evidence": [
+            "https://wonderful.pangkalpinangkota.go.id/industri-pariwisata/industri-pariwisata-detail/museum-cual-ishadi",
+            "https://jadesta.kemenpar.go.id/paket/kain_tenun_cual_maslina"
+        ]
+    },
+    {
+        "id": "jakarta",
+        "province": "DKI Jakarta",
+        "tradition": "Betawi",
+        "label": "Gigi balang hijau",
+        "ornaments": [
+            "Rumah Kebaya",
+            "Gigi balang",
+            "Ukiran pagar Betawi"
+        ],
+        "summary": "Rumah Kebaya dengan tepian gigi balang, pagar kayu hijau, bugenvil, dan melati memberi karakter Betawi yang jelas.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "426c11adf531f4e5784503e5cda7b0dc35dcba2cb5b97dccd89f22079aee1f44",
+        "evidence": [
+            "https://pkp.go.id/s3/website-perumahan/prod-storage/direktorat-jenderal-perumahan-perdesaan/produk/katalog-desain-prototipe-rumah-layak-huni/01k93seg3wygrat0cz0x61d690.pdf"
+        ]
+    },
+    {
+        "id": "banten",
+        "province": "Banten",
+        "tradition": "Baduy",
+        "label": "Tenun Baduy",
+        "ornaments": [
+            "Sulah Nyanda",
+            "Tenun Baduy",
+            "Anyaman bambu"
+        ],
+        "summary": "Sulah Nyanda, atap ijuk, anyaman bambu, dan tenun nila-gading mengiringi bunga putih pada tema Baduy yang dekat dengan bahan alam.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "b167d261f5b3fec20d436efa50b71c073411f23352e4cc6641d06055189a1ef0",
+        "evidence": [
+            "https://garuda.kemdiktisaintek.go.id/author/view/6825235"
+        ]
+    },
+    {
+        "id": "jawa-barat",
+        "province": "Jawa Barat",
+        "tradition": "Cirebon",
+        "label": "Mega mendung",
+        "ornaments": [
+            "Arsitektur Kasepuhan",
+            "Awan mega mendung",
+            "Batik Cirebon"
+        ],
+        "summary": "Arsitektur terinspirasi Kasepuhan, bata merah, dan kain mega mendung biru berlapis menjadi fokus Cirebon, dengan bunga biru serta gading.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "3ef158ed3a1ac10a6ee946c5572377a45cc3b0a8a50e2095fe6c33296770cee5",
+        "evidence": [
+            "https://investasi.jabarprov.go.id/region/kab-cirebon",
+            "https://www.indonesia.travel/id/id/travel-ideas/culture/batik-jawa"
+        ]
+    },
+    {
+        "id": "jawa-tengah",
+        "province": "Jawa Tengah",
+        "tradition": "Jawa Surakarta",
+        "label": "Parang soga",
+        "ornaments": [
+            "Pendopo Joglo",
+            "Batik parang",
+            "Ukiran jati Surakarta"
+        ],
+        "summary": "Pendopo Joglo, ukiran jati, dan batik parang diagonal berwarna soga membangun suasana Jawa Surakarta yang hangat.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "fdfcfffe2e3d9d12e507e32337ae274369c73ca3750c9845addb6705924eec87",
+        "evidence": [
+            "https://www.indonesia.travel/id/id/travel-ideas/culture/batik-jawa"
+        ]
+    },
+    {
+        "id": "yogyakarta",
+        "province": "DI Yogyakarta",
+        "tradition": "Jawa Yogyakarta",
+        "label": "Kawung keraton",
+        "ornaments": [
+            "Pendopo Joglo",
+            "Kawung",
+            "Ukiran jati Yogyakarta"
+        ],
+        "summary": "Pendopo Joglo dan ukiran jati dipadukan dengan kawung empat bidang oval, bunga gading, dan warna krem-emas pada tema Jawa Yogyakarta.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "41575ea54f34a23008e12c81253769f564703209b60eeb24e00313439e424390",
+        "evidence": [
+            "https://www.indonesia.travel/id/id/travel-ideas/culture/batik-jawa"
+        ]
+    },
+    {
+        "id": "jawa-timur",
+        "province": "Jawa Timur",
+        "tradition": "Madura",
+        "label": "Tanean batik",
+        "ornaments": [
+            "Tanean Lanjhang",
+            "Batik Madura",
+            "Ukiran pintu kayu"
+        ],
+        "summary": "Halaman dan rumah terinspirasi Tanean Lanjhang, batik Madura merah-nila, serta ukiran pintu kayu memberi fokus Madura dari Jawa Timur.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "0606ddd2e8e716b773cfd6052b65c77cdf53b12d2437f31abbeb7587e0408503",
+        "evidence": [
+            "https://penerbit.brin.go.id/press/catalog/download/858/951/28615?inline=1",
+            "https://pamekasankab.go.id/berita/1426/launching-paket-sweet-trip-dan-fashion-batik-kepala-opd-warnai-hari-jadi-pamekasan-ke494"
+        ]
+    },
+    {
+        "id": "bali",
+        "province": "Bali",
+        "tradition": "Bali",
+        "label": "Patra prada",
+        "ornaments": [
+            "Candi bentar",
+            "Penjor",
+            "Prada dan poleng"
+        ],
+        "summary": "Candi bentar berukir, penjor, kain prada dan poleng, payung, serta kamboja menyusun suasana Bali dengan tangga batu yang berlapis.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "e3eefb56d16df9ffc37aacd9a504874f1c843dfad48b5c8bc26b2ab691cb753b",
+        "evidence": [
+            "http://127.0.0.1:8017/templates/preview.php?id=5889",
+            "https://www.indonesia.travel/uae/en/travel-ideas/culture/7-tradisi-perayaan-natal-unik-yang-cuma-bisa-ditemuin-diindonesiaaja"
+        ]
+    },
+    {
+        "id": "nusa-tenggara-barat",
+        "province": "Nusa Tenggara Barat",
+        "tradition": "Sasak",
+        "label": "Songket Sasak",
+        "ornaments": [
+            "Lumbung Sasak",
+            "Songket Sasak",
+            "Bale Tani"
+        ],
+        "summary": "Lumbung Sasak, unsur Bale Tani, dan songket membangun suasana Lombok melalui atap alang-alang, kayu hangat, serta bunga gading.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "6857b917d8242e4ea8bf42297ff903171c043aa6507edccf5713c4187d59f173",
+        "evidence": [
+            "https://www.indonesia.travel/id/id/destination/bali-nusa-tenggara/west-nusa-tenggara"
+        ]
+    },
+    {
+        "id": "nusa-tenggara-timur",
+        "province": "Nusa Tenggara Timur",
+        "tradition": "Sumba",
+        "label": "Ikat sabana",
+        "ornaments": [
+            "Uma Mbatangu",
+            "Tenun ikat Sumba",
+            "Rumbai hinggi"
+        ],
+        "summary": "Atap menara Uma Mbatangu, kain ikat Sumba bernuansa nila-merah tanah, dan rumbai tekstil diiringi bunga serta rumput sabana.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "8cae7eab995f303c70ff8b69709ec9e2fe1a9288fd93662d25b543e3dde04511",
+        "evidence": [
+            "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/west-nusa-tenggara/lombok---sumba"
+        ]
+    },
+    {
+        "id": "kalimantan-barat",
+        "province": "Kalimantan Barat",
+        "tradition": "Dayak Kanayatn",
+        "label": "Ukiran rimba",
+        "ornaments": [
+            "Rumah Radakng",
+            "Ukiran Kanayatn",
+            "Anyaman rotan"
+        ],
+        "summary": "Rumah Radakng berpanggung tinggi, ukiran kayu, dan anyaman rotan memberi fokus Dayak Kanayatn dengan anggrek serta dedaunan rimba.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "c9bf674aec2eb46f7eaefc3763fa72c6e5b23fce567530d2fdb20870264e58a2",
+        "evidence": [
+            "https://repositori.kemendikdasmen.go.id/5125/1/jantra%20juni%202015%20lite.pdf"
+        ]
+    },
+    {
+        "id": "kalimantan-tengah",
+        "province": "Kalimantan Tengah",
+        "tradition": "Dayak Ngaju",
+        "label": "Garing emas",
+        "ornaments": [
+            "Huma Betang",
+            "Benang bintik",
+            "Batang garing"
+        ],
+        "summary": "Huma Betang dan kain benang bintik terinspirasi batang garing dipadukan dengan kayu, rotan, dan anggrek pada tema Dayak Ngaju.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "d9d87cec5816f1f74789938386d4e4d1bc0073f19a2857731f043ea2cf119fa8",
+        "evidence": [
+            "https://visit.kalteng.go.id/benang-bintik/"
+        ]
+    },
+    {
+        "id": "kalimantan-selatan",
+        "province": "Kalimantan Selatan",
+        "tradition": "Banjar",
+        "label": "Sasirangan ungu",
+        "ornaments": [
+            "Bubungan Tinggi",
+            "Sasirangan",
+            "Ukiran kayu Banjar"
+        ],
+        "summary": "Atap curam Bubungan Tinggi, beranda kayu, dan sasirangan ungu membentuk suasana Banjar dengan anggrek lembayung serta melati.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "ef9a1bc2008e3c0fbc5f72574e4c2b33b819e80bc7f3ca27433eb6b46b92c21a",
+        "evidence": [
+            "https://www.indonesia.travel/id/id/travel-ideas/heritage/bubungan-tinggi-traditional-house",
+            "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan"
+        ]
+    },
+    {
+        "id": "kalimantan-timur",
+        "province": "Kalimantan Timur",
+        "tradition": "Dayak Benuaq",
+        "label": "Doyo hijau",
+        "ornaments": [
+            "Lamin Benuaq",
+            "Ulap doyo",
+            "Anyaman rotan"
+        ],
+        "summary": "Lamin Benuaq, tekstur serat ulap doyo, dan anyaman rotan menjadi fokus Dayak Benuaq, dengan kayu gelap serta anggrek gading.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "ca1f617367f1a526f9f12a06a9cfc4b4afa9d02720b5323c7730a280d55efb1f",
+        "evidence": [
+            "https://disdik.kutaibaratkab.go.id/kebudayaan/upt-tbs"
+        ]
+    },
+    {
+        "id": "kalimantan-utara",
+        "province": "Kalimantan Utara",
+        "tradition": "Tidung",
+        "label": "Baloy pesisir",
+        "ornaments": [
+            "Baloy Tidung",
+            "Ukiran kayu Baloy",
+            "Tekstil hijau laut"
+        ],
+        "summary": "Baloy Tidung, ukiran beranda, dan kayu berwarna madu disandingkan dengan tekstil hijau laut serta anggrek gading.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "3e2fe765ea0fd333f6e8df6d88c1d51c04dfd7f220417a37452503863e1ee2f7",
+        "evidence": [
+            "https://www.indonesia.travel/id/id/travel-ideas/heritage/baloy-traditional-house"
+        ]
+    },
+    {
+        "id": "sulawesi-utara",
+        "province": "Sulawesi Utara",
+        "tradition": "Minahasa",
+        "label": "Bentenan mawar",
+        "ornaments": [
+            "Walewangko",
+            "Tenun Bentenan",
+            "Tangga kayu berpasangan"
+        ],
+        "summary": "Rumah Walewangko dengan dua tangga depan dan tenun Bentenan membangun suasana Minahasa dengan bunga mawar serta kayu hangat.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "aa66dd9efeeeb060433ba235bf3d5cf30986f4dab190b44c8b6a7def35aea967",
+        "evidence": [
+            "https://repositori.kemendikdasmen.go.id/5509/1/59.%20Isi%20dan%20Sampul%20Rumah%20Adat%20Nusantara.pdf"
+        ]
+    },
+    {
+        "id": "gorontalo",
+        "province": "Gorontalo",
+        "tradition": "Gorontalo",
+        "label": "Karawo renda",
+        "ornaments": [
+            "Dulohupa",
+            "Sulam karawo",
+            "Ukiran beranda"
+        ],
+        "summary": "Dulohupa dan detail sulam karawo yang halus diiringi bunga gading, kayu hangat, serta aksen hijau-emas pada tema Gorontalo.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "fff1dd3b721266d447c94ee90a2dcad81962918621737968a2b257d80ec5633d",
+        "evidence": [
+            "https://www.indonesia.travel/id/en/travel-ideas/culture/gorontalo---karawo-traditional-embroidery"
+        ]
+    },
+    {
+        "id": "sulawesi-tengah",
+        "province": "Sulawesi Tengah",
+        "tradition": "Kaili",
+        "label": "Donggala ungu",
+        "ornaments": [
+            "Souraja",
+            "Tenun Donggala",
+            "Ukiran kayu Kaili"
+        ],
+        "summary": "Souraja atau Banua Oge dan tenun Donggala menjadi fokus Kaili; kayu berpanggung diiringi kain ungu-emas serta bunga lilak.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "69a07e5d4894e796a01fbb1a4c7ea8b74a0dd169273e206626f4991eefc95a80",
+        "evidence": [
+            "https://palukota.go.id/banua-oge/",
+            "https://repositori.kemendikdasmen.go.id/8233/1/ARSITEKTUR%20TRADISIONAL%20%20DAERAH%20SULTENG.pdf"
+        ]
+    },
+    {
+        "id": "sulawesi-barat",
+        "province": "Sulawesi Barat",
+        "tradition": "Mandar",
+        "label": "Saqbe sutra",
+        "ornaments": [
+            "Boyang",
+            "Lipa saqbe",
+            "Ukiran kayu Mandar"
+        ],
+        "summary": "Boyang dan lipa saqbe bermotif kotak-kotak dipadukan dengan kayu hangat, bunga mawar, serta anggrek pada tema Mandar.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "8923e338365cd16f41573d985817eaf57d91de55f5f8f8101e9c69ccfa66b9c1",
+        "evidence": [
+            "https://sulbar.kemenag.go.id/daerah/nuansa-adat-dan-tradisi-mandar-warnai-prosesi-penamatan-di-mtsn-1-polman-plt-kanwil-beri-apresiasi-hauiR"
+        ]
+    },
+    {
+        "id": "sulawesi-selatan",
+        "province": "Sulawesi Selatan",
+        "tradition": "Toraja",
+        "label": "Passura merah",
+        "ornaments": [
+            "Tongkonan",
+            "Ukiran pa'ssura",
+            "Tenun Toraja"
+        ],
+        "summary": "Atap Tongkonan dan ukiran pa'ssura merah-hitam-oker menjadi fokus Toraja, dengan kain tenun serta anggrek gading.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "6143013fa4bbe6abb4bbe71b92d8f3eb6151346096b28ba14bc1712b56feca86",
+        "evidence": [
+            "https://www.indonesia.travel/id/id/travel-ideas/heritage/tongkonan-traditional-house"
+        ]
+    },
+    {
+        "id": "sulawesi-tenggara",
+        "province": "Sulawesi Tenggara",
+        "tradition": "Buton",
+        "label": "Buton tenun",
+        "ornaments": [
+            "Kamali Malige",
+            "Tenun Buton",
+            "Balkon kayu bertingkat"
+        ],
+        "summary": "Kamali Malige bertingkat, ukiran balkon, dan tenun Buton membangun suasana Buton melalui kayu hangat serta bunga gading.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "a6c7eb7fe2621bc9191fc8a1afda2a37577f5d557af3cbd81e85fa733c4c3f78",
+        "evidence": [
+            "https://www.indonesia.travel/id/id/travel-ideas/culture/banua-tada"
+        ]
+    },
+    {
+        "id": "maluku",
+        "province": "Maluku",
+        "tradition": "Ambon",
+        "label": "Cengkih laut",
+        "ornaments": [
+            "Baileo",
+            "Flora cengkih",
+            "Anyaman serat"
+        ],
+        "summary": "Baileo terinspirasi arsitektur Ambon diiringi cengkih, anyaman serat, anggrek, serta warna biru laut yang lembut.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "3499394938bdf7d8c19c1dabddb1f169a7b12a56b0754eb36b8dc732b055b135",
+        "evidence": [
+            "https://ejournal.brin.go.id/kapata/article/view/11600",
+            "https://petapotensibudaya.malukuprov.go.id/odcb/bailleo-kakahang/"
+        ]
+    },
+    {
+        "id": "maluku-utara",
+        "province": "Maluku Utara",
+        "tradition": "Ternate",
+        "label": "Pala zamrud",
+        "ornaments": [
+            "Kedaton Ternate",
+            "Flora pala dan cengkih",
+            "Ukiran kayu"
+        ],
+        "summary": "Kedaton Ternate, ukiran kayu, dan flora pala-cengkih diolah menjadi suasana hijau-emas dengan bunga gading.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "77c775bab2ac17c7bea01d9d49db6e82b6e5b430c6b37f9e5b1a90bb8f14192c",
+        "evidence": [
+            "https://www.indonesia.travel/id/id/destination/maluku-papua/north-maluku/kedaton-kesultanan-ternate"
+        ]
+    },
+    {
+        "id": "papua",
+        "province": "Papua",
+        "tradition": "Sentani",
+        "label": "Kulit kayu Sentani",
+        "ornaments": [
+            "Rumah panggung Sentani",
+            "Lukisan kulit kayu khombouw",
+            "Anyaman serat"
+        ],
+        "summary": "Rumah panggung tepian Danau Sentani dan inspirasi lukisan kulit kayu khombouw memberi fokus Sentani, dengan serat alam serta anggrek.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "f7b5f41a4e930cc07d9e0b893d480db054ca7a8ee40a8130f4d4560296e3a67c",
+        "evidence": [
+            "https://ejournal.brin.go.id/kapata/article/view/11588",
+            "https://www.lingkunganhidup.papua.go.id/gi/fckimage/file/mamta1.pdf"
+        ]
+    },
+    {
+        "id": "papua-barat",
+        "province": "Papua Barat",
+        "tradition": "Arfak",
+        "label": "Serat Arfak",
+        "ornaments": [
+            "Mod Aki Aksa",
+            "Rumah Kaki Seribu",
+            "Anyaman serat Arfak"
+        ],
+        "summary": "Mod Aki Aksa atau Rumah Kaki Seribu menjadi fokus Arfak, dipadukan dengan kayu, serat alam, dan tumbuhan dataran tinggi.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "24fa49c16e51f0589ffe06bcfa8bf168e0c5733dec102dd985266d8208031339",
+        "evidence": [
+            "https://disbudpar.papuabaratprov.go.id/gallery/rumah-kaki-seribu-suku-arfak",
+            "https://komens.bappenas.go.id/public/storage/files/Dt.2.5_Rencana_Induk_Masterplan_Pengembangan_dan_Penataan_Distrik_Anggi_Tahun_2025-2045_2024.pdf"
+        ]
+    },
+    {
+        "id": "papua-barat-daya",
+        "province": "Papua Barat Daya",
+        "tradition": "Moi",
+        "label": "Serat Moi",
+        "ornaments": [
+            "Rumah Kambik Moi",
+            "Anyaman serat",
+            "Ukiran kayu"
+        ],
+        "summary": "Warisan arsitektur Kambik Moi dan anyaman serat menjadi inspirasi tema Moi dari Sorong, dengan kayu hangat serta bunga gading.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "314a74d69ce285bf27a4ae862e0bd243e2376a62eb0dbe80de63f2d4cf06e776",
+        "evidence": [
+            "https://repositori.kemendikdasmen.go.id/13202/1/TARI%20YOSIM%20PANCAR.pdf",
+            "https://brwa.id/profil/88"
+        ]
+    },
+    {
+        "id": "papua-tengah",
+        "province": "Papua Tengah",
+        "tradition": "Mee",
+        "label": "Noken tanah",
+        "ornaments": [
+            "Ema Owaa",
+            "Anyaman noken",
+            "Serat alam"
+        ],
+        "summary": "Arsitektur Ema Owaa dan jalinan noken memberi fokus Mee, dengan bahan kayu, serat alam, serta tumbuhan dataran tinggi.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "643606e246a1e7d894b3f9fdda362e9ad3395861fd6974d5bf35f71b3857d843",
+        "evidence": [
+            "https://ojs.lppmunvic.ac.id/index.php/jmace/article/view/4"
+        ]
+    },
+    {
+        "id": "papua-pegunungan",
+        "province": "Papua Pegunungan",
+        "tradition": "Dani",
+        "label": "Noken dataran tinggi",
+        "ornaments": [
+            "Honai",
+            "Anyaman noken",
+            "Atap ilalang"
+        ],
+        "summary": "Honai dan anyaman noken memberi fokus Dani, dengan atap ilalang, kayu alami, rumput pegunungan, serta bunga gading.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "48f95ca8a4b4f7c7bf91ac831876cc9deec8feca452d0e3bbb44fed7bf73d4db",
+        "evidence": [
+            "https://www.indonesia.travel/id/id/travel-ideas/heritage/honai-traditional-house-highlands-papua",
+            "https://www.indonesia.travel/id/id/travel-ideas/culture/noken-bag"
+        ]
+    },
+    {
+        "id": "papua-selatan",
+        "province": "Papua Selatan",
+        "tradition": "Asmat",
+        "label": "Ukir Asmat",
+        "ornaments": [
+            "Rumah Jew",
+            "Ukiran kayu Asmat",
+            "Anyaman serat"
+        ],
+        "summary": "Rumah Jew dan panel ukiran kayu menjadi inspirasi Asmat, dengan serat alam serta bunga gading dalam warna tanah, hitam, dan putih.",
+        "source": "Original image_gen illustration",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "65bd094f0843e0d69976322a5474e52497edee7d44f20b1f9534155a47134663",
+        "evidence": [
+            "https://papuaselatan.go.id/berita/gubernur-apolo-safanpo-hadiri-peresmian-rumah-adat-jew-di-kampung-syuru"
+        ]
+    }
+]

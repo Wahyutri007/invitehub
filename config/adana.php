@@ -30,7 +30,7 @@ return [
     'version' => '6.9.0',
     'constants' => [
         'APP_NAME' => (string) env('APP_NAME', 'Adana Wedding'),
-        'APP_VERSION' => '6.9.0',
+        'APP_VERSION' => '7.4.0',
         'APP_BRAND_NAME' => (string) env('APP_BRAND_NAME', 'Adana Wedding'),
         'APP_BRAND_TAGLINE' => (string) env('APP_BRAND_TAGLINE', 'Invitations That Begin Your Forever'),
         'APP_BRAND_LOGO' => ltrim((string) env('APP_BRAND_LOGO', 'assets/images/adana-wedding-logo.webp'), '/'),

@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: fallback;
+  src: url("/assets/templates/akaddigitech/66807e8e108c648c970aeace.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: fallback;
+  src: url("/assets/templates/akaddigitech/53eaa58cf4e7fc8d68a3b557.ttf") format('truetype');
+}

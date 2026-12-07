@@ -1,0 +1,5 @@
+.yt-empty[data-v-24e8e410] { padding: 2rem; text-align: center; color: rgb(170, 170, 170); border: 1px dashed rgb(221, 221, 221); border-radius: 6px; }
+.yt-wrap[data-v-24e8e410] { position: relative; width: 100%; padding-top: 56.25%; }
+.yt-wrap iframe[data-v-24e8e410] { position: absolute; inset: 0px; width: 100%; height: 100%; border: 0px; border-radius: inherit; }
+.yt-wrap iframe.no-interact[data-v-24e8e410] { pointer-events: none; }
+.yt-overlay[data-v-24e8e410] { position: absolute; inset: 0px; z-index: 2; display: block; cursor: pointer; background: transparent; }

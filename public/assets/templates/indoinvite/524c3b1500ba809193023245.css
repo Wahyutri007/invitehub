@@ -1,0 +1,14 @@
+@font-face {
+    font-family: 'Freebooter Script';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Freebooter Script'), url(/assets/templates/indoinvite/7d84e2289bf5e36d2a4d20d6.woff) format('woff');
+}
+@font-face {
+    font-family: 'Freebooter Script - Alts';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Freebooter Script - Alts'), url(/assets/templates/indoinvite/41b076d43700a92c86594fbb.woff) format('woff');
+}
+
+

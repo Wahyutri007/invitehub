@@ -1,0 +1,13 @@
+:root { overscroll-behavior: none; }
+#cover { background: rgb(0, 0, 0); }
+.title-gallery .title-child { display: inline-block; width: 100%; }
+.rundown-list-wrap { text-align: center; padding: 1.5rem; }
+.rundown-list-wrap .btn { border-color: rgb(255, 255, 255); color: rgb(255, 255, 255); }
+.rundown-list-wrap p { margin-bottom: 0px; }
+.rundown-list-wrap .schedule_title { text-transform: capitalize; }
+.rundown-list-wrap .schedule_address, .rundown-list-wrap .schedule_adress { margin-top: 1rem; font-size: 12px; }
+.rundown-list-wrap .item-rundown { margin-top: 1.5rem; }
+.rundown-list-wrap .item-rundown:first-child { margin-top: 0px; }
+.modal-content.transparant-glasses { background: rgba(255, 255, 255, 0.1); border-radius: 16px; box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 30px; backdrop-filter: blur(15.8px); border: 1px solid rgba(255, 255, 255, 0.3); color: rgb(255, 255, 255); }
+.giftbody-wrapper .bank-list { padding-left: 0px; }
+.giftbody-wrapper .bank-list li { list-style: none; }

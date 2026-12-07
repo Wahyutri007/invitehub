@@ -1,0 +1,10 @@
+.game-lr .lr-card .form-control, .game-lr .lr-sheet__body .form-control { border-radius: 10px; box-shadow: none; padding: 0.8rem !important; font-size: 0.9rem !important; color: rgb(243, 230, 204) !important; background: rgba(20, 26, 46, 0.45) !important; border: 1px solid rgba(243, 230, 204, 0.32) !important; }
+.game-lr .lr-card .form-control::placeholder, .game-lr .lr-sheet__body .form-control::placeholder { color: rgb(138, 147, 168); }
+.game-lr .lr-card .form-control:focus, .game-lr .lr-sheet__body .form-control:focus { border-color: rgb(240, 179, 92) !important; box-shadow: rgba(240, 179, 92, 0.3) 0px 0px 0px 3px !important; }
+.game-lr .lr-card .custom-control-label, .game-lr .lr-sheet__body .custom-control-label { font-size: 0.85rem !important; color: rgb(226, 210, 178); }
+.game-lr .lr-card .custom-control-input:checked ~ .custom-control-label::before, .game-lr .lr-sheet__body .custom-control-input:checked ~ .custom-control-label::before { background: rgb(240, 179, 92) !important; border-color: rgb(240, 179, 92) !important; }
+.game-lr .lr-card .col-form-label, .game-lr .lr-sheet__body .col-form-label { color: rgb(226, 210, 178); font-size: 0.8rem !important; padding-top: 0px !important; }
+.game-lr .lr-card .alert, .game-lr .lr-sheet__body .alert { border-radius: 10px; font-size: 0.82rem; padding: 0.5rem 0.75rem; }
+.game-lr .lr-card .lr-radio .custom-control, .game-lr .lr-sheet__body .lr-radio .custom-control { display: inline-block; margin-right: 1rem; margin-bottom: 0.4rem; }
+.game-lr .lr-card .form-group, .game-lr .lr-sheet__body .form-group { margin-bottom: 0.6rem; }
+.trigger-custom-design { display: none !important; }

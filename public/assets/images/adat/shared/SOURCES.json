@@ -1,0 +1,49 @@
+{
+  "reference": "https://weddingniadanroni.my.id/",
+  "retrieved_on": "2026-12-06",
+  "note": "Decorative theme layers only. No private photographs, guest responses, bank details, scripts or source music copied.",
+  "assets": [
+    {
+      "file": "assets/images/adat/shared/orn2.png",
+      "source": "https://weddingniadanroni.my.id/assets/tema/deariski/orn2.png",
+      "sha256": "842889146847898d6ef2fa556836eda6ebac90fe25945601d32d7c0cdc6d71a9",
+      "bytes": 159403,
+      "role": "Watercolor flower layer"
+    },
+    {
+      "file": "assets/images/adat/shared/orn3.png",
+      "source": "https://weddingniadanroni.my.id/assets/tema/deariski/orn3.png",
+      "sha256": "2d5dcc5c829b55d962eab3e66cb93606e06774fab84b8608a0692ba62322a84e",
+      "bytes": 159024,
+      "role": "Watercolor flower layer"
+    },
+    {
+      "file": "assets/images/adat/shared/orn4.png",
+      "source": "https://weddingniadanroni.my.id/assets/tema/deariski/orn4.png",
+      "sha256": "39d857d121e6b3a19c5100a4586cd8bf9a07ba6613a79b6b14a0682b3e1ba731",
+      "bytes": 85178,
+      "role": "Watercolor flower layer"
+    },
+    {
+      "file": "assets/images/adat/shared/orn5.png",
+      "source": "https://weddingniadanroni.my.id/assets/tema/deariski/orn5.png",
+      "sha256": "dc999c770c9872b2172c8a14352dfdf4a89f7535c925d95151182d50ef8e7510",
+      "bytes": 69134,
+      "role": "Watercolor flower layer"
+    },
+    {
+      "file": "assets/images/adat/shared/orn6.png",
+      "source": "https://weddingniadanroni.my.id/assets/tema/deariski/orn6.png",
+      "sha256": "07988b2f25eb24a1532944aea223f8877405b21224d8d376e5345210707dcdc6",
+      "bytes": 42923,
+      "role": "Watercolor flower layer"
+    },
+    {
+      "file": "assets/images/adat/shared/bg.png",
+      "source": "https://weddingniadanroni.my.id/assets/tema/deariski/bg.png",
+      "sha256": "1d52d7326eed9452c072df18f039bf568fcda98f8fe31fe70948036156907dbe",
+      "bytes": 2042398,
+      "role": "Paper texture"
+    }
+  ]
+}

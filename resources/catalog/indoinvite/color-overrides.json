@@ -1,0 +1,239 @@
+{
+  "161": {
+    "cover": {
+      "heading_color": "#212121"
+    },
+    "couple": {
+      "text_color": "#212121",
+      "heading_color": "#212121"
+    },
+    "events": {
+      "heading_color": "#212121"
+    },
+    "story": {
+      "heading_color": "#212121"
+    },
+    "gallery": {
+      "heading_color": "#212121"
+    },
+    "rsvp": {
+      "heading_color": "#212121"
+    },
+    "gifts": {
+      "heading_color": "#212121"
+    },
+    "footer": {
+      "heading_color": "#212121"
+    }
+  },
+  "79": {
+    "events": {
+      "text_color": "#212121"
+    },
+    "story": {
+      "text_color": "#212121"
+    },
+    "rsvp": {
+      "heading_color": "#212121"
+    }
+  },
+  "191": {
+    "events": {
+      "heading_color": "#212121"
+    },
+    "gallery": {
+      "text_color": "#fffaf3",
+      "heading_color": "#fffaf3"
+    },
+    "rsvp": {
+      "text_color": "#fffaf3"
+    }
+  },
+  "114": {
+    "cover": {
+      "text_color": "#212121"
+    },
+    "gallery": {
+      "text_color": "#212121"
+    },
+    "gifts": {
+      "text_color": "#212121"
+    }
+  },
+  "134": {
+    "couple": {
+      "text_color": "#212121"
+    },
+    "gallery": {
+      "heading_color": "#212121"
+    }
+  },
+  "166": {
+    "events": {
+      "heading_color": "#fffaf3"
+    },
+    "story": {
+      "text_color": "#212121"
+    },
+    "rsvp": {
+      "text_color": "#fffaf3",
+      "heading_color": "#fffaf3"
+    }
+  },
+  "91": {
+    "cover": {
+      "text_color": "#212121"
+    }
+  },
+  "113": {
+    "couple": {
+      "text_color": "#212121",
+      "heading_color": "#212121"
+    },
+    "rsvp": {
+      "text_color": "#fffaf3"
+    }
+  },
+  "523": {
+    "rsvp": {
+      "text_color": "#fffaf3"
+    },
+    "gifts": {
+      "text_color": "#212121",
+      "heading_color": "#212121"
+    },
+    "footer": {
+      "text_color": "#212121",
+      "heading_color": "#212121"
+    }
+  },
+  "522": {
+    "couple": {
+      "text_color": "#fffaf3",
+      "heading_color": "#fffaf3"
+    },
+    "story": {
+      "text_color": "#fffaf3",
+      "heading_color": "#fffaf3"
+    },
+    "gallery": {
+      "text_color": "#fffaf3"
+    }
+  },
+  "520": {
+    "cover": {
+      "text_color": "#fffaf3"
+    },
+    "gifts": {
+      "text_color": "#fffaf3"
+    }
+  },
+  "519": {
+    "story": {
+      "text_color": "#fffaf3"
+    },
+    "gallery": {
+      "text_color": "#fffaf3"
+    }
+  },
+  "518": {
+    "events": {
+      "text_color": "#fffaf3",
+      "heading_color": "#fffaf3"
+    },
+    "story": {
+      "heading_color": "#fffaf3"
+    },
+    "gallery": {
+      "heading_color": "#fffaf3"
+    },
+    "rsvp": {
+      "text_color": "#fffaf3"
+    },
+    "gifts": {
+      "text_color": "#fffaf3",
+      "heading_color": "#fffaf3"
+    },
+    "footer": {
+      "text_color": "#fffaf3"
+    }
+  },
+  "517": {
+    "couple": {
+      "text_color": "#212121",
+      "heading_color": "#212121"
+    },
+    "story": {
+      "text_color": "#212121"
+    },
+    "gallery": {
+      "text_color": "#212121",
+      "heading_color": "#212121"
+    },
+    "rsvp": {
+      "heading_color": "#212121"
+    },
+    "footer": {
+      "heading_color": "#212121"
+    }
+  },
+  "516": {
+    "story": {
+      "text_color": "#fffaf3",
+      "heading_color": "#fffaf3"
+    },
+    "gallery": {
+      "text_color": "#fffaf3",
+      "heading_color": "#fffaf3"
+    },
+    "rsvp": {
+      "text_color": "#fffaf3"
+    },
+    "footer": {
+      "text_color": "#fffaf3"
+    }
+  },
+  "515": {
+    "cover": {
+      "heading_color": "#212121"
+    },
+    "events": {
+      "text_color": "#fffaf3",
+      "heading_color": "#fffaf3"
+    },
+    "story": {
+      "text_color": "#fffaf3",
+      "heading_color": "#fffaf3"
+    },
+    "gallery": {
+      "text_color": "#fffaf3",
+      "heading_color": "#fffaf3"
+    },
+    "gifts": {
+      "text_color": "#fffaf3",
+      "heading_color": "#fffaf3"
+    }
+  },
+  "514": {
+    "events": {
+      "heading_color": "#fffaf3"
+    },
+    "story": {
+      "text_color": "#fffaf3"
+    },
+    "gallery": {
+      "heading_color": "#fffaf3"
+    },
+    "rsvp": {
+      "text_color": "#fffaf3",
+      "heading_color": "#fffaf3"
+    },
+    "gifts": {
+      "heading_color": "#fffaf3"
+    },
+    "footer": {
+      "text_color": "#fffaf3",
+      "heading_color": "#fffaf3"
+    }
+  }
+}

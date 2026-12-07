@@ -1,0 +1,458 @@
+[
+    {
+        "region": "aceh",
+        "style": "regal",
+        "label": "Pinto emas",
+        "ornaments": [
+            "Pinto Aceh",
+            "Sulur bunga",
+            "Tepian songket"
+        ],
+        "sha256": "15815d85ca1e89ce9f5d8c2b1777c39e30bc845bb23e98692ce1cdad044d1240",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "sumatera-utara",
+        "style": "woven",
+        "label": "Gorga merah",
+        "ornaments": [
+            "Ulos",
+            "Sulur gorga",
+            "Tepian merah hitam"
+        ],
+        "sha256": "c19b94c6fc53342e55420921ec850bb6719bed22e716dbfcc5093368ac037bd0",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "sumatera-barat",
+        "style": "regal",
+        "label": "Songket gonjong",
+        "ornaments": [
+            "Pucuk rebung",
+            "Lengkung gonjong",
+            "Tepian songket"
+        ],
+        "sha256": "3fed06ccaa3d764d771dcea4360314756c3c903f8915640f8184a4a41a60714a",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "riau",
+        "style": "regal",
+        "label": "Rebung zamrud",
+        "ornaments": [
+            "Pucuk rebung Melayu",
+            "Kisi songket",
+            "Sulur berpasangan"
+        ],
+        "sha256": "3d89a81407127dd66840c175c75167cd185817b977fefd1772b9d81ad7f3f366",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "kepulauan-riau",
+        "style": "coastal",
+        "label": "Songket bahari",
+        "ornaments": [
+            "Songket Melayu",
+            "Kisi bunga",
+            "Garis ombak"
+        ],
+        "sha256": "50379716040bcaacc3918a6ca6e8cf79c41a0331c84e178e7819b6d6f0faf28a",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "jambi",
+        "style": "batik",
+        "label": "Angso tembaga",
+        "ornaments": [
+            "Batik angso duo",
+            "Sulur berhadapan",
+            "Bingkai tembaga"
+        ],
+        "sha256": "fa79816bdbe0d5b3cfcccbd1893af8b669523b3b43bd5d3eb51882a7dd60c329",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "sumatera-selatan",
+        "style": "regal",
+        "label": "Lepus marun",
+        "ornaments": [
+            "Songket lepus",
+            "Kisi bunga",
+            "Tepian emas"
+        ],
+        "sha256": "50d6cf2b02bb847809eab1c87b062a30e4d555cf3049c6a491b0a2263fd6c0de",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "bengkulu",
+        "style": "batik",
+        "label": "Besurek lembayung",
+        "ornaments": [
+            "Inspirasi besurek floral",
+            "Sulur bunga",
+            "Titik batik"
+        ],
+        "sha256": "45b6684374a030daf475825136e9492db5b6eb7a75b01d2a83653f958b4d7525",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "lampung",
+        "style": "regal",
+        "label": "Tapis siger",
+        "ornaments": [
+            "Tapis",
+            "Siluet siger",
+            "Pola segitiga"
+        ],
+        "sha256": "4b665a42bc5f6ff45bd5b5cb01b9d80875a31a5366185f00679dfc53053c2072",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "bangka-belitung",
+        "style": "coastal",
+        "label": "Cual mutiara",
+        "ornaments": [
+            "Tenun cual",
+            "Kisi bunga",
+            "Rangkaian titik"
+        ],
+        "sha256": "7986b1d8c0496edf306a6c6779344848847bd415e6fda4e706768a1cdd9b4f13",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "jakarta",
+        "style": "carved",
+        "label": "Gigi balang hijau",
+        "ornaments": [
+            "Gigi balang",
+            "Kisi geometris",
+            "Tepian rumah Betawi"
+        ],
+        "sha256": "e28d2e0148f3d180feb62b412fb503c9d6a7aad34f34198c2cd97370cb34af61",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "banten",
+        "style": "woven",
+        "label": "Tenun Baduy",
+        "ornaments": [
+            "Inspirasi tenun Baduy",
+            "Garis anyaman",
+            "Tepian nila"
+        ],
+        "sha256": "c330a60ba20a0516c1f4c2ae05554fae132896458ec837dc4897df0c10538b7f",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "jawa-barat",
+        "style": "cloud",
+        "label": "Mega mendung",
+        "ornaments": [
+            "Awan mega mendung",
+            "Lengkung berlapis",
+            "Tepian biru"
+        ],
+        "sha256": "ea2e21f4eae4d0266ab3867493bf3dd9b25df8d26ea7f1cf4a410cd80d18736b",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "jawa-tengah",
+        "style": "batik",
+        "label": "Parang soga",
+        "ornaments": [
+            "Inspirasi batik parang",
+            "Garis diagonal",
+            "Titik batik"
+        ],
+        "sha256": "f12322e917defcac65333e527f50a51980561a31bf310d4bce4576a1ffe69f4b",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "yogyakarta",
+        "style": "batik",
+        "label": "Kawung keraton",
+        "ornaments": [
+            "Kawung",
+            "Empat bidang oval",
+            "Titik batik"
+        ],
+        "sha256": "5b14e8b00e7f67b0960c7d8b6a2fcb07ff66fd0ebf9070b14899f1f7068f19c9",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "jawa-timur",
+        "style": "gate",
+        "label": "Gapura tembaga",
+        "ornaments": [
+            "Batik pesisiran",
+            "Susunan gapura",
+            "Tepian bertingkat"
+        ],
+        "sha256": "4d44934dda9ae5edd3dacc73e6fbeb61b0a33a3dd441725839640e98fc1481a8",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "bali",
+        "style": "gate",
+        "label": "Patra prada",
+        "ornaments": [
+            "Inspirasi patra",
+            "Kisi gringsing",
+            "Gapura berpasangan"
+        ],
+        "sha256": "a9b6d8d52d511f966289606d5adb6ca34d544667db4aa8b42c7b3611e640382c",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "nusa-tenggara-barat",
+        "style": "ikat",
+        "label": "Songket Sasak",
+        "ornaments": [
+            "Songket Sasak",
+            "Belah ketupat",
+            "Tepian tenun"
+        ],
+        "sha256": "b56b912942153d781b249a6cc737ef404946552c0c72b8030b2d0057cbbd4573",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "nusa-tenggara-timur",
+        "style": "ikat",
+        "label": "Ikat sabana",
+        "ornaments": [
+            "Inspirasi ikat Sumba",
+            "Geometri bertingkat",
+            "Tepian rumbai"
+        ],
+        "sha256": "d5ed7dfacd87250fdf31f498c34179a45a1c23fc1e63098f7763d0ca2fa57e80",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "kalimantan-barat",
+        "style": "carved",
+        "label": "Ukiran rimba",
+        "ornaments": [
+            "Inspirasi sulur Dayak",
+            "Lengkung berpasangan",
+            "Tepian ukir"
+        ],
+        "sha256": "fc17684f3bd2993d76b7d698762a24995236d69e3038dec8822499a2383c2fb2",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "kalimantan-tengah",
+        "style": "carved",
+        "label": "Garing emas",
+        "ornaments": [
+            "Inspirasi batang garing",
+            "Cabang simetris",
+            "Tepian ukir"
+        ],
+        "sha256": "4ffa57ba64a7607b6cbf1127707e9ea3c60379c536fe95700ffe0b51210466ce",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "kalimantan-selatan",
+        "style": "cloud",
+        "label": "Sasirangan ungu",
+        "ornaments": [
+            "Inspirasi sasirangan",
+            "Garis bergelombang",
+            "Tepian berlapis"
+        ],
+        "sha256": "ea88829a27f31a833feda9b7a541532d3179a5f545e22406b9262b69993623ed",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "kalimantan-timur",
+        "style": "carved",
+        "label": "Doyo hijau",
+        "ornaments": [
+            "Inspirasi ulap doyo",
+            "Sulur ukir",
+            "Kisi tenun"
+        ],
+        "sha256": "b4274139bb73b6585a53c887183924c9aba875fabc0816e5505288db6c786190",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "kalimantan-utara",
+        "style": "coastal",
+        "label": "Baloy pesisir",
+        "ornaments": [
+            "Inspirasi sulur Baloy",
+            "Kisi berpasangan",
+            "Garis pesisir"
+        ],
+        "sha256": "1d1f0554f9c9081351de87fd9d06cd584a6045ba7f1f8c29c22895ce3d588176",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "sulawesi-utara",
+        "style": "woven",
+        "label": "Bentenan mawar",
+        "ornaments": [
+            "Inspirasi tenun Bentenan",
+            "Kisi anyaman",
+            "Tepian berulang"
+        ],
+        "sha256": "499fba2fee68edfee58aed22b64c7e8567c37ce491accc876950821cdb0db4e1",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "gorontalo",
+        "style": "lace",
+        "label": "Karawo renda",
+        "ornaments": [
+            "Inspirasi karawo",
+            "Bunga geometris",
+            "Kisi sulam"
+        ],
+        "sha256": "2bb6fb679c4155df2b56a7392ced8f4e61e0d3d2dc42c8ececd42a7893ad29bb",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "sulawesi-tengah",
+        "style": "ikat",
+        "label": "Donggala ungu",
+        "ornaments": [
+            "Inspirasi tenun Donggala",
+            "Belah ketupat",
+            "Kisi tekstil"
+        ],
+        "sha256": "c7eb64f44f6beb803d052c5db7d4f1207e94fd75e4142fbb9050585c38a39cdc",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "sulawesi-barat",
+        "style": "woven",
+        "label": "Saqbe sutra",
+        "ornaments": [
+            "Inspirasi lipa saqbe",
+            "Kisi kotak",
+            "Tepian tenun"
+        ],
+        "sha256": "5c2f94cbc44b3f9376291a41ce3ccc066d49922e026e6aa6b2d1a0fb93e12712",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "sulawesi-selatan",
+        "style": "carved",
+        "label": "Passura merah",
+        "ornaments": [
+            "Inspirasi pa’ssura",
+            "Lingkaran geometris",
+            "Tepian ukir"
+        ],
+        "sha256": "48f7298907da4d367d7c06175eb39c3ed49cca50aa6557eb760dab2e00c9a928",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "sulawesi-tenggara",
+        "style": "woven",
+        "label": "Buton tenun",
+        "ornaments": [
+            "Inspirasi tenun Buton",
+            "Kisi berlapis",
+            "Tepian tekstil"
+        ],
+        "sha256": "0717def67b07571c13bc5ac1d028e57ae54f43b31670b000518fdface2e08cab",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "maluku",
+        "style": "coastal",
+        "label": "Cengkih laut",
+        "ornaments": [
+            "Inspirasi tenun Maluku",
+            "Rangkaian cengkih",
+            "Garis ombak"
+        ],
+        "sha256": "7b68327a6e05d37897ace93e27f7b82de6aa58051d111316be140230a46595bf",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "maluku-utara",
+        "style": "coastal",
+        "label": "Pala zamrud",
+        "ornaments": [
+            "Rangkaian pala dan cengkih",
+            "Sulur berpasangan",
+            "Garis ombak"
+        ],
+        "sha256": "1dcedd057beb9bf1264f6836d84f945b5cf1a55a6f894f45aa639659f700d244",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "papua",
+        "style": "bark",
+        "label": "Kulit kayu Sentani",
+        "ornaments": [
+            "Inspirasi kulit kayu Sentani",
+            "Geometri berulang",
+            "Titik berpasangan"
+        ],
+        "sha256": "2b456907c3bcfc820262fc366a2c5ad4594114e74f2dbab138c31d1395aa3ceb",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "papua-barat",
+        "style": "bark",
+        "label": "Serat Arfak",
+        "ornaments": [
+            "Inspirasi serat Arfak",
+            "Jalinan anyaman",
+            "Tepian bertingkat"
+        ],
+        "sha256": "763a7847317ef1c9a4de17f7970fc46de6911a024b67b7e06d24d87b71123f79",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "papua-barat-daya",
+        "style": "coastal",
+        "label": "Anyaman bahari",
+        "ornaments": [
+            "Inspirasi anyaman pesisir",
+            "Garis ombak",
+            "Jalinan geometris"
+        ],
+        "sha256": "cd9a0e0aa34eccbe411420cf3f0f17c48cfad1f3546208e901ba0e46268ac1c6",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "papua-tengah",
+        "style": "bark",
+        "label": "Noken tanah",
+        "ornaments": [
+            "Inspirasi noken",
+            "Jalinan simpul",
+            "Tepian serat"
+        ],
+        "sha256": "b534ad1107f9ae21ca3a1c6307804d1bd324aba65e00ee235c60b550317ccbba",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "papua-pegunungan",
+        "style": "ikat",
+        "label": "Noken dataran tinggi",
+        "ornaments": [
+            "Inspirasi noken pegunungan",
+            "Jalinan simpul",
+            "Tepian rumbai"
+        ],
+        "sha256": "0f4c09a46ee28cefd296bf38f3c2b049bfda78bd2c90c76a6a0d4da140d637dc",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    },
+    {
+        "region": "papua-selatan",
+        "style": "bark",
+        "label": "Ukir Asmat",
+        "ornaments": [
+            "Inspirasi ukiran Asmat",
+            "Geometri berhadapan",
+            "Garis kayu"
+        ],
+        "sha256": "9937b7e4568efebdbadd4e8088cad3e0be347464965a1b1d1f04e660eba5dc25",
+        "technique": "Original decorative vector geometry with the existing local textile border"
+    }
+]

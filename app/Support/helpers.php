@@ -31,7 +31,16 @@ function adana_public_path(string $path = ''): string
 }
 function base_url(string $path = ''): string
 {
-    return rtrim(BASE_URL, '/') . '/' . ltrim($path, '/');
+    $base = rtrim(BASE_URL, '/');
+    if (!empty($_SERVER['HTTP_HOST']) && app()->bound('request')) {
+        $request = app('request');
+        $scheme = $request->getScheme();
+        $proxyIsTrusted = TRUSTED_PROXY_HEADERS || in_array($request->server->get('REMOTE_ADDR'), ['127.0.0.1', '::1'], true);
+        $forwardedScheme = strtolower(trim(explode(',', (string) $request->header('X-Forwarded-Proto', ''))[0]));
+        if ($proxyIsTrusted && $forwardedScheme === 'https') $scheme = 'https';
+        $base = $scheme . '://' . $request->getHttpHost() . rtrim((string) parse_url(BASE_URL, PHP_URL_PATH), '/');
+    }
+    return $base . '/' . ltrim($path, '/');
 }
 
 function brand_name(): string
@@ -494,6 +503,110 @@ function invitation_profile(array $invitation): array
     ]);
 }
 
+function template_sample_invitation(array $template): array
+{
+    $eventType = normalize_invitation_type((string)($template['event_type'] ?? 'general'));
+    $typeConfig = invitation_type_catalog()[$eventType];
+    $samplePrimary = trim((string)($typeConfig['sample_primary'] ?? 'Nama Acara')) ?: 'Nama Acara';
+    $sampleSecondary = trim((string)($typeConfig['sample_secondary'] ?? ''));
+    $defaultTitle = trim((string)($typeConfig['default_title'] ?? ''));
+    if ($defaultTitle === '') $defaultTitle = trim((string)($template['name'] ?? 'Undangan Acara')) ?: 'Undangan Acara';
+
+    return [
+        'title' => $defaultTitle,
+        'invitation_type' => $eventType,
+        'invitation_meta' => json_encode([
+            'primary_name' => $samplePrimary,
+            'secondary_name' => $sampleSecondary,
+        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
+        'bride_name' => $samplePrimary,
+        'groom_name' => $sampleSecondary,
+        'bride_nickname' => $samplePrimary,
+        'groom_nickname' => $sampleSecondary,
+        'quote' => trim((string)($typeConfig['cover_subtitle'] ?? '')),
+    ];
+}
+
+function wedding_template_design_color(?string $color): ?string
+{
+    $color = trim((string)$color);
+    return preg_match('/^#[0-9a-fA-F]{6}$/', $color) ? $color : null;
+}
+
+function wedding_template_design_columns_ready(): bool
+{
+    try {
+        $stmt = db()->prepare("SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='weddings' AND COLUMN_NAME IN ('selected_template_id','design_primary_color','design_secondary_color')");
+        $stmt->execute();
+        return (int)$stmt->fetchColumn() === 3;
+    } catch (Throwable $error) {
+        return false;
+    }
+}
+
+function ensure_wedding_template_design_schema(): void
+{
+    if (!schema_write_allowed()) return;
+    static $done = false;
+    if ($done) return;
+    $pdo = db();
+    if ($pdo->inTransaction()) return;
+
+    $columns = [
+        'selected_template_id' => "ALTER TABLE weddings ADD COLUMN selected_template_id INT DEFAULT NULL AFTER theme_id",
+        'design_primary_color' => "ALTER TABLE weddings ADD COLUMN design_primary_color VARCHAR(20) DEFAULT NULL AFTER selected_template_id",
+        'design_secondary_color' => "ALTER TABLE weddings ADD COLUMN design_secondary_color VARCHAR(20) DEFAULT NULL AFTER design_primary_color",
+    ];
+    foreach ($columns as $column => $sql) {
+        $stmt = $pdo->prepare("SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='weddings' AND COLUMN_NAME=?");
+        $stmt->execute([$column]);
+        if ((int)$stmt->fetchColumn() === 0) $pdo->exec($sql);
+    }
+
+    if (wedding_template_design_columns_ready()) {
+        $idx = $pdo->prepare("SELECT COUNT(*) FROM information_schema.STATISTICS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='weddings' AND INDEX_NAME='idx_weddings_selected_template'");
+        $idx->execute();
+        if ((int)$idx->fetchColumn() === 0) $pdo->exec('ALTER TABLE weddings ADD KEY idx_weddings_selected_template (selected_template_id)');
+    }
+    $done = true;
+}
+
+function wedding_template_cover_image(array $template, array $blocks = []): string
+{
+    $blocks = $blocks ?: normalize_visual_blocks(is_array($template['blocks'] ?? null) ? $template['blocks'] : decode_builder_json($template['blocks_json'] ?? '[]'));
+    foreach ($blocks as $block) {
+        if (($block['type'] ?? '') !== 'cover') continue;
+        $style = is_array($block['style'] ?? null) ? $block['style'] : [];
+        $cover = safe_public_url((string)($style['backgroundImage'] ?? ''), true);
+        if ($cover !== '') return $cover;
+    }
+    return safe_public_url((string)($template['preview_image'] ?? ''), true);
+}
+
+function wedding_apply_block_palette(array $wedding, array $blocks): array
+{
+    $designPrimary = wedding_template_design_color((string)($wedding['design_primary_color'] ?? ''));
+    $designSecondary = wedding_template_design_color((string)($wedding['design_secondary_color'] ?? ''));
+    $blockPrimary = null;
+    $blockSecondary = null;
+
+    foreach ($blocks as $block) {
+        $style = is_array($block['style'] ?? null) ? $block['style'] : [];
+        if ($blockPrimary === null) $blockPrimary = wedding_template_design_color((string)($style['accentColor'] ?? ''));
+        if ($blockSecondary === null && ($block['block_type'] ?? $block['type'] ?? '') !== 'cover') {
+            $blockSecondary = wedding_template_design_color((string)($style['backgroundColor'] ?? ''));
+        }
+        if ($blockPrimary !== null && $blockSecondary !== null) break;
+    }
+
+    if ($designPrimary !== null) $wedding['primary_color'] = $designPrimary;
+    elseif ($blockPrimary !== null) $wedding['primary_color'] = $blockPrimary;
+
+    if ($designSecondary !== null) $wedding['secondary_color'] = $designSecondary;
+    elseif ($blockSecondary !== null) $wedding['secondary_color'] = $blockSecondary;
+
+    return $wedding;
+}
 function builder_decoration_catalog(): array
 {
     $catalog = [];
@@ -604,6 +717,10 @@ function normalize_builder_section_motion(array $style): array
     $catalog = [];
     foreach (builder_section_motion_catalog() as $motion) $catalog[(string)$motion['id']] = $motion;
     $preset = (string)($style['cinematicMotion'] ?? 'section-motion-002');
+    if ($preset === 'none') {
+        return ['cinematicMotion' => 'none', 'cinematicFamily' => 'none', 'cinematicIntensity' => 1,
+            'cinematicDuration' => .25, 'cinematicDelay' => 0, 'cinematicParallax' => 0];
+    }
     $motion = $catalog[$preset] ?? reset($catalog);
     return [
         'cinematicMotion' => (string)$motion['id'],
@@ -612,6 +729,71 @@ function normalize_builder_section_motion(array $style): array
         'cinematicDuration' => (float)max(.25, min(4, (float)($style['cinematicDuration'] ?? $motion['duration']))),
         'cinematicDelay' => (float)max(0, min(4, (float)($style['cinematicDelay'] ?? 0))),
         'cinematicParallax' => (float)max(0, min(40, (float)($style['cinematicParallax'] ?? 0))),
+    ];
+}
+
+function builder_slide_transition_catalog(): array
+{
+    $families = [
+        ['Rumah Gadang', 'Nusantara', 'rumah-gadang'],
+        ['Awan', 'Lembut', 'awan'],
+        ['Batik Kawung', 'Batik', 'batik-kawung'],
+        ['Batik Parang', 'Batik', 'batik-parang'],
+        ['Gunungan', 'Tradisi', 'gunungan'],
+        ['Tirai', 'Elegan', 'tirai'],
+        ['Gelombang', 'Alam', 'gelombang'],
+        ['Kelopak', 'Floral', 'kelopak'],
+        ['Geometris', 'Modern', 'geometris'],
+        ['Cahaya', 'Sinematik', 'cahaya'],
+    ];
+    $variants = [
+        ['Halus', 'center', 1.18], ['Ringkas', 'left', .94], ['Tenang', 'right', 1.48],
+        ['Dari Kiri', 'left', 1.22], ['Dari Kanan', 'right', 1.22],
+        ['Dari Atas', 'up', 1.28], ['Dari Bawah', 'down', 1.28],
+        ['Mendekat', 'in', 1.34], ['Menjauh', 'out', 1.34], ['Dramatis', 'center', 1.68],
+    ];
+    $catalog = [];
+    foreach ($families as $familyIndex => [$label, $category, $family]) {
+        foreach ($variants as $variantIndex => [$variant, $direction, $duration]) {
+            $number = ($familyIndex * count($variants)) + $variantIndex + 1;
+            $catalog[] = [
+                'id' => 'slide-transition-' . str_pad((string)$number, 3, '0', STR_PAD_LEFT),
+                'name' => $label . ' ' . $variant,
+                'family_label' => $label,
+                'category_label' => $category,
+                'family' => $family,
+                'variant' => $variantIndex + 1,
+                'direction' => $direction,
+                'duration' => round($duration + (($familyIndex % 3) * .04), 2),
+                'number' => $number,
+            ];
+        }
+    }
+    return $catalog;
+}
+
+function normalize_builder_slide_transition(array $style): array
+{
+    $catalog = [];
+    foreach (builder_slide_transition_catalog() as $transition) $catalog[(string)$transition['id']] = $transition;
+    $preset = (string)($style['slideTransition'] ?? 'none');
+    if ($preset === 'none' || !isset($catalog[$preset])) {
+        return [
+            'slideTransition' => 'none',
+            'slideTransitionFamily' => 'none',
+            'slideTransitionVariant' => 0,
+            'slideTransitionDirection' => 'center',
+            'slideTransitionDuration' => 1.18,
+        ];
+    }
+    $transition = $catalog[$preset];
+    $duration = array_key_exists('slideTransitionDuration', $style) ? max(.7, min(2.4, (float)$style['slideTransitionDuration'])) : (float)$transition['duration'];
+    return [
+        'slideTransition' => (string)$transition['id'],
+        'slideTransitionFamily' => (string)$transition['family'],
+        'slideTransitionVariant' => (int)$transition['variant'],
+        'slideTransitionDirection' => (string)$transition['direction'],
+        'slideTransitionDuration' => $duration,
     ];
 }
 
@@ -1414,6 +1596,11 @@ function default_wedding_blocks(): array
                 'cinematicDuration' => .82,
                 'cinematicDelay' => 0,
                 'cinematicParallax' => 0,
+                'slideTransition' => 'none',
+                'slideTransitionFamily' => 'none',
+                'slideTransitionVariant' => 0,
+                'slideTransitionDirection' => 'center',
+                'slideTransitionDuration' => 1.18,
                 'loaderStyle' => $key === 'cover' ? 'monogram' : 'none',
                 'loaderText' => 'Membuka undangan',
                 'loaderDuration' => 1.2,
@@ -1586,9 +1773,23 @@ function normalize_visual_blocks(array $items): array
         $styleInput = is_array($item['style'] ?? null) ? $item['style'] : [];
         $style = array_merge($definition['style'], sanitize_builder_map(
             $styleInput,
-            ['backgroundColor', 'textColor', 'accentColor', 'alignment', 'titleAlignment', 'subtitleAlignment', 'bodyAlignment', 'titleMaxWidth', 'subtitleMaxWidth', 'bodyMaxWidth', 'paddingTop', 'paddingBottom', 'minHeight', 'fontFamily', 'titleFontFamily', 'subtitleFontFamily', 'bodyFontFamily', 'titleSize', 'subtitleSize', 'bodySize', 'titleWeight', 'subtitleWeight', 'bodyWeight', 'titleLineHeight', 'subtitleLineHeight', 'bodyLineHeight', 'titleLetterSpacing', 'subtitleLetterSpacing', 'bodyLetterSpacing', 'titleTransform', 'animation', 'backgroundImage', 'backgroundPositionX', 'backgroundPositionY', 'backgroundScale', 'coverMediaMode', 'overlay', 'borderStyle', 'borderColor', 'borderWidth', 'borderRadius', 'borderAnimation', 'borderInset', 'mediaLayout', 'mediaHeight', 'cinematicMotion', 'cinematicDuration', 'cinematicDelay', 'cinematicParallax', 'loaderStyle', 'loaderText', 'loaderDuration', 'navigationStyle', 'musicStyle', 'ambientEffect'],
+            ['regionalScene', 'regionalMotion', 'backgroundColor', 'textColor', 'accentColor', 'headingColor', 'canvasWidth', 'alignment', 'titleAlignment', 'subtitleAlignment', 'bodyAlignment', 'titleMaxWidth', 'subtitleMaxWidth', 'bodyMaxWidth', 'paddingTop', 'paddingBottom', 'minHeight', 'fontFamily', 'titleFontFamily', 'subtitleFontFamily', 'bodyFontFamily', 'titleSize', 'subtitleSize', 'bodySize', 'titleWeight', 'subtitleWeight', 'bodyWeight', 'titleLineHeight', 'subtitleLineHeight', 'bodyLineHeight', 'titleLetterSpacing', 'subtitleLetterSpacing', 'bodyLetterSpacing', 'titleTransform', 'animation', 'backgroundImage', 'backgroundPositionX', 'backgroundPositionY', 'backgroundScale', 'coverMediaMode', 'overlay', 'borderStyle', 'borderColor', 'borderWidth', 'borderRadius', 'borderAnimation', 'borderInset', 'mediaLayout', 'mediaHeight', 'cinematicMotion', 'cinematicDuration', 'cinematicDelay', 'cinematicParallax', 'slideTransition', 'slideTransitionDuration', 'loaderStyle', 'loaderText', 'loaderDuration', 'navigationStyle', 'musicStyle', 'ambientEffect'],
             1000
         ));
+        $style = array_merge($style, \App\Support\InvitationSectionEditor::metadata($styleInput));
+        if (($styleInput['backgroundFallback'] ?? '') === 'none') {
+            $style['backgroundFallback'] = 'none';
+        }
+        if ((int) ($styleInput['sourceTemplate'] ?? 0) > 0) {
+            $style['sourceTemplate'] = (int) $styleInput['sourceTemplate'];
+            if (in_array($styleInput['sourceProvider'] ?? '', \App\Support\ImportedTemplateCatalog::PROVIDERS, true)) {
+                $style['sourceProvider'] = $styleInput['sourceProvider'];
+            }
+        }
+        if ((int) ($styleInput['importedSource'] ?? 0) > 0 && is_array($styleInput['sourceComposition'] ?? null)) {
+            $style['importedSource'] = (int) $styleInput['importedSource'];
+            $style['sourceComposition'] = \App\Support\ImportedTemplateCatalog::normalizeComposition($styleInput['sourceComposition']);
+        }
         $fallbackColors = $type === 'cover'
             ? ['backgroundColor' => '#253633', 'textColor' => '#ffffff', 'accentColor' => '#2f756c']
             : ($type === 'footer'
@@ -1611,6 +1812,7 @@ function normalize_visual_blocks(array $items): array
             ? normalize_builder_opening($styleInput['opening'] ?? ($definition['style']['opening'] ?? []))
             : normalize_builder_opening([]);
         $style = array_merge($style, normalize_builder_section_motion($styleInput + $style));
+        $style = array_merge($style, normalize_builder_slide_transition($styleInput + $style));
         $style = array_merge($style, $type === 'cover' ? normalize_builder_experience($styleInput + $style) : normalize_builder_experience(['loaderStyle' => 'none', 'navigationStyle' => 'none']));
         $visible = array_key_exists('visible', $item) ? (bool)$item['visible'] : true;
         if ($type === 'cover') {
@@ -1682,7 +1884,10 @@ function save_wedding_blocks(int $weddingId, array $items): array
 function wedding_block_inline_style(array $style): string
 {
     $declarations = [];
-    $colorKeys = ['backgroundColor' => 'background-color', 'textColor' => 'color', 'accentColor' => '--block-accent'];
+    $colorKeys = ['backgroundColor' => 'background-color', 'textColor' => 'color', 'accentColor' => '--block-accent', 'headingColor' => '--block-heading-color'];
+    if (!empty($style['canvasWidth'])) {
+        $declarations[] = 'max-width:' . max(320, min(960, (int)$style['canvasWidth'])) . 'px;width:100%;margin-inline:auto';
+    }
     foreach ($colorKeys as $key => $cssName) {
         $value = trim((string)($style[$key] ?? ''));
         if ($value && preg_match('/^(#[0-9a-fA-F]{3,8}|rgba?\([0-9., %]+\)|hsla?\([0-9., %]+\))$/', $value)) {
@@ -1759,13 +1964,15 @@ function wedding_block_inline_style(array $style): string
     $declarations[] = '--cover-photo-x:' . $coverMedia['backgroundPositionX'] . '%';
     $declarations[] = '--cover-photo-y:' . $coverMedia['backgroundPositionY'] . '%';
     $declarations[] = '--cover-photo-scale:' . ($coverMedia['backgroundScale'] / 100);
-    $backgroundImage = trim((string)($style['backgroundImage'] ?? ''));
-    if ($backgroundImage && filter_var($backgroundImage, FILTER_VALIDATE_URL) && preg_match('#^https?://#i', $backgroundImage)) {
+    $backgroundImage = safe_public_url(trim((string)($style['backgroundImage'] ?? '')), true);
+    if ($backgroundImage !== '') {
         $safeUrl = str_replace(["'", '"', ')', '('], '', $backgroundImage);
         $overlay = max(0, min(0.9, (float)($style['overlay'] ?? 0.35)));
         $declarations[] = "background-image:linear-gradient(rgba(0,0,0,{$overlay}),rgba(0,0,0,{$overlay})),url('{$safeUrl}')";
         $declarations[] = $coverMedia['backgroundScale'] > 100 ? 'background-size:' . $coverMedia['backgroundScale'] . '% auto' : 'background-size:cover';
         $declarations[] = 'background-position:' . $coverMedia['backgroundPositionX'] . '% ' . $coverMedia['backgroundPositionY'] . '%';
+    } elseif (($style['backgroundFallback'] ?? '') === 'none') {
+        $declarations[] = 'background-image:none';
     }
     return implode(';', $declarations);
 }
@@ -2719,6 +2926,7 @@ function ensure_template_library_schema(): void
         name VARCHAR(140) NOT NULL,
         slug VARCHAR(160) NOT NULL UNIQUE,
         category VARCHAR(80) NOT NULL DEFAULT 'general',
+        event_type VARCHAR(60) NOT NULL DEFAULT 'wedding',
         description TEXT DEFAULT NULL,
         preview_image TEXT DEFAULT NULL,
         primary_color VARCHAR(20) NOT NULL DEFAULT '#b68b2d',
@@ -2730,9 +2938,22 @@ function ensure_template_library_schema(): void
         created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
         updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
         KEY idx_template_status_order (status, sort_order),
+        KEY idx_template_event_status (event_type, status, sort_order),
         CONSTRAINT fk_template_theme FOREIGN KEY (theme_id) REFERENCES themes(id) ON DELETE SET NULL,
         CONSTRAINT fk_template_creator FOREIGN KEY (created_by) REFERENCES users(id) ON DELETE SET NULL
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+    $templateColumns = [
+        'event_type' => "ALTER TABLE wedding_templates ADD COLUMN event_type VARCHAR(60) NOT NULL DEFAULT 'wedding' AFTER category",
+    ];
+    foreach ($templateColumns as $column => $sql) {
+        $stmt = $pdo->prepare("SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='wedding_templates' AND COLUMN_NAME=?");
+        $stmt->execute([$column]);
+        if ((int)$stmt->fetchColumn() === 0) $pdo->exec($sql);
+    }
+    $idx = $pdo->prepare("SELECT COUNT(*) FROM information_schema.STATISTICS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='wedding_templates' AND INDEX_NAME='idx_template_event_status'");
+    $idx->execute();
+    if ((int)$idx->fetchColumn() === 0) $pdo->exec('ALTER TABLE wedding_templates ADD KEY idx_template_event_status (event_type, status, sort_order)');
+    ensure_wedding_template_design_schema();
     $templateCount = (int)$pdo->query('SELECT COUNT(*) FROM wedding_templates')->fetchColumn();
     if ($templateCount === 0) {
         seed_default_wedding_templates();
@@ -2926,39 +3147,13 @@ function default_wedding_template_payloads(): array
 
 function seed_default_wedding_templates(): void
 {
-    $pdo = db();
-    $themeMap = [];
-    try {
-        foreach ($pdo->query('SELECT id, slug FROM themes')->fetchAll() as $theme) {
-            $themeMap[(string)$theme['slug']] = (int)$theme['id'];
-        }
-    } catch (Throwable $error) {
-        $themeMap = [];
+    $templates = \App\Support\ImportedTemplateCatalog::load(default_wedding_blocks(), base_url());
+    if ($templates === []) return;
+    foreach ($templates as &$template) {
+        $template['blocks'] = normalize_visual_blocks($template['blocks']);
     }
-    $themeForTemplate = [
-        'syari-calm' => $themeMap['emerald-garden'] ?? null,
-        'classic-gold-layout' => $themeMap['classic-gold'] ?? null,
-        'romantic-rose-layout' => $themeMap['romantic-rose'] ?? null,
-        'minimal-modern-layout' => $themeMap['minimal-white'] ?? null,
-        'garden-sage-layout' => $themeMap['emerald-garden'] ?? null,
-    ];
-    $insert = $pdo->prepare('INSERT IGNORE INTO wedding_templates (theme_id, created_by, name, slug, category, description, primary_color, secondary_color, blocks_json, is_premium, status, sort_order) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)');
-    foreach (default_wedding_template_payloads() as $template) {
-        $insert->execute([
-            $themeForTemplate[$template['slug']] ?? null,
-            null,
-            $template['name'],
-            $template['slug'],
-            $template['category'],
-            $template['description'],
-            $template['primary_color'],
-            $template['secondary_color'],
-            json_encode($template['blocks'], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
-            $template['is_premium'] ? 1 : 0,
-            'active',
-            (int)$template['sort_order'],
-        ]);
-    }
+    unset($template);
+    \App\Support\ImportedTemplateCatalog::sync(\Illuminate\Support\Facades\DB::connection(), $templates);
 }
 
 function paginate_template_catalog(array $templates, array $input = [], int $perPage = 12): array
@@ -3089,7 +3284,7 @@ function paginate_wedding_template_catalog(bool $activeOnly, array $input = [], 
     $page = max(1, min($lastPage, (int)($input['page'] ?? 1)));
     $offset = ($page - 1) * $perPage;
 
-    $sql = 'SELECT wt.*,t.name AS theme_name' . $from . $where
+    $sql = 'SELECT wt.*,t.name AS theme_name,t.slug AS theme_slug' . $from . $where
         . ' ORDER BY wt.sort_order ASC,wt.id ASC LIMIT ' . $perPage . ' OFFSET ' . $offset;
     $stmt = db()->prepare($sql);
     $stmt->execute($params);
@@ -3118,7 +3313,7 @@ function paginate_wedding_template_catalog(bool $activeOnly, array $input = [], 
 function get_wedding_templates(bool $activeOnly = true): array
 {
     ensure_template_library_schema();
-    $sql = 'SELECT wt.*, t.name AS theme_name FROM wedding_templates wt LEFT JOIN themes t ON t.id=wt.theme_id';
+    $sql = 'SELECT wt.*, t.name AS theme_name, t.slug AS theme_slug FROM wedding_templates wt LEFT JOIN themes t ON t.id=wt.theme_id';
     if ($activeOnly) $sql .= " WHERE wt.status='active'";
     $sql .= ' ORDER BY wt.sort_order ASC, wt.id ASC';
     $rows = db()->query($sql)->fetchAll();
@@ -3133,7 +3328,7 @@ function get_wedding_templates(bool $activeOnly = true): array
 function find_wedding_template(int $id): ?array
 {
     ensure_template_library_schema();
-    $stmt = db()->prepare('SELECT wt.*, t.name AS theme_name FROM wedding_templates wt LEFT JOIN themes t ON t.id=wt.theme_id WHERE wt.id=? LIMIT 1');
+    $stmt = db()->prepare('SELECT wt.*, t.name AS theme_name, t.slug AS theme_slug FROM wedding_templates wt LEFT JOIN themes t ON t.id=wt.theme_id WHERE wt.id=? LIMIT 1');
     $stmt->execute([$id]);
     $row = $stmt->fetch();
     if (!$row) return null;
@@ -3198,6 +3393,133 @@ function wedding_blocks_for_template_capture(int $weddingId): array
     return normalize_visual_blocks($items);
 }
 
+
+function create_wedding_from_template_for_user(array $template, array $user): int
+{
+    if (!can_create_wedding($user)) {
+        throw new RuntimeException('Limit undangan paket sudah tercapai.');
+    }
+
+    $templateBlocks = normalize_visual_blocks(is_array($template['blocks'] ?? null) ? $template['blocks'] : decode_builder_json($template['blocks_json'] ?? '[]'));
+    if (!$templateBlocks) {
+        throw new RuntimeException('Template tidak memiliki block yang valid.');
+    }
+
+    $sampleInvitation = template_sample_invitation($template);
+    $eventType = normalize_invitation_type((string)($sampleInvitation['invitation_type'] ?? $template['event_type'] ?? 'general'));
+    $typeConfig = invitation_type_catalog()[$eventType];
+    $sampleMeta = decode_builder_json((string)($sampleInvitation['invitation_meta'] ?? ''));
+
+    $primaryName = trim((string)($sampleMeta['primary_name'] ?? $sampleInvitation['bride_name'] ?? $typeConfig['sample_primary'] ?? 'Nama Acara')) ?: 'Nama Acara';
+    $secondaryName = trim((string)($sampleMeta['secondary_name'] ?? $sampleInvitation['groom_name'] ?? $typeConfig['sample_secondary'] ?? ''));
+    $title = trim((string)($sampleInvitation['title'] ?? $typeConfig['default_title'] ?? $template['name'] ?? 'Undangan Acara')) ?: 'Undangan Acara';
+    $primaryNickname = trim((string)($sampleInvitation['bride_nickname'] ?? $primaryName)) ?: $primaryName;
+    $secondaryNickname = trim((string)($sampleInvitation['groom_nickname'] ?? $secondaryName)) ?: $secondaryName;
+    $storedSecondary = $secondaryName !== '' ? $secondaryName : $primaryName;
+    $quote = trim((string)($sampleInvitation['quote'] ?? ''));
+    $coverPhoto = wedding_template_cover_image($template, $templateBlocks);
+    $entitlements = package_entitlements($user);
+    $musicUrl = !empty($entitlements['music']) ? safe_public_url((string)($sampleInvitation['music_url'] ?? ''), true) : '';
+    $themeId = enforce_theme_id_for_user((int)($template['theme_id'] ?? 0), $user) ?: null;
+
+    $slugSeed = trim($primaryName . ($secondaryName !== '' ? '-' . $secondaryName : ''));
+    if ($slugSeed === '' || preg_match('/^nama([ -]|$)/i', $slugSeed)) {
+        $slugSeed = trim((string)($template['slug'] ?? $template['name'] ?? 'undangan')) ?: 'undangan';
+    }
+    $slug = make_unique_slug('weddings', $slugSeed);
+
+    $sectionDefaults = invitation_sections_for_type($eventType, true);
+    if (empty($entitlements['premium_assets'])) {
+        foreach ($sectionDefaults as $sectionKey => $sectionDefinition) {
+            if (!empty($sectionDefinition['is_premium'])) unset($sectionDefaults[$sectionKey]);
+        }
+    }
+
+    $templateTitles = [];
+    $visibleKeys = [];
+    foreach ($templateBlocks as $block) {
+        $key = (string)($block['type'] ?? '');
+        if ($key === '' || !isset($sectionDefaults[$key])) continue;
+        $content = is_array($block['content'] ?? null) ? $block['content'] : [];
+        $blockTitle = trim((string)($content['title'] ?? ''));
+        if ($blockTitle !== '' && !isset($templateTitles[$key])) $templateTitles[$key] = $blockTitle;
+        if (!empty($block['visible']) && !in_array($key, $visibleKeys, true)) $visibleKeys[] = $key;
+    }
+
+    if (!in_array('cover', $visibleKeys, true) && isset($sectionDefaults['cover'])) {
+        array_unshift($visibleKeys, 'cover');
+    }
+    if (count($visibleKeys) < 2) {
+        foreach (['intro', 'events', 'rsvp', 'footer'] as $fallbackKey) {
+            if (isset($sectionDefaults[$fallbackKey]) && !in_array($fallbackKey, $visibleKeys, true)) $visibleKeys[] = $fallbackKey;
+            if (count($visibleKeys) >= 2) break;
+        }
+    }
+
+    $normalizedSections = [];
+    $seen = [];
+    foreach ($visibleKeys as $key) {
+        if (!isset($sectionDefaults[$key]) || isset($seen[$key])) continue;
+        $seen[$key] = true;
+        $normalizedSections[] = [
+            'key' => $key,
+            'title' => $templateTitles[$key] ?? $sectionDefaults[$key]['title'],
+            'visible' => true,
+        ];
+    }
+    foreach ($sectionDefaults as $key => $section) {
+        if (isset($seen[$key])) continue;
+        $normalizedSections[] = [
+            'key' => $key,
+            'title' => $templateTitles[$key] ?? $section['title'],
+            'visible' => !empty($section['locked']),
+        ];
+    }
+
+    ensure_builder_schema();
+    ensure_visual_builder_schema();
+
+    $pdo = db();
+    try {
+        $pdo->beginTransaction();
+        $stmt = $pdo->prepare('INSERT INTO weddings (user_id, theme_id, title, invitation_type, invitation_meta, slug, bride_name, groom_name, bride_nickname, groom_nickname, quote, cover_photo, music_url, status) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)');
+        $stmt->execute([
+            (int)$user['id'], $themeId, $title, $eventType,
+            json_encode(['primary_name' => $primaryName, 'secondary_name' => $secondaryName], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
+            $slug, $primaryName, $storedSecondary, $primaryNickname, $secondaryNickname, $quote,
+            $coverPhoto, $musicUrl, 'draft',
+        ]);
+        $weddingId = (int)$pdo->lastInsertId();
+
+        $sectionInsert = $pdo->prepare('INSERT INTO wedding_sections (wedding_id, section_key, section_label, custom_title, is_visible, is_locked, sort_order) VALUES (?,?,?,?,?,?,?)');
+        $sectionSort = 10;
+        foreach ($normalizedSections as $sectionItem) {
+            $key = (string)$sectionItem['key'];
+            $definition = $sectionDefaults[$key];
+            $sectionInsert->execute([
+                $weddingId,
+                $key,
+                $definition['label'],
+                $sectionItem['title'],
+                !empty($sectionItem['visible']) ? 1 : 0,
+                !empty($definition['locked']) ? 1 : 0,
+                $sectionSort,
+            ]);
+            $sectionSort += 10;
+        }
+        $pdo->commit();
+    } catch (Throwable $error) {
+        if ($pdo->inTransaction()) $pdo->rollBack();
+        throw $error;
+    }
+
+    ensure_visual_wedding_blocks($weddingId);
+    apply_invitation_type_defaults($weddingId, $eventType);
+    apply_wedding_template($weddingId, array_merge($template, ['blocks' => $templateBlocks]), 'full');
+
+    return $weddingId;
+}
+
 function apply_wedding_template(int $weddingId, array $template, string $mode = 'design'): array
 {
     $mode = in_array($mode, ['design', 'full'], true) ? $mode : 'design';
@@ -3210,6 +3532,7 @@ function apply_wedding_template(int $weddingId, array $template, string $mode = 
     $targetStmt->execute([$weddingId]);
     $targetInvitation = $targetStmt->fetch() ?: [];
 
+    $definitions = default_wedding_blocks();
     $existingByType = [];
     foreach (get_wedding_blocks($weddingId) as $block) {
         $existingByType[$block['block_type']][] = [
@@ -3225,21 +3548,50 @@ function apply_wedding_template(int $weddingId, array $template, string $mode = 
     foreach ($templateBlocks as $templateBlock) {
         $type = $templateBlock['type'];
         $existing = !empty($existingByType[$type]) ? array_shift($existingByType[$type]) : null;
+        $defaultContent = isset($definitions[$type]) ? $definitions[$type]['content'] : [];
+        $templateContent = array_merge($defaultContent, is_array($templateBlock['content'] ?? []) ? $templateBlock['content'] : []);
         $result[] = [
             'uid' => $existing['uid'] ?? visual_block_uid(),
             'type' => $type,
             'visible' => (bool)$templateBlock['visible'],
             'content' => $mode === 'full'
-                ? hydrate_template_content($templateBlock['content'], $targetInvitation)
-                : ($existing['content'] ?? hydrate_template_content($templateBlock['content'], $targetInvitation)),
+                ? hydrate_template_content($templateContent, $targetInvitation)
+                : ($existing['content'] ?? hydrate_template_content($templateContent, $targetInvitation)),
             'style' => $templateBlock['style'],
         ];
     }
 
     $saved = save_wedding_blocks($weddingId, $result);
-    if (!empty($template['theme_id'])) {
-        $stmt = db()->prepare('UPDATE weddings SET theme_id=? WHERE id=?');
-        $stmt->execute([(int)$template['theme_id'], $weddingId]);
+
+    ensure_wedding_template_design_schema();
+    $updates = [];
+    $params = [];
+    $themeId = !empty($template['theme_id']) ? (int)$template['theme_id'] : 0;
+    if ($themeId > 0) {
+        $updates[] = 'theme_id=?';
+        $params[] = $themeId;
+    }
+    if (wedding_template_design_columns_ready()) {
+        $updates[] = 'selected_template_id=?';
+        $params[] = (int)($template['id'] ?? 0) ?: null;
+        $updates[] = 'design_primary_color=?';
+        $params[] = wedding_template_design_color((string)($template['primary_color'] ?? ''));
+        $updates[] = 'design_secondary_color=?';
+        $params[] = wedding_template_design_color((string)($template['secondary_color'] ?? ''));
+    }
+    if ($mode === 'full') {
+        $coverImage = wedding_template_cover_image($template, $templateBlocks);
+        if ($coverImage !== '') {
+            $updates[] = 'cover_photo=?';
+            $params[] = $coverImage;
+        }
+        $updates[] = 'invitation_type=?';
+        $params[] = normalize_invitation_type((string)($template['event_type'] ?? ($targetInvitation['invitation_type'] ?? 'wedding')));
+    }
+    if ($updates) {
+        $params[] = $weddingId;
+        $stmt = db()->prepare('UPDATE weddings SET ' . implode(', ', $updates) . ' WHERE id=?');
+        $stmt->execute($params);
     }
     return $saved;
 }
@@ -3548,7 +3900,7 @@ function midtrans_http_json(string $method, string $url, string $serverKey, ?arr
     $ch = curl_init($url);
     if ($ch === false) throw new RuntimeException('Koneksi payment gateway gagal dibuat.');
     $headers = ['Accept: application/json', 'Content-Type: application/json'];
-    curl_setopt_array($ch, [
+    $curlOptions = [
         CURLOPT_RETURNTRANSFER => true,
         CURLOPT_CUSTOMREQUEST => strtoupper($method),
         CURLOPT_HTTPHEADER => $headers,
@@ -3558,7 +3910,13 @@ function midtrans_http_json(string $method, string $url, string $serverKey, ?arr
         CURLOPT_TIMEOUT => 25,
         CURLOPT_SSL_VERIFYPEER => true,
         CURLOPT_SSL_VERIFYHOST => 2,
-    ]);
+    ];
+    if (PHP_OS_FAMILY === 'Windows' && defined('CURLSSLOPT_NATIVE_CA')) {
+        // Laragon's bundled CA file can be stale or lack a server intermediate.
+        // The Windows certificate store stays current while SSL verification remains enabled.
+        $curlOptions[CURLOPT_SSL_OPTIONS] = CURLSSLOPT_NATIVE_CA;
+    }
+    curl_setopt_array($ch, $curlOptions);
     if ($payload !== null) {
         curl_setopt($ch, CURLOPT_POSTFIELDS, json_encode($payload, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
     }
@@ -4440,12 +4798,19 @@ function csv_download_headers(string $filename): void
     echo "\xEF\xBB\xBF";
 }
 
-function dashboard_header(string $title): void
+function dashboard_header(string $title, string $pageClass = ''): void
 {
     send_private_page_headers();
+    $pageClass = trim((string)preg_replace('/[^a-zA-Z0-9_-]+/', ' ', $pageClass));
     $user = current_user();
     $flashes = get_flashes();
     $isAdmin = is_super_admin($user);
+    if (!$isAdmin || str_contains($pageClass, 'uw-editor-page')) {
+        $GLOBALS['invite_user_workspace'] = true;
+        echo view('workspace.header', compact('title', 'pageClass', 'user', 'flashes'))->render();
+        return;
+    }
+    $GLOBALS['invite_user_workspace'] = false;
     $securitySchemaReady = runtime_column_exists('packages', 'allow_premium_assets') && runtime_column_exists('weddings', 'access_mode');
     $accountSchemaReady = account_recovery_schema_ready();
     $notificationUnread = 0;
@@ -4460,7 +4825,7 @@ function dashboard_header(string $title): void
     }
     ?>
 <!doctype html>
-<html lang="id">
+<html lang="id"<?= $pageClass !== '' ? ' class="' . e($pageClass) . '"' : '' ?>>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -4472,8 +4837,15 @@ function dashboard_header(string $title): void
   <link rel="stylesheet" href="<?= e(base_url('assets/css/style.css?v=' . rawurlencode(APP_VERSION))) ?>">
   <link rel="stylesheet" href="<?= e(base_url('assets/css/invitation-special-assets.css?v=' . rawurlencode(APP_VERSION))) ?>">
   <link rel="stylesheet" href="<?= e(base_url('assets/css/invitation-layout-v64.css?v=' . rawurlencode(APP_VERSION))) ?>">
+  <link rel="stylesheet" href="<?= e(base_url('assets/css/invitation-preview.css?v=1')) ?>">
   <link rel="stylesheet" href="<?= e(base_url('assets/css/photo-studio-v65.css?v=' . rawurlencode(APP_VERSION))) ?>">
   <link rel="stylesheet" href="<?= e(base_url('assets/css/cinematic-invitation-v66.css?v=' . rawurlencode(APP_VERSION))) ?>">
+  <link rel="stylesheet" href="<?= e(base_url('assets/css/imported-template-fonts.css?v=' . rawurlencode(APP_VERSION))) ?>">
+  <link rel="stylesheet" href="<?= e(base_url('assets/css/imported-templates.css?v=' . rawurlencode(APP_VERSION))) ?>">
+  <link rel="stylesheet" href="<?= e(base_url('assets/css/akaddigitech-catalog.css?v=' . rawurlencode(APP_VERSION))) ?>">
+  <link rel="stylesheet" href="<?= e(base_url('assets/css/nusantara-scenes.css?v=2')) ?>">
+  <link rel="stylesheet" href="<?= e(base_url('assets/css/invitation-responsive.css?v=2')) ?>">
+  <script src="<?= e(base_url('assets/js/invitation-responsive.js?v=2')) ?>" defer></script>
 </head>
 <body class="dashboard-body">
   <button type="button" class="dash-sidebar-backdrop" data-dash-sidebar-backdrop aria-label="Tutup menu dashboard" aria-hidden="true"></button>
@@ -4487,8 +4859,6 @@ function dashboard_header(string $title): void
     </div>
     <nav class="dash-nav">
       <a href="<?= e(base_url('dashboard/index.php')) ?>">Dashboard</a>
-      <a href="<?= e(base_url('dashboard/weddings/index.php?scope=mine')) ?>">Undangan Saya</a>
-      <a href="<?= e(base_url('dashboard/templates.php')) ?>">Template Library</a>
       <a href="<?= e(base_url('dashboard/billing.php')) ?>">Paket & Billing</a>
       <a href="<?= e(base_url('dashboard/payouts.php')) ?>">Saldo & Pencairan</a>
       <a class="dash-notification-link" href="<?= e(base_url('dashboard/notifications.php')) ?>"><span>Notifikasi</span><?php if ($notificationUnread > 0): ?><b><?= e($notificationUnread > 99 ? '99+' : $notificationUnread) ?></b><?php endif; ?></a>
@@ -4500,8 +4870,7 @@ function dashboard_header(string $title): void
         <a href="<?= e(base_url('dashboard/admin/billing.php')) ?>">Billing & Pembayaran</a>
         <a href="<?= e(base_url('dashboard/admin/payouts.php')) ?>">Pencairan & Payout</a>
         <a href="<?= e(base_url('dashboard/admin/themes.php')) ?>">Tema Warna</a>
-        <a href="<?= e(base_url('dashboard/admin/components.php')) ?>">Studio Komponen</a>
-        <a href="<?= e(base_url('dashboard/admin/templates.php')) ?>">Template Studio</a>
+        <a href="<?= e(base_url('dashboard/admin/templates.php')) ?>">Koleksi Desain</a>
         <a href="<?= e(base_url('dashboard/admin/landing.php')) ?>">Pengaturan Landing</a>
         <a href="<?= e(base_url('dashboard/admin/branding.php')) ?>">White-Label Center</a>
         <a href="<?= e(base_url('dashboard/admin/ads.php')) ?>">Iklan & Promosi</a>
@@ -4544,7 +4913,6 @@ function dashboard_header(string $title): void
         <p class="eyebrow">Panel <?= $isAdmin ? 'Super Admin' : 'User' ?></p>
         <h1><?= e($title) ?></h1>
       </div>
-      <a class="btn btn-primary" href="<?= e(base_url('dashboard/weddings/create.php')) ?>">+ Buat Undangan</a>
     </header>
     <?php foreach ($flashes as $f): ?>
       <div class="alert alert-<?= e($f['type']) ?>"><?= e($f['message']) ?></div>
@@ -4557,15 +4925,20 @@ function dashboard_header(string $title): void
 
 function dashboard_footer(): void
 {
+    if (!empty($GLOBALS['invite_user_workspace'])) {
+        echo view('workspace.footer')->render();
+        return;
+    }
     $footer = runtime_brand_settings()['brand_footer_text'] ?? '';
     ?>
   <?php if ($footer !== ''): ?><footer class="custom-brand-footer"><?= e($footer) ?></footer><?php endif; ?>
   </main>
   <script src="<?= e(base_url('assets/js/invitation-special-assets.js?v=' . rawurlencode(APP_VERSION))) ?>"></script>
-  <script src="<?= e(base_url('assets/js/app.js?v=' . rawurlencode(APP_VERSION))) ?>"></script>
+  <script src="<?= e(base_url('assets/js/app.js?v=' . rawurlencode(APP_VERSION . '-regional-2'))) ?>"></script>
   <script src="<?= e(base_url('assets/js/photo-studio-v65.js?v=' . rawurlencode(APP_VERSION))) ?>"></script>
   <script src="<?= e(base_url('assets/js/vendor/qrcode.min.js?v=1.0.0')) ?>"></script>
   <script src="<?= e(base_url('assets/js/cinematic-invitation-v66.js?v=' . rawurlencode(APP_VERSION))) ?>"></script>
+  <script src="<?= e(base_url('assets/js/nusantara-scenes.js?v=2')) ?>"></script>
 </body>
 </html>
     <?php
@@ -4608,11 +4981,18 @@ function public_header(string $title = APP_NAME, array $meta = []): void
   <?php if ($image): ?><meta name="twitter:image" content="<?= e($image) ?>"><?php endif; ?>
   <link rel="stylesheet" href="<?= e(base_url('assets/css/style.css?v=' . rawurlencode(APP_VERSION))) ?>">
   <link rel="stylesheet" href="<?= e(base_url('assets/css/invitation-layout-v64.css?v=' . rawurlencode(APP_VERSION))) ?>">
+  <link rel="stylesheet" href="<?= e(base_url('assets/css/invitation-preview.css?v=1')) ?>">
   <?php if ($assetProfile === 'full'): ?>
   <link rel="stylesheet" href="<?= e(base_url('assets/css/invitation-special-assets.css?v=' . rawurlencode(APP_VERSION))) ?>">
   <link rel="stylesheet" href="<?= e(base_url('assets/css/photo-studio-v65.css?v=' . rawurlencode(APP_VERSION))) ?>">
   <link rel="stylesheet" href="<?= e(base_url('assets/css/cinematic-invitation-v66.css?v=' . rawurlencode(APP_VERSION))) ?>">
+  <link rel="stylesheet" href="<?= e(base_url('assets/css/imported-template-fonts.css?v=' . rawurlencode(APP_VERSION))) ?>">
+  <link rel="stylesheet" href="<?= e(base_url('assets/css/imported-templates.css?v=' . rawurlencode(APP_VERSION))) ?>">
+  <link rel="stylesheet" href="<?= e(base_url('assets/css/akaddigitech-catalog.css?v=' . rawurlencode(APP_VERSION))) ?>">
+  <link rel="stylesheet" href="<?= e(base_url('assets/css/nusantara-scenes.css?v=2')) ?>">
   <?php endif; ?>
+  <link rel="stylesheet" href="<?= e(base_url('assets/css/invitation-responsive.css?v=2')) ?>">
+  <script src="<?= e(base_url('assets/js/invitation-responsive.js?v=2')) ?>" defer></script>
 </head>
 <body>
     <?php
@@ -4625,11 +5005,12 @@ function public_footer(): void
     ?>
   <?php if ($footer !== ''): ?><footer class="custom-brand-footer"><?= e($footer) ?></footer><?php endif; ?>
   <?php if ($assetProfile === 'full'): ?><script src="<?= e(base_url('assets/js/invitation-special-assets.js?v=' . rawurlencode(APP_VERSION))) ?>"></script><?php endif; ?>
-  <script src="<?= e(base_url('assets/js/app.js?v=' . rawurlencode(APP_VERSION))) ?>"></script>
+  <script src="<?= e(base_url('assets/js/app.js?v=' . rawurlencode(APP_VERSION . '-regional-2'))) ?>"></script>
   <?php if ($assetProfile === 'full'): ?>
   <script src="<?= e(base_url('assets/js/photo-studio-v65.js?v=' . rawurlencode(APP_VERSION))) ?>"></script>
   <script src="<?= e(base_url('assets/js/vendor/qrcode.min.js?v=1.0.0')) ?>"></script>
   <script src="<?= e(base_url('assets/js/cinematic-invitation-v66.js?v=' . rawurlencode(APP_VERSION))) ?>"></script>
+  <script src="<?= e(base_url('assets/js/nusantara-scenes.js?v=2')) ?>"></script>
   <?php endif; ?>
 </body>
 </html>

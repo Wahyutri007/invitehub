@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Cinzel';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/templates/akaddigitech/a0242f6698ae0d3220a29986.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Cinzel';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/templates/akaddigitech/2c6b1ff0d368efb73636700b.ttf") format('truetype');
+}

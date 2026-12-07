@@ -1,0 +1,93 @@
+
+      
+        @font-face { 
+          font-family: 'tan_mon_cheri'; 
+          src: local("__source_font_unavailable__"); 
+        } 
+        .font-title, .hover-title:hover, .after-title:after, .before-title:before {
+          font-family: 'tan_mon_cheri' !important; 
+        }
+        
+        @font-face { 
+          font-family: 'liana'; 
+          src: local("__source_font_unavailable__"); 
+        } 
+        .font-additional, .hover-additional:hover, .after-additional:after, .before-additional:before {
+          font-family: 'liana' !important; 
+        }
+        
+        @font-face { 
+          font-family: 'forum'; 
+          src: url("/assets/templates/ourwedding/batch-002/c2835ec649037bec0c79e507.ttf"); 
+        } 
+        .font-content,.hover-content:hover, .after-content:after, .before-content:before {
+          font-family: 'forum' !important; 
+        }
+        .content-layout p, 
+        .also_invite,
+        #also_inviting li,
+        .content-layout p b, 
+        .content-layout a, 
+        .content-layout .form-control, 
+        .content-layout button, 
+        #welcome p,
+        #welcome p b,
+        #welcome button,
+        .modal-body p, 
+        .modal-body label, 
+        .modal-body p, 
+        .modal-body b { 
+          font-family: 'forum' !important; 
+        }
+         
+      #bottom-bar .wrapper {
+        background-color: rgba(237,224,197,1) !important;
+      }
+      #quote, #live, #coupleProfile, #galleries, #weddingDetail, #story, #wishes, #footer, .premium #hours, .premium #minutes, .premium #seconds, .premium #days, .premium #rsvp, .btn-premium{
+        background-color: #ede0c5;
+      }
+      .content-layout p, #also_inviting li {
+        color: #820f0f;
+      }
+      .content-layout h4, .content-layout h3, .content-layout h1, .btn-premium {
+        color: #382a0f;
+      }
+      .content-layout .alert {
+        border-color: #382a0f;
+        background-color: rgba(56,42,15,0.1);
+        color: #382a0f;
+      }
+      .content-layout .btn.btn-outline-primary {
+        border-color: #382a0f;
+        color: #382a0f;
+      }
+      .content-layout .btn.btn-primary:not(.btn-calendar) {
+        background-color: rgba(56,42,15,1);
+        border-color: rgba(56,42,15,1);
+        color: rgba(237,224,197,1);
+      }
+      .content-layout .custom-file-label, .content-layout .form-control,.content-layout .form-control::placeholder {
+        color: rgba(130,15,15,0.5);
+      }
+      #wishes .text-container {
+        color: rgba(56,42,15,1);
+        background-color: rgba(237,224,197,1) !important;
+      }
+      .content-layout .music-control {
+        background-color: #382a0f;
+        color: #ede0c5;
+      }
+      #countdown ul li{
+        color: rgba(130,15,15,1)
+      }
+      #countdown ul li span{
+        color: rgba(56,42,15,1)
+      }
+      #bottom-bar .wrapper ul li a {
+        color: rgba(56,42,15,1) !important;
+      }
+      #bottom-bar .wrapper ul li a.active {
+        color: rgba(237,224,197,1) !important;
+        background-color: rgba(56,42,15,1) !important;
+      }
+      

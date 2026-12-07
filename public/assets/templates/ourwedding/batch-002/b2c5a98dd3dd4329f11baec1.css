@@ -1,0 +1,77 @@
+#countdown.finish, #countdown.going_on { background-image: none; background-color: rgb(236, 244, 239); padding-top: 5rem; margin-top: 2rem; }
+#maps { width: 90%; margin: 0px 5%; }
+#rsvp.rsvp-bottom { box-shadow: rgb(16, 70, 54) 6px 2px 20px 0px; }
+#maps .google-maps { border: 10px solid rgb(16, 70, 54); border-radius: 10px; }
+.shapeGalleries .elementor-shape-fill { fill: rgb(236, 244, 239); }
+.shapeGalleries { height: fit-content; display: block !important; bottom: -70px !important; }
+#coupleProfile .new_style_couple .col-lg-2 { background-image: url("/assets/templates/ourwedding/batch-002/d969f58593572476d5a9d964.png"); padding: 2.5rem 0px; }
+#coupleProfile h4 b { font-family: rosemary_jasmine; }
+#quote .container .text-center img { width: 70% !important; }
+.stories { background-color: rgb(244, 241, 236); position: relative; box-shadow: rgb(204, 204, 204) -1px 1px 15px 1px; margin-top: 0px; margin-right: 5%; margin-left: 5%; margin-bottom: 4rem !important; width: 90% !important; }
+#story { background-color: rgb(244, 241, 236); width: 90%; margin: 0px 5%; }
+#quote .container .text-center:nth-child(3) { display: none; }
+#welcome .wrapper .text-wrapper .welcome-text { font-size: 3rem !important; }
+#coupleProfile .col-lg-2 { background-image: url("/assets/templates/ourwedding/batch-002/6f0785b5dc24bb3e50f998bb.png"); background-size: contain; background-repeat: no-repeat; background-position: center center; padding: 2rem 0px; }
+#coupleProfile .col-lg-2 h1 { font-size: 7rem !important; }
+#quote .shapeBottom { display: block !important; }
+#story-slider { max-height: 200px; }
+.quotes { padding: 1rem; font-size: 16px !important; font-weight: 400 !important; color: rgb(236, 244, 239) !important; }
+.shape { display: block !important; }
+.shape-fill { fill: rgb(16, 70, 54); }
+#quote { height: max-content; margin-bottom: 2rem; position: relative; background-color: rgb(16, 70, 54); padding: 0px !important; }
+#quote .container { padding: 0px; }
+.video .cover, #galleries { padding-bottom: 0px; }
+#galleries { padding-top: 0px !important; }
+.video .cover { padding-top: 2rem; }
+.main-page, .layout-cover { background-color: rgb(236, 244, 239) !important; }
+#coupleProfile { padding-top: 40px; margin-bottom: 2rem; background-size: contain; border-radius: 2rem; }
+#story { margin: 2rem 0px; padding-bottom: 2rem; background-image: url("/assets/templates/ourwedding/batch-003/d762c5e022748b0fea04fe08.png"); background-size: unset; background-repeat: no-repeat; background-position: center bottom; }
+#story .container { padding-bottom: 1rem; }
+.stories::before, #live::before, #instagram-filter::before { content: ""; width: 95px; height: 65px; background-image: url("/assets/templates/ourwedding/batch-002/53ac1a9fb523ba2f50f21d58.png"); position: absolute; background-size: contain; top: -25px; left: -7px; background-repeat: no-repeat; }
+.stories::after, #live::after, #instagram-filter::after { background-image: url("/assets/templates/ourwedding/batch-002/53ac1a9fb523ba2f50f21d58.png"); background-size: contain; content: ""; width: 95px; height: 65px; position: absolute; right: -30px; bottom: -22px; background-repeat: no-repeat; }
+#countdown { background-color: rgb(16, 70, 54); background-image: url("/assets/templates/ourwedding/batch-002/517b3c1a8f5d7156d4e33867.png"); background-size: cover; background-position: center center; padding-bottom: 2rem; }
+.countdown-section li span { font-size: 3rem !important; color: rgb(236, 244, 239) !important; }
+#countdown li span b { font-family: rosemary_jasmine; }
+.countdown-section li { color: rgb(244, 241, 236) !important; }
+#countdown li#days span { font-size: 4.5rem !important; }
+.countdown-section h1 { color: rgb(236, 244, 239) !important; padding-top: 4rem; }
+#countdown .shapeCountdown { display: block !important; }
+#countdown .shapeCountdown .elementor-shape-fill { fill: rgb(16, 70, 54); }
+#galleries .container p { margin-bottom: 0px !important; }
+.quoteGalleries { padding-top: 2rem; position: relative; padding-bottom: 1rem; background-image: url("/assets/templates/ourwedding/batch-002/f8ef488db6412d9f49719f80.png"); background-size: cover; background-position: center center; }
+#weddingDetail { padding-top: 0px; }
+#countdown li#days span { border-width: medium; border-style: none; border-color: currentcolor; border-image: none; }
+#countdown .container.wrapBtn { padding-bottom: 0px; }
+.tgl-acara { margin-bottom: 2.5rem; color: rgb(244, 241, 236) !important; }
+#countdown .btn-info, #countdown .btn-calendar { background-color: rgb(236, 244, 239); color: rgb(41, 46, 43); border-color: rgb(41, 46, 43); margin-bottom: 5px; font-size: 14px; }
+.adress p { margin-bottom: 0px; padding-bottom: 1rem; }
+#rsvp { width: 90%; margin: 0px 5%; padding-top: 1rem; padding-bottom: 1rem; }
+#rsvp .will-join { color: rgb(236, 244, 239); }
+#rsvp.rsvp-bottom .will-join { color: rgb(41, 46, 43) !important; }
+#maps { padding-top: 0px !important; margin-bottom: 0px !important; }
+.lihat-lokasi { margin: 0px; }
+#live, #instagram-filter { width: 90%; margin: 1rem 5%; position: relative; background-image: url("/assets/templates/ourwedding/batch-003/d762c5e022748b0fea04fe08.png"); background-size: unset; background-repeat: no-repeat; background-position: center bottom; box-shadow: rgb(204, 204, 204) -1px 1px 15px 1px; background-color: rgb(244, 241, 236) !important; }
+#maps .google-maps { padding-top: 1rem !important; }
+#maps { margin-bottom: 1rem; margin-top: 30px; padding-top: 1rem; }
+#list-rundown { margin: 2rem 0px 0px; padding-top: 2rem; padding-bottom: 1rem; background-image: url("/assets/templates/ourwedding/batch-002/76b429616fe881e08c822a9b.png"); background-size: cover; background-position: center center; }
+.galleriSection #owl-slider .item, .owl-carousel .item { height: 70vh !important; }
+#list-rundown .item-rundown { background-image: url("/assets/templates/ourwedding/batch-003/d762c5e022748b0fea04fe08.png"); background-position: center bottom; background-repeat: no-repeat; padding-bottom: 3rem; background-size: unset; }
+#list-rundown .item-rundown:first-child { margin-bottom: 0px !important; }
+#adressWrapper { padding-top: 3rem; color: rgb(255, 255, 255); border-radius: 10px; float: left; width: 100%; position: relative; margin-bottom: 2rem; }
+#section-bottom { background-image: url("/assets/templates/ourwedding/batch-002/c9a9747b93d283eeb4ca3a66.svg"); background-size: cover; padding-top: 0px; margin-top: 4rem; background-position: center top; }
+#list-rundown .container { background: rgba(255, 255, 255, 0.38); border: 1px solid rgb(255, 255, 255); border-radius: 10px; width: 90% !important; }
+#wishes .cover h1 { background: rgb(236, 244, 239); padding-bottom: 2rem; margin-bottom: 0px; }
+#wishes { background-color: transparent !important; padding-top: 0px !important; }
+.adress p { font-size: 14px; }
+.wish_noimage_wrap { margin: 0.5rem auto; padding-top: 10px; padding-bottom: 10px; box-shadow: rgb(204, 204, 204) -1px 1px 15px 1px; background-color: rgba(249, 247, 249, 0.38); border: 1px solid rgb(236, 244, 239); width: 90% !important; }
+.wishes { background-color: rgba(249, 247, 249, 0.38); margin: 0.5rem auto; padding-top: 10px; padding-bottom: 10px; box-shadow: rgb(204, 204, 204) -1px 1px 15px 1px; width: 90% !important; }
+#footer { padding-top: 0px; margin-top: 3rem; background-color: transparent !important; }
+@media only screen and (min-width: 1024px) {
+  .layout-cover:not(.mobile) {
+  & #quote { background-size: contain; }
+}
+  .layout-cover:not(.mobile) .shapeGalleries { bottom: -90px !important; }
+}
+#countdown p { position: relative; z-index: 9; }
+.galleriSection { padding-bottom: 2rem; }
+#coupleProfile .couple-detail p { font-size: 15px !important; }

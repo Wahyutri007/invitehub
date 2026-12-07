@@ -1,0 +1,82 @@
+.fc-borang * { font-family: var(--rsvp-btn-font, inherit) !important; }
+.fc-ucapan * { font-family: var(--wish-btn-font, inherit) !important; }
+.fc-hadiah * { font-family: var(--gift-btn-font, inherit) !important; }
+.fc-borang, .fc-ucapan, .fc-hadiah, .fc-kalender, .fc-hitung { align-self: stretch !important; font-size: 13px; }
+.fc-borang input, .fc-borang select, .fc-borang textarea, .fc-hadiah input, .fc-hadiah select, .fc-hadiah textarea { background: transparent !important; border-width: 0px 0px 1px !important; border-style: none none solid !important; border-color: currentcolor !important; border-image: none !important; border-radius: 0px !important; color: inherit !important; font-size: 13px !important; }
+.fc-borang input::placeholder, .fc-borang textarea::placeholder, .fc-hadiah input::placeholder, .fc-hadiah textarea::placeholder { color: inherit !important; opacity: 0.6; }
+.fc-borang label, .fc-borang p, .fc-hadiah p, .fc-hadiah label { color: inherit !important; }
+.fc-ucapan input, .fc-ucapan textarea { background: rgba(255, 255, 255, 0.55) !important; border: 1px solid rgba(0, 0, 0, 0.12) !important; border-radius: 3px !important; color: inherit !important; font-size: 13px !important; }
+.fc-borang button, .fc-ucapan button, .fc-hadiah button { font-weight: 600 !important; font-size: 11px !important; letter-spacing: 0.16em !important; text-transform: uppercase !important; border-radius: 3px !important; }
+.fc-hadiah .gw__btn { color: rgba(255, 255, 255, 0.96) !important; }
+.fc-borang .custom-control-label::before { border-color: currentcolor !important; background-color: transparent !important; box-shadow: none !important; }
+.fc-borang .custom-control-input:checked ~ .custom-control-label::before { background-color: currentcolor !important; }
+.fc-ucapan b { font-weight: 700; font-size: 14px; letter-spacing: 0.03em; color: inherit; }
+.fc-ucapan .message-wish { border-radius: 10px !important; box-shadow: none !important; }
+.fc-kalender .db-cal__title { font-size: 13px; letter-spacing: 0.3em; }
+.fc-tombol .btn-widget { height: 40px; align-items: center; justify-content: center; width: 100%; white-space: nowrap; box-sizing: border-box; font-weight: 600 !important; letter-spacing: 0.18em !important; padding: 0px 24px !important; display: inline-flex !important; }
+.fc-tombol-garis .btn-widget { border: 1px solid !important; background: transparent !important; }
+.fc-tombol .btn-widget:active, .fc-tombol-buka .obtn-widget:active { transform: scale(0.98); }
+.fc-hias:not(.is-editor) { pointer-events: none; }
+.fc-jeda { opacity: 0; }
+.fc-seksi, .fc-seksi > .wb-children { overflow: clip visible !important; }
+.fc-hias:not(.is-editor) { pointer-events: none; }
+.fc-tiket, .fc-kartu, .fc-krem { background-blend-mode: soft-light; background-image: url("/assets/templates/ourwedding/f4c23c2fd79b465477d3a305.jpg") !important; background-size: 420px auto !important; background-repeat: repeat !important; }
+.fc-tiket { mask: radial-gradient(circle at 6px 0px, transparent 3.6px, black 4.1px) 0px 0px / 12px 100% repeat-x intersect, radial-gradient(circle at 6px 100%, transparent 3.6px, black 4.1px) 0px 0px / 12px 100% repeat-x, radial-gradient(circle at 0px 0px, transparent 9px, black 9.5px), radial-gradient(circle at 100% 0px, transparent 9px, black 9.5px), radial-gradient(circle at 0px 100%, transparent 9px, black 9.5px), radial-gradient(circle at 100% 100%, transparent 9px, black 9.5px); }
+.fc-tiket-takik { mask: radial-gradient(circle at 6px 0px, transparent 3.6px, black 4.1px) 0px 0px / 12px 100% repeat-x intersect, radial-gradient(circle at 6px 100%, transparent 3.6px, black 4.1px) 0px 0px / 12px 100% repeat-x, radial-gradient(circle at 0px 0px, transparent 9px, black 9.5px), radial-gradient(circle at 100% 0px, transparent 9px, black 9.5px), radial-gradient(circle at 0px 100%, transparent 9px, black 9.5px), radial-gradient(circle at 100% 100%, transparent 9px, black 9.5px), radial-gradient(circle at 50% 100%, transparent 16px, black 16.5px); }
+.fc-tiket-kecil { mask: radial-gradient(circle at 5.5px 0px, transparent 3.2px, black 3.7px) 0px 0px / 11px 100% repeat-x intersect, radial-gradient(circle at 5.5px 100%, transparent 3.2px, black 3.7px) 0px 0px / 11px 100% repeat-x, radial-gradient(circle at 0px 0px, transparent 8px, black 8.5px), radial-gradient(circle at 100% 0px, transparent 8px, black 8.5px), radial-gradient(circle at 0px 100%, transparent 8px, black 8.5px), radial-gradient(circle at 100% 100%, transparent 8px, black 8.5px); }
+.fc-tiket-sampul { mask: radial-gradient(circle at 6px 0px, transparent 3.6px, black 4.1px) 0px 0px / 12px 100% repeat-x intersect, radial-gradient(circle at 6px 100%, transparent 3.6px, black 4.1px) 0px 0px / 12px 100% repeat-x, radial-gradient(circle at 0px 0px, transparent 9px, black 9.5px), radial-gradient(circle at 100% 0px, transparent 9px, black 9.5px), radial-gradient(circle at 0px 100%, transparent 9px, black 9.5px), radial-gradient(circle at 100% 100%, transparent 9px, black 9.5px), radial-gradient(circle at 50% 100%, transparent 16px, black 16.5px), radial-gradient(circle at 0px 504px, transparent 11px, black 11.5px), radial-gradient(circle at 100% 504px, transparent 11px, black 11.5px); }
+.fc-tiket-stub { mask: radial-gradient(circle at 6px 0px, transparent 3.6px, black 4.1px) 0px 0px / 12px 100% repeat-x intersect, radial-gradient(circle at 6px 100%, transparent 3.6px, black 4.1px) 0px 0px / 12px 100% repeat-x, radial-gradient(circle at 0px 0px, transparent 9px, black 9.5px), radial-gradient(circle at 100% 0px, transparent 9px, black 9.5px), radial-gradient(circle at 0px 100%, transparent 9px, black 9.5px), radial-gradient(circle at 100% 100%, transparent 9px, black 9.5px), radial-gradient(circle at 0px calc(100% - 66px), transparent 11px, black 11.5px), radial-gradient(circle at 100% calc(100% - 66px), transparent 11px, black 11.5px); }
+.fc-kartu { border-radius: 16px; }
+.fc-garis { border-radius: 1px; }
+.fc-putus { background: repeating-linear-gradient(to right, currentcolor 0px, currentcolor 5px, transparent 5px, transparent 10px) !important; }
+.fc-kisi { border: 1px solid; background: linear-gradient(currentcolor, currentcolor) 50% 18% / 1px 30% no-repeat, linear-gradient(currentcolor, currentcolor) 50% 82% / 1px 30% no-repeat, linear-gradient(currentcolor, currentcolor) 0px 50% / 100% 1px no-repeat !important; }
+.fc-bulat { border: 1.5px solid; border-radius: 50%; box-sizing: border-box; }
+.fc-barkode { opacity: 0.9; background: repeating-linear-gradient(currentcolor 0px, currentcolor 2px, transparent 2px, transparent 4px, currentcolor 4px, currentcolor 5px, transparent 5px, transparent 8px, currentcolor 8px, currentcolor 11px, transparent 11px, transparent 13px) !important; }
+.fc-perforasi { mask: radial-gradient(circle at 6px 0px, black 5.5px, transparent 6px) 0px 0px / 12px 100% repeat-x; }
+.fc-pesawat { mask: url("/assets/templates/ourwedding/46d5f01a1cbdae41a919c0b0.png") center center / contain no-repeat; }
+.fc-pesawat-kanan { transform: rotate(90deg); }
+.fc-globe { mask: url("/assets/templates/ourwedding/98aadbf1f175a61c304f6019.png") center center / contain no-repeat; }
+.fc-cap1 { mask: url("/assets/templates/ourwedding/fbcfd13ccf4b733aa1e0c519.png") center center / contain no-repeat; }
+.fc-cap2 { mask: url("/assets/templates/ourwedding/fd87ad4cb1429dc7537812b1.png") center center / contain no-repeat; }
+.fc-gelombang { mask: url("/assets/templates/ourwedding/976cc19a079408663d04c4ad.png") center center / 100% 100% no-repeat; }
+.fc-liuk { mask: url("/assets/templates/ourwedding/645acfa8819168f1481bc2d3.png") center center / 100% 100% no-repeat; }
+.fc-cermin { transform: scaleX(-1); }
+.fc-hati { mask: url("/assets/templates/ourwedding/a23a0cf0c40470f78f9a883b.png") center center / contain no-repeat; }
+.fc-jalur1 { mask: url("/assets/templates/ourwedding/eb48867db7a14274f2debbe5.png") center center / 100% 100% no-repeat; }
+.fc-jalur2 { mask: url("/assets/templates/ourwedding/4255e47aff6c27dbcabcd23b.png") center center / 100% 100% no-repeat; }
+.fc-jalur3 { mask: url("/assets/templates/ourwedding/cb13f5230e0898d2e8ac5df5.png") center center / 100% 100% no-repeat; }
+.fc-hp img, .fc-galeri img { filter: grayscale(1) contrast(1.05) brightness(1.02); }
+.fc-nama-sampul p { white-space: nowrap; }
+.fc-tombol-buka .obtn-widget { border-radius: 3px !important; font-weight: 500 !important; font-size: 11px !important; letter-spacing: 0.26em !important; text-transform: uppercase !important; padding: 14px 34px !important; }
+.fc-tombol-kotak .btn-widget { border-radius: 3px !important; height: 38px !important; font-weight: 500 !important; letter-spacing: 0.2em !important; }
+.fc-tamu .gn-name { display: block; line-height: 1.15; font-weight: 400 !important; }
+.fc-kalender .db-cal__title { display: none !important; }
+.fc-kalender .db-cal--month { font-size: 14px !important; }
+.fc-kalender .db-cal__head { opacity: 0.85 !important; margin-bottom: 6px; }
+.fc-kalender .db-cal__head span { font-size: 0px !important; }
+.fc-kalender .db-cal__head span::first-letter { font-size: 12px; letter-spacing: 0px; }
+.fc-kalender .db-cal__cell { padding: 7px 0px !important; font-size: 14px !important; }
+.fc-kalender .db-cal__cell.sel { color: rgba(255, 255, 255, 0.97) !important; }
+.fc-kalender .db-cal__cell.muted { opacity: 0 !important; }
+.fc-hitung .db-countdown { justify-content: center; gap: 0px !important; }
+.fc-hitung .db-sep { opacity: 0.35; padding: 0px 2px; }
+.fc-hitung .db-cd { min-width: 58px !important; }
+.fc-hitung .db-cd span { font-size: 28px !important; line-height: 1.1; }
+.fc-hitung .db-cd small { margin-top: 4px; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0.7; white-space: nowrap; font-size: 8.5px !important; }
+.fc-rd-item { padding: 0px 6px; }
+.fc-rd-item + .fc-rd-item { margin-top: 22px; padding-top: 22px; background: repeating-linear-gradient(to right, currentcolor 0px, currentcolor 5px, transparent 5px, transparent 10px) center top / 100% 1px no-repeat; }
+.fc-rd-item + .fc-rd-item::before { content: ""; }
+.fc-warna { box-shadow: rgba(0, 0, 0, 0.55) 0px 6px 12px -8px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px inset; }
+.fc-galeri .gb-grid { gap: 10px !important; }
+.fc-galeri .gb-gimg { object-fit: cover; border-radius: 16px !important; aspect-ratio: 4 / 5 !important; }
+.fc-galeri .gb-gimg:nth-child(3n+1) { grid-column: span 2; aspect-ratio: 16 / 10 !important; }
+.fc-borang button, .fc-hadiah button { border-radius: 3px !important; }
+.fc-hadiah .gw__tab { border-color: currentcolor !important; border-radius: 3px !important; }
+.fc-hadiah .editable { text-align: center; }
+.fc-hadiah .gw__tab.is-active { background: var(--gift-accent) !important; color: rgba(255, 255, 255, 0.96) !important; box-shadow: none !important; }
+.fc-ucapan .message-wish { border-left: 2px solid !important; }
+.km { --km-paper: rgb(241, 235, 225) !important; --km-ink: rgb(35, 38, 46) !important; --km-accent: rgb(16, 30, 52) !important; --km-on-accent: rgb(241, 235, 225) !important; --km-line: rgba(16, 30, 52, 0.2) !important; --km-tint: rgb(229, 222, 210) !important; --km-mute: rgb(118, 120, 128) !important; }
+@media (prefers-reduced-motion: reduce) {
+  .animate__animated { animation: auto ease 0s 1 normal none running none !important; }
+}
+.fc-skala:not(.is-editor) { height: auto !important; }

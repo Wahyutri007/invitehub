@@ -1,0 +1,11 @@
+.wf-fields { display: flex; flex-direction: column; gap: var(--wf-gap,10px); }
+.wf-fields .wf-label { margin: 0 0 var(--wf-gap,10px); font-weight: 600; }
+.wf-fields .wf-input { display: block; width: 100%; margin-bottom: var(--wf-gap,10px); box-sizing: border-box; min-height: calc(var(--wf-size, 14px)*1.4 + 22px); line-height: 1.4; padding: 11px 14px; border: 1px solid var(--wf-border,hsla(0,0%,47.1%,.35)); border-radius: var(--wf-radius,10px); background: var(--wf-bg,#fff); color: var(--wf-text,#2b2b2b); font-family: inherit; font-size: inherit; outline: none; }
+.wf-fields .wf-input::placeholder { color: currentcolor; opacity: 0.55; }
+.wf-block.inp-transparent .wf-fields .wf-input { background: transparent; border-top-width: medium; border-right-width: medium; border-left-width: medium; border-top-style: none; border-right-style: none; border-left-style: none; border-top-color: currentcolor; border-right-color: currentcolor; border-left-color: currentcolor; border-image: none; border-bottom: 1px solid var(--wf-border,currentColor); border-radius: 0px; color: var(--wf-text,inherit); padding-left: 2px; padding-right: 2px; }
+.wf-fields .wf-input:last-child { margin-bottom: 0px; }
+.wf-fields .wf-input--file { padding: 9px 12px; }
+.wf-fields textarea.wf-input { min-height: 0px; }
+.wf-fields .wf-alert { margin-bottom: var(--wf-gap,10px); padding: 10px 12px; border-radius: 8px; font-size: 13px; line-height: 1.45; }
+.wf-fields .wf-alert--error { background: rgb(253, 236, 236); color: rgb(176, 42, 55); }
+.wf-fields .wf-alert--ok { background: rgb(231, 246, 236); color: rgb(31, 122, 67); }

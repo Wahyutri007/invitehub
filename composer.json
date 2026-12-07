@@ -32,6 +32,16 @@
         }
     },
     "scripts": {
+        "setup": [
+            "@composer install --no-interaction --prefer-dist",
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\"",
+            "@php artisan app:install --no-interaction"
+        ],
+        "start": [
+            "@setup",
+            "Composer\\Config::disableProcessTimeout",
+            "@php artisan serve --host=127.0.0.1 --port=8080"
+        ],
         "post-autoload-dump": [
             "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
             "@php artisan package:discover --ansi"

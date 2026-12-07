@@ -1,0 +1,4 @@
+#big-image { margin-bottom: 10px; }
+#story-slider .owl-stage { display: flex; align-items: center; }
+#story-slider.animated-show .owl-item h1, #story-slider.animated-show .owl-item p { transform: scale(0.3); transition: 0.5s 1s; }
+#story-slider.animated-show .owl-item.show h1, #story-slider.animated-show .owl-item.show p { transform: scale(1); }

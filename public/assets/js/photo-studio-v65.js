@@ -92,22 +92,25 @@
     if (builder) {
       const controls = document.createElement('span');
       controls.className = 'builder-photo-controls';
-      controls.innerHTML = '<button type="button" data-photo-action="duplicate" title="Duplikat foto" aria-label="Duplikat foto">+</button><button type="button" data-photo-action="delete" title="Hapus foto" aria-label="Hapus foto">x</button>';
-      const resize = document.createElement('button');
-      resize.type = 'button';
-      resize.className = 'builder-photo-resize';
-      resize.dataset.photoResize = '1';
-      resize.title = 'Tarik untuk mengubah ukuran';
-      resize.setAttribute('aria-label', 'Ubah ukuran foto');
-      resize.textContent = '+';
+      controls.innerHTML = '<button type="button" data-photo-action="duplicate" title="Duplikat foto">Duplikat</button><button type="button" class="is-danger" data-photo-action="delete" title="Hapus foto">Hapus</button>';
+      figure.tabIndex = 0;
       const rotate = document.createElement('button');
       rotate.type = 'button';
       rotate.className = 'builder-photo-rotate';
       rotate.dataset.photoRotate = '1';
       rotate.title = 'Tarik untuk memutar';
       rotate.setAttribute('aria-label', 'Putar foto');
-      rotate.textContent = 'o';
-      figure.append(controls, resize, rotate);
+      rotate.textContent = 'R';
+      const resizeHandles = ['nw', 'n', 'ne', 'e', 'se', 's', 'sw', 'w'].map((direction) => {
+        const resize = document.createElement('button');
+        resize.type = 'button';
+        resize.className = 'builder-photo-resize';
+        resize.dataset.photoResize = direction;
+        resize.title = 'Tarik untuk mengubah ukuran foto';
+        resize.setAttribute('aria-label', 'Ubah ukuran foto');
+        return resize;
+      });
+      figure.append(controls, rotate, ...resizeHandles);
     }
     return figure;
   };
@@ -117,12 +120,14 @@
     catch (_) { return []; }
   };
   const ensureStage = (block, layout = 'free', height = 560) => {
-    let stage = block.querySelector(':scope > [data-photo-stage]');
+    let stage = block.querySelector('[data-photo-stage]');
     if (!stage) {
       stage = document.createElement('div');
       stage.className = 'builder-photo-stage';
       stage.dataset.photoStage = '1';
-      block.appendChild(stage);
+      const coverContent = block.querySelector(':scope > .invite-cover-content');
+      if (coverContent) coverContent.insertBefore(stage, coverContent.querySelector('.block-subtitle, h1'));
+      else block.appendChild(stage);
     }
     stage.dataset.mediaLayout = LAYOUTS.includes(layout) ? layout : 'free';
     stage.style.setProperty('--photo-stage-height', `${clamp(height, 240, 1200, 560)}px`);
@@ -132,7 +137,7 @@
     if (!block) return;
     const normalized = Array.isArray(items) ? items.map(normalizeItem) : [];
     const isPhotoBlock = ['gallery','photo-showcase','photo-collage','photo-carousel','photo-stack'].includes(block.dataset.blockType || '');
-    let stage = block.querySelector(':scope > [data-photo-stage]');
+    let stage = block.querySelector('[data-photo-stage]');
     if (!normalized.length && !isPhotoBlock) {
       stage?.remove();
       return;
@@ -167,6 +172,7 @@
     if (!figure) return;
     const block = figure.closest('[data-block-uid]');
     selectedPhotoId = figure.dataset.photoItemId || '';
+    builderRoot.dataset.selectionKind = 'photo';
     builderRoot.querySelectorAll('[data-photo-item-id]').forEach((node) => node.classList.toggle('is-builder-photo-selected', node === figure));
     if (notify) window.parent.postMessage({ type: 'adana-v65-photo-select', uid: block?.dataset.blockUid || '', photoId: selectedPhotoId }, origin);
   };
@@ -179,13 +185,17 @@
     event.preventDefault();
     event.stopImmediatePropagation();
     selectPhoto(figure, true);
+    figure.focus({ preventScroll: true });
     const action = event.target.closest('[data-photo-action]')?.dataset.photoAction;
     if (action) {
       window.parent.postMessage({ type: `adana-v65-photo-${action}`, uid: block.dataset.blockUid || '', photoId: selectedPhotoId }, origin);
       return;
     }
-    const resizing = Boolean(event.target.closest('[data-photo-resize]'));
+    const resizeHandle = event.target.closest('[data-photo-resize]');
+    const resizing = Boolean(resizeHandle);
+    const resizeDirection = resizeHandle?.dataset.photoResize || 'se';
     const rotating = Boolean(event.target.closest('[data-photo-rotate]'));
+    if (stage.dataset.mediaLayout !== 'free') stage.dataset.mediaLayout = 'free';
     const rect = stage.getBoundingClientRect();
     const figureRect = figure.getBoundingClientRect();
     const startX = event.clientX;
@@ -209,9 +219,17 @@
         const centerY = figureRect.top + figureRect.height / 2;
         patch = { rotation: Math.round(Math.atan2(moveEvent.clientY - centerY, moveEvent.clientX - centerX) * 180 / Math.PI + 90) };
       } else if (resizing) {
+        const deltaX = dx / Math.max(1, rect.width) * 100;
+        const deltaY = dy / Math.max(1, rect.height) * 100;
+        const widthDelta = resizeDirection.includes('e') ? deltaX : resizeDirection.includes('w') ? -deltaX : 0;
+        const heightDelta = resizeDirection.includes('s') ? deltaY : resizeDirection.includes('n') ? -deltaY : 0;
+        const width = clamp(start.width + widthDelta, 8, 140, start.width);
+        const height = clamp(start.height + heightDelta, 8, 140, start.height);
         patch = {
-          width: clamp(start.width + dx / Math.max(1, rect.width) * 100, 8, 140, start.width),
-          height: clamp(start.height + dy / Math.max(1, rect.height) * 100, 8, 140, start.height),
+          x: clamp(start.x + (width - start.width) * (resizeDirection.includes('w') ? -.5 : .5), -20, 120, start.x),
+          y: clamp(start.y + (height - start.height) * (resizeDirection.includes('n') ? -.5 : .5), -20, 120, start.y),
+          width,
+          height,
         };
       } else {
         patch = {
@@ -254,14 +272,25 @@
     event.stopImmediatePropagation();
     selectPhoto(figure, true);
   }, true);
+  builderRoot.addEventListener('keydown', (event) => {
+    if (!['Delete', 'Backspace'].includes(event.key) || !selectedPhotoId || event.target.closest('input,textarea,select,[contenteditable=true]')) return;
+    const figure = builderRoot.querySelector(`[data-photo-item-id="${CSS.escape(selectedPhotoId)}"]`);
+    const block = figure?.closest('[data-block-uid]');
+    if (!figure || !block) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    window.parent.postMessage({ type: 'adana-v65-photo-delete', uid: block.dataset.blockUid || '', photoId: selectedPhotoId }, origin);
+  }, true);
   window.addEventListener('message', (event) => {
     if (event.origin !== origin || event.data?.type !== 'adana-v44-state') return;
     const blocks = Array.isArray(event.data.blocks) ? event.data.blocks : [];
+    const activePhotoId = event.data.selectionKind === 'photo' ? selectedPhotoId : '';
     blocks.forEach((blockData) => {
       const block = builderRoot.querySelector(`[data-block-uid="${CSS.escape(String(blockData.uid || ''))}"]`);
       if (!block) return;
-      syncBlock(block, blockData.style?.mediaItems || [], blockData.style?.mediaLayout || 'free', blockData.style?.mediaHeight || 560, selectedPhotoId, true);
+      syncBlock(block, blockData.style?.mediaItems || [], blockData.style?.mediaLayout || 'free', blockData.style?.mediaHeight || 560, activePhotoId, true);
     });
+    if (activePhotoId && builderRoot.querySelector(`[data-photo-item-id="${CSS.escape(activePhotoId)}"]`)) builderRoot.dataset.selectionKind = 'photo';
   });
 })();
 
@@ -318,7 +347,8 @@
       const selectPhoto = (blockUid, photoId, switchTab = true) => {
         selectedPhotoUid = String(blockUid || '');
         selectedPhotoId = String(photoId || '');
-        if (selectedPhotoUid) bridge.selectBlock(selectedPhotoUid);
+        if (selectedPhotoUid) bridge.selectBlock(selectedPhotoUid, 'photo');
+        bridge.setSelectionKind?.('photo');
         renderInspector();
         bridge.postState();
         if (switchTab) bridge.setTab('photo');
@@ -337,6 +367,7 @@
         block.style.mediaHeight ||= 560;
         selectedPhotoUid = block.uid;
         selectedPhotoId = item.id;
+        bridge.setSelectionKind?.('photo');
         mark();
         bridge.setTab('photo');
       };
@@ -370,6 +401,7 @@
         bridge.pushHistory();
         block.style.mediaItems = items(block).filter((item) => String(item.id) !== String(selectedPhotoId));
         selectedPhotoId = block.style.mediaItems[0]?.id || '';
+        bridge.setSelectionKind?.(selectedPhotoId ? 'photo' : 'block');
         mark();
       };
       const renderInspector = () => {
@@ -381,7 +413,14 @@
         if (preview) preview.style.backgroundImage = item?.src ? `url("${String(item.src).replace(/["'()]/g, '')}")` : '';
         const name = root.querySelector('[data-v65-photo-name]');
         if (name) name.textContent = item?.name || 'Frame kosong';
-        fields.forEach((input) => { if (item) input.value = item[input.dataset.v65PhotoField] ?? ''; });
+        fields.forEach((input) => {
+          if (!item) return;
+          const value = item[input.dataset.v65PhotoField] ?? '';
+          if (input.type === 'number' && Number.isFinite(Number(value))) {
+            const step = Number(input.step || 1);
+            input.value = String(step < 1 ? Math.round(Number(value) * 100) / 100 : Math.round(Number(value)));
+          } else input.value = value;
+        });
         galleryFields.forEach((input) => {
           if (!block) return;
           const field = input.dataset.v65GalleryField;
@@ -468,7 +507,8 @@
           if (field === 'animation') {
             const animation = animationDefinition(value); item.animationFamily = animation.family; item.duration = Number(animation.duration || item.duration || 6);
           }
-          bridge.postState(); renderInspector(); bridge.markDirty(false);
+          renderInspector();
+          bridge.markDirty(false);
         });
         input.addEventListener('blur', () => { inputHistoryKey = ''; });
       });
@@ -477,33 +517,41 @@
         if (!block) return;
         bridge.pushHistory();
         block.style ||= {};
-        block.style[input.dataset.v65GalleryField] = input.type === 'range' ? Number(input.value) : input.value;
-        bridge.postState(); bridge.markDirty(false); renderInspector();
+        block.style[input.dataset.v65GalleryField] = ['range', 'number'].includes(input.type) ? Number(input.value) : input.value;
+        renderInspector();
+        bridge.markDirty(false);
       }));
 
-      const decorateMediaCards = () => {
-        root.querySelectorAll('[data-v50-media-item]').forEach((card) => {
-          if (card.querySelector('[data-v65-use-photo]')) return;
-          const button = document.createElement('button');
-          button.type = 'button'; button.dataset.v65UsePhoto = '1'; button.textContent = 'Ke Frame'; button.title = 'Masukkan gambar ke frame foto';
-          card.querySelector(':scope > div')?.appendChild(button);
-        });
-      };
-      decorateMediaCards();
-      new MutationObserver(decorateMediaCards).observe(root, { childList: true, subtree: true });
-      root.addEventListener('click', (event) => {
-        const button = event.target.closest('[data-v65-use-photo]');
-        if (!button) return;
-        const card = button.closest('[data-v50-media-item]');
-        const url = card?.dataset.mediaUrl || '';
-        if (!setPhotoSource(url, card?.dataset.mediaName || 'Foto')) {
+      root.addEventListener('adana:media-use-photo', (event) => {
+        const url = String(event.detail?.url || '');
+        const name = String(event.detail?.name || 'Foto');
+        if (bridge.getSelectionKind?.() !== 'photo') {
+          selectedPhotoUid = String(bridge.selectedBlock()?.uid || '');
+          selectedPhotoId = '';
+        }
+        if (!setPhotoSource(url, name)) {
           addFrame('photo-frame-001');
-          setPhotoSource(url, card?.dataset.mediaName || 'Foto');
+          setPhotoSource(url, name);
         }
       });
+      const isImageFileList = (fileList) => [...(fileList || [])].some((file) => /^image\/(jpeg|png|webp)$/i.test(file.type || ''));
+      const uploadFilesToPhoto = async (fileList, blockUid, photoId) => {
+        if (!blockUid || !photoId || !bridge.uploadMediaFiles) return false;
+        selectPhoto(blockUid, photoId, true);
+        const assets = await bridge.uploadMediaFiles([...fileList]);
+        const asset = assets.find((item) => item?.url);
+        if (!asset?.url) return false;
+        return setPhotoSource(asset.url, asset.name || 'Foto');
+      };
       dropOverlay?.addEventListener('drop', (event) => {
-        const transfer = String(event.dataTransfer?.getData('text/plain') || '');
         const target = canvasPhotoTarget(event.clientX, event.clientY);
+        if (target?.photoId && isImageFileList(event.dataTransfer?.files || [])) {
+          event.preventDefault(); event.stopImmediatePropagation();
+          const files = [...(event.dataTransfer?.files || [])];
+          uploadFilesToPhoto(files, target.uid, target.photoId).finally(() => stage?.classList.remove('is-library-dragging'));
+          return;
+        }
+        const transfer = String(event.dataTransfer?.getData('text/plain') || '');
         const framePreset = frameDragPreset || (transfer.startsWith('photo-frame:') ? transfer.slice(12) : '');
         if (framePreset && target?.uid) {
           event.preventDefault(); event.stopImmediatePropagation();
@@ -525,6 +573,10 @@
       window.addEventListener('message', (event) => {
         if (event.origin !== window.location.origin) return;
         const data = event.data || {};
+        if (data.type === 'adana-v66-file-drop' && data.photoId) {
+          uploadFilesToPhoto(data.files || [], data.uid, data.photoId).finally(() => stage?.classList.remove('is-library-dragging'));
+          return;
+        }
         if (data.type === 'adana-v65-photo-select') selectPhoto(data.uid, data.photoId, true);
         if (data.type === 'adana-v65-photo-duplicate') { selectPhoto(data.uid, data.photoId, false); duplicatePhoto(); }
         if (data.type === 'adana-v65-photo-delete') { selectPhoto(data.uid, data.photoId, false); deletePhoto(); }
@@ -535,6 +587,7 @@
           selectedPhotoUid = block.uid; selectedPhotoId = item.id;
           if (data.phase === 'start') bridge.pushHistory();
           Object.assign(item, data.patch || {});
+          if (Object.keys(data.patch || {}).some((key) => ['x', 'y', 'width', 'height', 'rotation'].includes(key))) block.style.mediaLayout = 'free';
           if (data.phase === 'end') { bridge.markDirty(false); renderInspector(); }
         }
       });

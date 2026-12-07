@@ -1,0 +1,118 @@
+{
+  "status": "installed",
+  "provider": "akaddigitech",
+  "source_url": "https://inv.akaddigitech.id/katalog-undangan/",
+  "count": 12,
+  "templates": [
+    {
+      "name": "Motion Castle Blue",
+      "source_url": "https://inv.akaddigitech.id/motion-castle-blue",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/undangan-yuk-1-768x768.webp",
+      "event_type": "wedding",
+      "provider": "akaddigitech",
+      "source_id": 19828,
+      "cache": "D:\\laragon\\www\\template-undangan\\storage\\app\\akaddigitech-research\\batch-002\\source-html\\motion-castle-blue.html"
+    },
+    {
+      "name": "Motion Castle Green",
+      "source_url": "https://inv.akaddigitech.id/motion-castle-green",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/undangan-online-pernikahan-768x768.webp",
+      "event_type": "wedding",
+      "provider": "akaddigitech",
+      "source_id": 19866,
+      "cache": "D:\\laragon\\www\\template-undangan\\storage\\app\\akaddigitech-research\\batch-002\\source-html\\motion-castle-green.html"
+    },
+    {
+      "name": "Motion China",
+      "source_url": "https://inv.akaddigitech.id/motion-china",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/undangan-pernikahan-online-768x768.webp",
+      "event_type": "wedding",
+      "provider": "akaddigitech",
+      "source_id": 20021,
+      "cache": "D:\\laragon\\www\\template-undangan\\storage\\app\\akaddigitech-research\\batch-002\\source-html\\motion-china.html"
+    },
+    {
+      "name": "Motion Cocoa",
+      "source_url": "https://inv.akaddigitech.id/motion-cocoa",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/undangan-online-1-768x768.webp",
+      "event_type": "wedding",
+      "provider": "akaddigitech",
+      "source_id": 20164,
+      "cache": "D:\\laragon\\www\\template-undangan\\storage\\app\\akaddigitech-research\\batch-002\\source-html\\motion-cocoa.html"
+    },
+    {
+      "name": "Luxury Mamba 04",
+      "source_url": "https://inv.akaddigitech.id/luxury-mamba",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/12/jasa-undangan-gratis-1-768x768.webp",
+      "event_type": "wedding",
+      "provider": "akaddigitech",
+      "source_id": 1710,
+      "cache": "D:\\laragon\\www\\template-undangan\\storage\\app\\akaddigitech-research\\batch-002\\source-html\\luxury-mamba.html"
+    },
+    {
+      "name": "Basic 01",
+      "source_url": "https://inv.akaddigitech.id/basic/",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2024/10/132-1-768x768.webp",
+      "event_type": "wedding",
+      "provider": "akaddigitech",
+      "source_id": 7868,
+      "cache": "D:\\laragon\\www\\template-undangan\\storage\\app\\akaddigitech-research\\batch-002\\source-html\\basic.html"
+    },
+    {
+      "name": "Basic 02",
+      "source_url": "https://inv.akaddigitech.id/basic02",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2024/10/133-768x768.webp",
+      "event_type": "wedding",
+      "provider": "akaddigitech",
+      "source_id": 7988,
+      "cache": "D:\\laragon\\www\\template-undangan\\storage\\app\\akaddigitech-research\\batch-002\\source-html\\basic02.html"
+    },
+    {
+      "name": "Basic 03",
+      "source_url": "https://inv.akaddigitech.id/basic03",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2024/10/135-768x768.webp",
+      "event_type": "wedding",
+      "provider": "akaddigitech",
+      "source_id": 8036,
+      "cache": "D:\\laragon\\www\\template-undangan\\storage\\app\\akaddigitech-research\\batch-002\\source-html\\basic03.html"
+    },
+    {
+      "name": "Basic 04",
+      "source_url": "https://inv.akaddigitech.id/basic04",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2024/10/134-768x768.webp",
+      "event_type": "wedding",
+      "provider": "akaddigitech",
+      "source_id": 8099,
+      "cache": "D:\\laragon\\www\\template-undangan\\storage\\app\\akaddigitech-research\\batch-002\\source-html\\basic04.html"
+    },
+    {
+      "name": "Nura 02",
+      "source_url": "https://inv.akaddigitech.id/nura02/",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/09/undangan-768x768.webp",
+      "event_type": "wedding",
+      "provider": "akaddigitech",
+      "source_id": 15623,
+      "cache": "D:\\laragon\\www\\template-undangan\\storage\\app\\akaddigitech-research\\batch-002\\source-html\\nura02.html"
+    },
+    {
+      "name": "Nura 03",
+      "source_url": "https://inv.akaddigitech.id/nura03/",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/09/undangan-digital-768x768.webp",
+      "event_type": "wedding",
+      "provider": "akaddigitech",
+      "source_id": 15626,
+      "cache": "D:\\laragon\\www\\template-undangan\\storage\\app\\akaddigitech-research\\batch-002\\source-html\\nura03.html"
+    },
+    {
+      "name": "Nura 04",
+      "source_url": "https://inv.akaddigitech.id/nura04/",
+      "thumbnail_url": "https://inv.akaddigitech.id/wp-content/uploads/2025/09/undangan-akaddigitech-768x768.webp",
+      "event_type": "wedding",
+      "provider": "akaddigitech",
+      "source_id": 15629,
+      "cache": "D:\\laragon\\www\\template-undangan\\storage\\app\\akaddigitech-research\\batch-002\\source-html\\nura04.html"
+    }
+  ],
+  "local_active_catalog": 172,
+  "local_stored_catalog": 192
+}

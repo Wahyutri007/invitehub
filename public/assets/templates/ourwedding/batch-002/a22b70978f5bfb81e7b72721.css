@@ -1,0 +1,103 @@
+html, body { scroll-behavior: auto !important; }
+.ik-hias-gb:not(.is-editor), .ik-hias:not(.is-editor) { pointer-events: none; }
+.ik-panggung { overflow: hidden; }
+.ik-tombol-ov { cursor: pointer; transition: transform 0.25s cubic-bezier(0.32, 0.72, 0, 1); }
+.ik-tombol-ov:active { transform: scale(0.98); }
+.ik-kartu { box-shadow: rgba(74, 58, 64, 0.55) 0px 18px 40px -26px; }
+.ik-galeri img { border: 6px solid rgba(255, 252, 246, 0.96); box-shadow: rgba(74, 58, 64, 0.6) 0px 14px 26px -16px; border-radius: 4px; aspect-ratio: 3 / 4; object-fit: cover; }
+.ik-tamu .gn-name { display: block; line-height: 1.15; }
+.ik-fr:not(.ik-fr0) { opacity: 0; }
+@keyframes ik-f2 { 
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 0; }
+}
+@keyframes ik-f3 { 
+  0% { opacity: 1; }
+  33.333% { opacity: 0; }
+  100% { opacity: 0; }
+}
+@keyframes ik-f4 { 
+  0% { opacity: 1; }
+  25% { opacity: 0; }
+  100% { opacity: 0; }
+}
+.ik-fr-mpa-0 { animation: 0.48s step-end 0s infinite normal none running ik-f4; }
+.ik-fr-mpa-1 { animation: 0.48s step-end -0.36s infinite normal none running ik-f4; }
+.ik-fr-mpa-2 { animation: 0.48s step-end -0.24s infinite normal none running ik-f4; }
+.ik-fr-mpa-3 { animation: 0.48s step-end -0.12s infinite normal none running ik-f4; }
+.ik-fr-mpb-0 { animation: 0.56s step-end 0s infinite normal none running ik-f4; }
+.ik-fr-mpb-1 { animation: 0.56s step-end -0.42s infinite normal none running ik-f4; }
+.ik-fr-mpb-2 { animation: 0.56s step-end -0.28s infinite normal none running ik-f4; }
+.ik-fr-mpb-3 { animation: 0.56s step-end -0.14s infinite normal none running ik-f4; }
+.ik-fr-btk-0 { animation: 2.4s step-end 0s infinite normal none running ik-f2; }
+.ik-fr-btk-1 { animation: 2.4s step-end -1.2s infinite normal none running ik-f2; }
+.ik-fr-btn-0 { animation: 2.4s step-end 0s infinite normal none running ik-f2; }
+.ik-fr-btn-1 { animation: 2.4s step-end -1.2s infinite normal none running ik-f2; }
+.ik-fr-jl-0 { animation: 0.42s step-end 0s infinite normal none running ik-f3; }
+.ik-fr-jl-1 { animation: 0.42s step-end -0.28s infinite normal none running ik-f3; }
+.ik-fr-jl-2 { animation: 0.42s step-end -0.14s infinite normal none running ik-f3; }
+.ik-fr-ps-0 { animation: 0.66s step-end 0s infinite normal none running ik-f3; }
+.ik-fr-ps-1 { animation: 0.66s step-end -0.44s infinite normal none running ik-f3; }
+.ik-fr-ps-2 { animation: 0.66s step-end -0.22s infinite normal none running ik-f3; }
+.ik-fr-bl-0 { animation: 1.6s step-end 0s infinite normal none running ik-f4; }
+.ik-fr-bl-1 { animation: 1.6s step-end -1.2s infinite normal none running ik-f4; }
+.ik-fr-bl-2 { animation: 1.6s step-end -0.8s infinite normal none running ik-f4; }
+.ik-fr-bl-3 { animation: 1.6s step-end -0.4s infinite normal none running ik-f4; }
+.ik-fr-mpc-0 { animation: 0.5s step-end 0s infinite normal none running ik-f4; }
+.ik-fr-mpc-1 { animation: 0.5s step-end -0.375s infinite normal none running ik-f4; }
+.ik-fr-mpc-2 { animation: 0.5s step-end -0.25s infinite normal none running ik-f4; }
+.ik-fr-mpc-3 { animation: 0.5s step-end -0.125s infinite normal none running ik-f4; }
+.ik-fr-mpd-0 { animation: 0.58s step-end 0s infinite normal none running ik-f4; }
+.ik-fr-mpd-1 { animation: 0.58s step-end -0.435s infinite normal none running ik-f4; }
+.ik-fr-mpd-2 { animation: 0.58s step-end -0.29s infinite normal none running ik-f4; }
+.ik-fr-mpd-3 { animation: 0.58s step-end -0.145s infinite normal none running ik-f4; }
+.ik-fr-pfm-0 { animation: 6s step-end 0s infinite normal none running ik-f2; }
+.ik-fr-pfm-1 { animation: 6s step-end -3s infinite normal none running ik-f2; }
+.ik-fr-mpe-0 { animation: 0.5s step-end 0s infinite normal none running ik-f4; }
+.ik-fr-mpe-1 { animation: 0.5s step-end -0.375s infinite normal none running ik-f4; }
+.ik-fr-mpe-2 { animation: 0.5s step-end -0.25s infinite normal none running ik-f4; }
+.ik-fr-mpe-3 { animation: 0.5s step-end -0.125s infinite normal none running ik-f4; }
+.ik-fr-mpf-0 { animation: 0.58s step-end 0s infinite normal none running ik-f4; }
+.ik-fr-mpf-1 { animation: 0.58s step-end -0.435s infinite normal none running ik-f4; }
+.ik-fr-mpf-2 { animation: 0.58s step-end -0.29s infinite normal none running ik-f4; }
+.ik-fr-mpf-3 { animation: 0.58s step-end -0.145s infinite normal none running ik-f4; }
+@keyframes ik-langkah { 
+  0%, 50%, 100% { transform: translateY(0px) rotate(0deg); }
+  25% { transform: translateY(-8px) rotate(-0.7deg); }
+  75% { transform: translateY(-8px) rotate(0.7deg); }
+}
+.ik-langkah { animation: 0.84s ease-in-out 0s infinite normal none running ik-langkah; transform-origin: 50% 100%; }
+@keyframes ik-langkah-pelan { 
+  0%, 50%, 100% { transform: translateY(0px) rotate(0deg); }
+  25% { transform: translateY(-5px) rotate(-0.5deg); }
+  75% { transform: translateY(-5px) rotate(0.5deg); }
+}
+.ik-langkah-pelan { animation: 1.1s ease-in-out 0s infinite normal none running ik-langkah-pelan; transform-origin: 50% 100%; }
+.ik-tombol-buka .obtn-widget { font-weight: 600 !important; font-size: 11px !important; letter-spacing: 0.24em !important; text-transform: uppercase !important; padding: 13px 34px !important; border-radius: 999px !important; }
+.ik-borang * { font-family: var(--rsvp-btn-font, inherit) !important; }
+.ik-ucapan * { font-family: var(--wish-btn-font, inherit) !important; }
+.ik-hadiah * { font-family: var(--gift-btn-font, inherit) !important; }
+.ik-borang, .ik-ucapan, .ik-hadiah, .ik-kalender, .ik-hitung { align-self: stretch !important; font-size: 13px; }
+.ik-borang input, .ik-borang select, .ik-borang textarea, .ik-hadiah input, .ik-hadiah select, .ik-hadiah textarea { background: transparent !important; border-width: 0px 0px 1px !important; border-style: none none solid !important; border-color: currentcolor !important; border-image: none !important; border-radius: 0px !important; color: inherit !important; font-size: 13px !important; }
+.ik-borang input::placeholder, .ik-borang textarea::placeholder, .ik-hadiah input::placeholder, .ik-hadiah textarea::placeholder { color: inherit !important; opacity: 0.6; }
+.ik-borang label, .ik-borang p, .ik-hadiah p, .ik-hadiah label { color: inherit !important; }
+.ik-ucapan input, .ik-ucapan textarea { background: rgba(255, 255, 255, 0.55) !important; border: 1px solid rgba(0, 0, 0, 0.12) !important; border-radius: 12px !important; color: inherit !important; font-size: 13px !important; }
+.ik-borang button, .ik-ucapan button, .ik-hadiah button { font-weight: 600 !important; font-size: 11px !important; letter-spacing: 0.16em !important; text-transform: uppercase !important; border-radius: 999px !important; }
+.ik-hadiah .gw__btn { color: rgba(0, 0, 0, 0.75) !important; }
+.ik-borang .custom-control-label::before { border-color: currentcolor !important; background-color: transparent !important; box-shadow: none !important; }
+.ik-borang .custom-control-input:checked ~ .custom-control-label::before { background-color: currentcolor !important; }
+.ik-ucapan b { font-weight: 700; font-size: 14px; letter-spacing: 0.03em; color: inherit; }
+.ik-ucapan .message-wish { border-radius: 14px !important; box-shadow: none !important; }
+.ik-kalender .db-cal__title { font-size: 13px; letter-spacing: 0.3em; }
+.ik-tombol .btn-widget { height: 40px; align-items: center; justify-content: center; width: 100%; white-space: nowrap; box-sizing: border-box; font-weight: 600 !important; letter-spacing: 0.18em !important; padding: 0px 24px !important; display: inline-flex !important; }
+.ik-tombol-garis .btn-widget { border: 1px solid !important; background: transparent !important; }
+.ik-tombol .btn-widget:active, .ik-tombol-buka .obtn-widget:active { transform: scale(0.98); }
+.ik-hias:not(.is-editor) { pointer-events: none; }
+.ik-jeda { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .animate__animated, .anim_left, .anim_center, .anim_right, .ik-fr, .ik-langkah, .ik-langkah-pelan { animation: auto ease 0s 1 normal none running none !important; }
+}
+.ik-kabut-bawah { mask-image: linear-gradient(transparent 0px, rgba(0, 0, 0, 0.88) 24%, black 36%); }
+.ik-kabut-atas { mask-image: linear-gradient(black 0px, black 52%, rgba(0, 0, 0, 0.85) 64%, transparent 100%); }
+.ik-cahaya-lonjong { mask-image: radial-gradient(50% 50%, black 0px, black 42%, rgba(0, 0, 0, 0.55) 70%, transparent 100%); }

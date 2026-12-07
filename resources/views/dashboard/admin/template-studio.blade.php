@@ -1,9 +1,8 @@
 <?php
-dashboard_header('Template Studio');
+dashboard_header('Template Studio', 'visual-builder-page');
 $templateStatus = ($template['status'] ?? 'inactive') === 'active' ? 'Terbit' : 'Draft';
 ?>
-<script>document.documentElement.classList.add('visual-builder-page');</script>
-<section class="true-builder-shell template-studio-shell" data-true-builder data-template-studio>
+<section class="true-builder-shell template-studio-shell" id="builder" data-true-builder data-template-studio>
   <script type="application/json" data-builder-initial><?= json_encode($initialPayload, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script>
 
   <header class="true-builder-toolbar">
@@ -29,13 +28,14 @@ $templateStatus = ($template['status'] ?? 'inactive') === 'active' ? 'Terbit' : 
       <div class="builder-sidebar-tabs" role="tablist" aria-label="Aset template">
         <button type="button" class="is-active" data-v50-sidebar-tab="components">Komponen</button>
         <button type="button" data-v50-sidebar-tab="media">Media</button>
-        <button type="button" data-v50-sidebar-tab="photo-frames">Frame Foto</button>
+        <button type="button" data-v50-sidebar-tab="photo-frames">Bentuk Foto</button>
         <button type="button" data-v50-sidebar-tab="decorations">Ornamen</button>
         <button type="button" data-v50-sidebar-tab="frames">Bingkai</button>
         <button type="button" data-v50-sidebar-tab="openings">Opening</button>
       </div>
 
       <div class="builder-sidebar-panel is-active" data-v50-sidebar-panel="components">
+        @include('shared.builder-nusantara')
         <div class="v44-palette-search"><input type="search" placeholder="Cari komponen" data-v44-component-search></div>
         <div class="v44-component-list" data-v44-palette>
           <?php foreach ($blockDefinitions as $type => $definition): ?>
@@ -106,16 +106,16 @@ $templateStatus = ($template['status'] ?? 'inactive') === 'active' ? 'Terbit' : 
           <label class="v44-visibility"><input type="checkbox" data-v44-visible> Tampil</label>
           <button type="button" data-v491-move-up title="Naik">Naik</button>
           <button type="button" data-v491-move-down title="Turun">Turun</button>
-          <button type="button" data-v44-duplicate>Duplikat</button>
+          <button type="button" data-v44-duplicate>Gandakan</button>
           <button type="button" class="danger" data-v44-delete>Hapus</button>
         </div>
 
         <div class="v44-tabs" role="tablist">
           <button type="button" class="is-active" data-v44-tab="content">Konten</button>
-          <button type="button" data-v44-tab="element">Elemen</button>
+          <button type="button" data-v44-tab="element">Tulisan</button>
           <button type="button" data-v44-tab="photo">Foto</button>
           <button type="button" data-v44-tab="design">Desain</button>
-          <button type="button" data-v44-tab="decoration">Ornamen</button>
+          <button type="button" data-v44-tab="decoration">Hiasan</button>
           <button type="button" data-v44-tab="animation">Animasi</button>
           <button type="button" data-v44-tab="wedding">Template</button>
         </div>
@@ -134,13 +134,13 @@ $templateStatus = ($template['status'] ?? 'inactive') === 'active' ? 'Terbit' : 
         </div>
 
         <div class="v44-tab-panel" data-v44-panel="design">
-          <div class="v44-field-pair"><label>Background<input type="color" data-v44-style-field="backgroundColor"></label><label>Warna teks<input type="color" data-v44-style-field="textColor"></label></div>
+          <div class="v44-field-pair"><label>Warna latar<input type="color" data-v44-style-field="backgroundColor"></label><label>Warna teks<input type="color" data-v44-style-field="textColor"></label></div>
           <label>Warna aksen<input type="color" data-v44-style-field="accentColor"></label>
           <div class="v50-background-control"><div class="v50-background-preview" data-v50-background-preview><span>Tanpa gambar</span></div><div><button class="btn btn-small btn-outline" type="button" data-v50-open-media-panel>Pilih gambar</button><button class="btn btn-small btn-outline" type="button" data-v50-clear-background>Hapus</button></div></div>
           @include('shared.builder-cover-media-controls')
           <details class="v50-url-panel"><summary>URL gambar</summary><label>Background<input type="url" data-v44-style-field="backgroundImage" placeholder="https://..."></label></details>
-          <label>Overlay <output data-v44-overlay-output></output><input type="range" min="0" max="0.9" step="0.05" data-v44-style-field="overlay"></label>
-          <label>Tinggi minimum <output data-v452-output-for="minHeight" data-suffix="px"></output><input type="range" min="120" max="1400" step="10" data-v44-style-field="minHeight"></label>
+          <label>Gelapkan gambar <output data-v44-overlay-output></output><input type="range" min="0" max="0.9" step="0.05" data-v44-style-field="overlay"></label>
+          <label>Tinggi komponen<input type="number" min="120" max="1400" step="10" data-v44-style-field="minHeight"></label>
           <div class="v44-field-pair"><label>Ruang atas<input type="number" min="0" max="240" data-v44-style-field="paddingTop"></label><label>Ruang bawah<input type="number" min="0" max="240" data-v44-style-field="paddingBottom"></label></div>
           <label>Perataan<select data-v44-style-field="alignment"><option value="left">Kiri</option><option value="center">Tengah</option><option value="right">Kanan</option></select></label>
           <details class="v452-typography-panel" open><summary>Pilihan font</summary><div class="v452-typography-fields">
@@ -149,19 +149,19 @@ $templateStatus = ($template['status'] ?? 'inactive') === 'active' ? 'Terbit' : 
             <label>Font subjudul<select data-v44-style-field="subtitleFontFamily"><option value="inherit">Mengikuti tema</option><?php foreach ((array)config('invitation-builder.font_families', []) as $fontKey => $font): ?><option value="<?= e($fontKey) ?>" style="font-family:<?= e($font['stack'] ?? 'inherit') ?>"><?= e($font['label'] ?? $fontKey) ?></option><?php endforeach; ?></select></label>
             <label>Font isi<select data-v44-style-field="bodyFontFamily"><option value="inherit">Mengikuti tema</option><?php foreach ((array)config('invitation-builder.font_families', []) as $fontKey => $font): ?><option value="<?= e($fontKey) ?>" style="font-family:<?= e($font['stack'] ?? 'inherit') ?>"><?= e($font['label'] ?? $fontKey) ?></option><?php endforeach; ?></select></label>
           </div></details>
-          <details class="v452-typography-panel" open><summary>Tipografi</summary><div class="v452-typography-fields">
-            <label>Ukuran judul <output data-v452-output-for="titleSize" data-suffix="px"></output><input type="range" min="18" max="120" data-v44-style-field="titleSize"></label>
-            <label>Ukuran subjudul <output data-v452-output-for="subtitleSize" data-suffix="px"></output><input type="range" min="10" max="72" data-v44-style-field="subtitleSize"></label>
-            <label>Ukuran isi <output data-v452-output-for="bodySize" data-suffix="px"></output><input type="range" min="10" max="40" data-v44-style-field="bodySize"></label>
-            <button class="btn btn-small btn-outline" type="button" data-v47-apply-typography-all>Terapkan tipografi ke semua</button>
+          <details class="v452-typography-panel"><summary>Font dan ukuran</summary><div class="v452-typography-fields">
+            <label>Ukuran judul<input type="number" min="18" max="120" data-v44-style-field="titleSize"></label>
+            <label>Ukuran subjudul<input type="number" min="10" max="72" data-v44-style-field="subtitleSize"></label>
+            <label>Ukuran isi<input type="number" min="10" max="40" data-v44-style-field="bodySize"></label>
+            <button class="btn btn-small btn-outline" type="button" data-v47-apply-typography-all>Terapkan font ke semua</button>
           </div></details>
-          <details class="v452-typography-panel" open><summary>Border</summary><div class="v452-typography-fields">
-            <label>Gaya<select data-v44-style-field="borderStyle"><option value="none">Tanpa border</option><option value="line">Garis</option><option value="double">Ganda</option><option value="dashed">Putus-putus</option><option value="corners">Sudut dekoratif</option></select></label>
-            <div class="v44-field-pair"><label>Warna<input type="color" data-v44-style-field="borderColor"></label><label>Ketebalan<input type="number" min="1" max="12" data-v44-style-field="borderWidth"></label></div>
-            <div class="v44-field-pair"><label>Radius<input type="number" min="0" max="80" data-v44-style-field="borderRadius"></label><label>Jarak<input type="number" min="0" max="60" data-v44-style-field="borderInset"></label></div>
-            <label>Animasi border<select data-v44-style-field="borderAnimation"><option value="none">Diam</option><option value="pulse">Pulse</option><option value="glow">Glow</option><option value="trace">Trace</option><option value="breathe">Breathe</option></select></label>
+          <details class="v452-typography-panel"><summary>Garis tepi</summary><div class="v452-typography-fields">
+            <label>Bentuk garis<select data-v44-style-field="borderStyle"><option value="none">Tanpa garis</option><option value="line">Garis</option><option value="double">Ganda</option><option value="dashed">Putus-putus</option><option value="corners">Sudut dekoratif</option></select></label>
+            <div class="v44-field-pair"><label>Warna garis<input type="color" data-v44-style-field="borderColor"></label><label>Tebal garis<input type="number" min="1" max="12" data-v44-style-field="borderWidth"></label></div>
+            <div class="v44-field-pair"><label>Bentuk sudut<select data-v44-style-field="borderRadius"><option value="0">Kotak</option><option value="8">Sedikit bulat</option><option value="18">Bulat</option><option value="32">Sangat bulat</option><option value="80">Lengkung penuh</option></select></label><label>Jarak dari tepi<input type="number" min="0" max="60" data-v44-style-field="borderInset"></label></div>
+            <label>Animasi garis<select data-v44-style-field="borderAnimation"><option value="none">Diam</option><option value="pulse">Berdenyut</option><option value="glow">Bercahaya</option><option value="trace">Berjalan</option><option value="breathe">Mengembang</option></select></label>
           </div></details>
-          <button class="btn btn-small btn-outline" type="button" data-v44-reset-style>Reset desain komponen</button>
+          <button class="btn btn-small btn-outline" type="button" data-v44-reset-style>Kembalikan desain awal</button>
         </div>
 
         @include('shared.builder-element-inspector')
