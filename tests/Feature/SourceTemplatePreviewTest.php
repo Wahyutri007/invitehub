@@ -61,7 +61,6 @@ class SourceTemplatePreviewTest extends TestCase
             ]);
             $this->assertStringContainsString('Mira', $document['body'], $row['slug']);
             $this->assertStringContainsString($childEvent ? 'Ibu Mira' : 'Bayu', $document['body'], $row['slug']);
-            file_put_contents(storage_path('app/indoinvite-research/source-validation/personalized-'.$source['source_id'].'.html'), $document['body']);
             $this->assertFalse(str_contains($document['body'], 'Tobias Justin'), $row['slug'].': demo name');
             foreach ($source['demo_photos'] as $photo) {
                 $this->assertStringNotContainsString($photo, $document['head'].$document['body'], $row['slug']);
